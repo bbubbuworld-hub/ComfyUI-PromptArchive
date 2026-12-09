@@ -1,0 +1,53 @@
+{
+  "name": "북미 야생동물 테마 (North American Wildlife Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "North American wilderness theme, rugged mountain and pine forest silhouettes, fur and feather texture patterns, Native American-inspired geometric motifs, rustic wood and leather material accents, deep brown and forest green palette with warm amber highlights, untamed frontier atmosphere",
+  "negative": "",
+  "tags": [
+    "테마",
+    "북미_야생동물",
+    "동물"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "직접 작성",
+  "created": "2026-12-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "north-american-wildlife",
+    "subtheme": "north-american-plains",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "f2c30c13-b053-4c14-9d55-82fe47e629bd",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-09",
+        "change": "신규 테마 추가 — 매출 상위 소셜카지노 경쟁사 다수(Product Madness/DoubleDown/Murka/Huuuge/GSN)에서 북미 야생동물(버팔로/늑대 계열) 테마가 반복 확인되어, 기존 사파리(아프리카 사바나)와는 결이 다른 독립 테마로 신설", "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

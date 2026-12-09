@@ -4,14 +4,14 @@
   "category": "sub_theme",
   "positive": "snow-capped mountain peaks at dusk, full moon rising, pine forest silhouette at the base, misty valley, a howling wolf silhouette atop a rocky outcrop, crisp wintry atmosphere",
   "negative": "",
-  "tags": ["서브테마", "북미_야생동물", "설산_보름달", "north-american-wildlife", "snowy-moonlit-peaks"],
+  "tags": ["서브테마", "야생동물", "설산_보름달", "wildlife", "snowy-moonlit-peaks"],
   "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
-  "notes": "유형: 서브테마 (상위 테마: 북미 야생동물 테마, theme_family=north-american-wildlife)",
+  "notes": "유형: 서브테마 (상위 테마: 야생동물 테마, theme_family=wildlife)",
   "source": "직접 작성",
   "created": "2026-12-09",
   "slot": {
     "domain": "social-casino",
-    "theme_family": "north-american-wildlife",
+    "theme_family": "wildlife",
     "asset_role": "reference",
     "symbol_tier": "not-applicable",
     "special_type": "not-applicable",
@@ -22,13 +22,13 @@
   },
   "management": {
     "id": "8db103c9-4cc9-48ad-a6c5-e5d156f182d6",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
     "project": null,
     "collection": null,
     "dependencies": [{"id": "f2c30c13-b053-4c14-9d55-82fe47e629bd", "relation": "sub-theme-of"}],
-    "history": [{"version": 1, "date": "2026-12-09", "change": "sub_theme 추가 생성 (north-american-wildlife) — 늑대류 경쟁사 게임에서 가장 반복적으로 확인된 '설산+보름달' 장면을 메이저 SubTheme으로 추가. semantic scope 원칙 적용, 단일 장면으로 설계", "by": "claude"}, {"version": 2, "date": "2026-12-09", "change": "동물(늑대) clause 추가 — 위와 동일한 사유", "by": "claude"}],
+    "history": [{"version": 1, "date": "2026-12-09", "change": "sub_theme 추가 생성 (north-american-wildlife) — 늑대류 경쟁사 게임에서 가장 반복적으로 확인된 '설산+보름달' 장면을 메이저 SubTheme으로 추가. semantic scope 원칙 적용, 단일 장면으로 설계", "by": "claude"}, {"version": 2, "date": "2026-12-09", "change": "동물(늑대) clause 추가 — 위와 동일한 사유", "by": "claude"}, {"version": 3, "date": "2026-12-09", "change": "상위 테마 재설계(야생동물_테마, theme_family=wildlife)에 맞춰 theme_family/tags/notes 갱신. positive는 변경 없음 (Native American 모티프는 상위 Theme positive 자체에서 제거되어 이 SubTheme에서 별도 조치 불필요)", "by": "claude"}],
     "test_results": [],
     "assets": []
   }

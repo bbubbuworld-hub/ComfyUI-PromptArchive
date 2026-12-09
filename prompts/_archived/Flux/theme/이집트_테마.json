@@ -1,0 +1,21 @@
+{
+  "name": "이집트 테마",
+  "model": "Flux",
+  "category": "theme",
+  "positive": "Ancient Egyptian civilization theme, sandstone temple architecture, hieroglyphic carvings, gold and lapis lazuli ornamentation, papyrus and reed motifs, pharaonic symbols, ankh and scarab motifs, desert and pyramid backdrop elements, warm sandy color palette with gold accents",
+  "negative": "",
+  "tags": [
+    "테마",
+    "이집트",
+    "문명"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14"
+}

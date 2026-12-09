@@ -1,0 +1,54 @@
+{
+  "name": "판타지 마법 테마 (Fantasy Magic Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Enchanted fantasy magic theme, mystical castle towers and ancient spellbooks, crystal orb and magic wand motifs, glowing rune and potion bottle ornamentation, enchanted forest backdrop elements, deep purple and mystical teal color palette with shimmering gold accents, magical wondrous atmosphere",
+  "negative": "",
+  "tags": [
+    "테마",
+    "판타지",
+    "마법"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "fantasy-magic",
+    "subtheme": "enchanted-kingdom",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "e8a71df0-4f3d-497a-9264-cf2340b82d19",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "최초 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "차가운 네온 윤곽광 (Cool Neon Rim Light)",
+  "model": "Z-Image",
+  "category": "lighting",
+  "positive": "cool neon rim lighting, vivid cyan and magenta rim light along the edges, dark moody background, strong contrast between subject and shadow, futuristic neon glow, cool color temperature, dramatic accent lighting",
+  "negative": "",
+  "tags": [
+    "라이팅",
+    "림라이트",
+    "네온"
+  ],
+  "settings": {
+    "cfg": 1.5,
+    "cfg_range": "1.5-2.0",
+    "steps": 4,
+    "steps_range": "4-8",
+    "sampler_name": "euler_ancestral",
+    "scheduler": "karras"
+  },
+  "notes": "유형: 라이팅 (광원/색/분위기 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "e2360f30-78b7-4417-b56b-2e27b41afb16",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

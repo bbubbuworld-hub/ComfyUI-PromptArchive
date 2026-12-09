@@ -1,0 +1,54 @@
+{
+  "name": "북유럽 여성 초상화 (실사)",
+  "model": "Flux2-Klein",
+  "category": "character",
+  "positive": "Highly realistic portrait of a Nordic woman with blonde hair and blue eyes, very few freckles on her face, gaze sharp and intellectual. The lighting should reflect the unique coolness of Northern Europe. Outfit is minimalist and modern, background is blurred in cool tones. Needs to perfectly capture the characteristics of a Scandinavian woman. solo, Centered composition",
+  "negative": "",
+  "tags": [
+    "실사",
+    "초상화",
+    "북유럽",
+    "migrated"
+  ],
+  "settings": {
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 실사 초상화 / 추천 모델: Flux.2 [klein] (기존 Flux.1 [dev] 프롬프트에서 마이그레이션) / Klein 권장: Steps 4, 내장 distilled guidance, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/실사/북유럽_여성_초상화_실사.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "norse-mythology",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "viking-and-nordic"
+  },
+  "management": {
+    "id": "7baac041-7569-4b83-8004-2027f9fc81b0",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "슬롯 심볼 품질 부스터 (Slot Symbol Quality Booster)",
+  "model": "Qwen-Image",
+  "category": "quality",
+  "positive": "masterpiece, best quality, ultra detailed, sharp clean linework, crisp readable silhouette at small size, high production value game asset, professional icon rendering, vivid color separation, polished finish",
+  "negative": "",
+  "tags": [
+    "quality",
+    "slot",
+    "social-casino",
+    "symbol"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 슬롯 심볼 전용 품질 부스터 / 모델별 개별 관리(공용 통합 금지) / 슬롯 확장 4단계 샘플",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_traits": [
+      "mobile-readability"
+    ],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "ddd08e8a-6c67-40c6-8f49-e8b07a1f669c",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "최초 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

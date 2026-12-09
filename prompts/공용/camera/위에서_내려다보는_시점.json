@@ -1,0 +1,59 @@
+{
+  "name": "위에서 내려다보는 시점 (High-angle View)",
+  "model": "공용",
+  "category": "camera",
+  "positive": "camera positioned high above the subject in open air, looking steeply downward, strong overhead perspective, top surfaces of the subject clearly visible, ground plane prominent in the frame, pronounced downward foreshortening",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "하이앵글",
+    "부감"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: camera (방향/거리/높이/투영 방식만, composition과 역할 미중복). 공용 통합 (2026-07-24) — 구 모델별 camera는 _archived/camera_model_specific/<모델명>/camera/ (Qwen-Image/Z-Image/Nano-Banana/Seedream/Flux2-Klein/GPT-Image-2)에 원본 그대로 보존.",
+  "source": "공용 통합 신규 작성 (구 모델별 camera 18개 대체)",
+  "created": "2026-07-24",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "624cb8f6-9f5a-4b97-bcac-7f5199a46881",
+    "version": 2,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-24",
+        "change": "camera 공용 통합 신규 작성 (구 모델별 18개 → 공용 13개)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-08-10",
+        "change": "positive 강화 — 'moderate' 완화어 제거, 순수 카메라 기하(위치/방향/투시/가시면/원근압축) 용어로 재작성. Nile/Egypt/landscape 등 소재어는 넣지 않아 모든 Theme/Sub Theme에 공용으로 재사용 가능",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

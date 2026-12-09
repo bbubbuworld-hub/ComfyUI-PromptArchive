@@ -1,0 +1,54 @@
+{
+  "name": "소셜카지노 게임 아트워크 화풍 (Social Casino Game Artwork Style)",
+  "model": "GPT-Image-2",
+  "category": "style",
+  "positive": "텍스처도 디테일하게 유지해줘. 소셜카지노 게임 아트워크 화풍으로 바꿔.",
+  "negative": "",
+  "tags": [
+    "2.5D",
+    "화풍",
+    "소셜카지노",
+    "아트워크",
+    "migrated"
+  ],
+  "settings": {},
+  "notes": "유형: 2.5D 게임 아트워크 / 다른 모델용 프롬프트를 그대로 복사 (원래 추천 모델 범위 밖). 원본은 Seedream 이미지 편집 지시문 형태이며, GPT Image 2는 샘플러/스텝 개념이 없는 API 모델이라 settings 비움.",
+  "source": "복사 (원본: Seedream/style/소셜카지노_게임_아트워크_화풍.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "visual_style": [
+      "2.5d-slot-render",
+      "reward-focused-presentation"
+    ]
+  },
+  "management": {
+    "id": "d9b5088b-ddbf-47aa-9485-47dafc067c4e",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "마법의 엘프 여신 (하이퍼 실사)",
+  "model": "Flux2-Klein",
+  "category": "character",
+  "positive": "hyper-realistic, masterpiece, best quality, cinematic lighting, a beautiful goddess with long silver blonde hair, glowing icy blue eyes, silver ornate armor, white silk dress, casting magic between hands, magical particles, mystical smoke, sparks of energy, highly detailed skin texture, intricate jewelry, fantasy concept art, (vibrant colors:1.2), polished, character art, concept art, soft shading, volumetric lighting",
+  "negative": "(worst quality, low quality, normal quality:1.4), watermark, text, extrafingers, lowres, monochrome, grayscale, error, blurry, jpeg artifacts, cropped, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, dehydrated, bad anatomy, bad proportions, extra limbs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers, too many fingers, long neck, username, sign, signature",
+  "tags": [
+    "실사",
+    "판타지",
+    "여신",
+    "마법",
+    "migrated"
+  ],
+  "settings": {
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 하이퍼 실사 / 추천 모델: Flux.2 [klein] (기존 Flux.1 프롬프트에서 마이그레이션) / Klein 권장: Steps 4, 내장 distilled guidance, Sampler euler, Scheduler simple, 8GB급 VRAM에서도 1초 내 생성 / 참고(구 Flux.1 세팅): dpmpp_2m_sde/karras, Steps 30-45, CFG 7.0-8.5",
+  "source": "comfyui_prompt/02_프롬프트_보관소/실사/판타지_테마/마법_엘프_여신_실사.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "fantasy-magic",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "witches-and-wizards"
+  },
+  "management": {
+    "id": "8e67049c-6362-4912-9407-9a7b6fae0205",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

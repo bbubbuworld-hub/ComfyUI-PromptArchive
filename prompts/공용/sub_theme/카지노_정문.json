@@ -1,0 +1,35 @@
+{
+  "name": "카지노 정문 (Casino Grand Entrance)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "grand casino entrance facade, illuminated marquee archway, red carpet walkway, valet drop-off area, glamorous arrival atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "클래식베가스", "카지노정문", "classic-casino", "casino-grand-entrance"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 클래식 베가스 테마, theme_family=classic-casino, gate_allowed=true)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "classic-casino",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": true
+  },
+  "management": {
+    "id": "567900fe-5901-4456-3456-456789012345",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "c3b5e4f6-7a8d-4c9e-1f0a-3b4c5d6e7f8a", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (classic-casino), gate_allowed=true", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

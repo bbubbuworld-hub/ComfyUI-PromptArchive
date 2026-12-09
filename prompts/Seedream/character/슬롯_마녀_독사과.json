@@ -1,0 +1,56 @@
+{
+  "name": "슬롯 마녀 (독사과) 통합 마스터 프롬프트",
+  "model": "Seedream",
+  "category": "character",
+  "positive": "A chunky stylized high-end 2D game illustration of a mysterious elderly forest sorceress dressed in an all-black layered hooded robe, holding a magical glowing red apple. The background must be a vibrant, completely solid purple color without any landscape, forest, or castle elements. She has sharp facial features, a mischievous smile, and large expressive eyes. The art features extreme 3D-like depth with soft volumetric rendering and high-gloss polished surfaces on the apple. Utilize intense dramatic rim lighting (neon-bright glowing edges) and magical particle effects for a premium asset look. The colors must be neon-vibrant and ultra-saturated, creating high contrast between her dark outfit and the apple. Use soft ambient occlusion and clean, painterly chunky volumes. The illustration is a polished masterpiece of highest quality. soft cinematic lighting, pristine rendering, studio lighting.",
+  "negative": "watermarks, extra fingers, green or brown clothes, colorful outfits, armors, warrior gears, realistic photography elements, real human faces, thin sketch lines, muted colors",
+  "tags": [
+    "카툰_애니메이션",
+    "판타지",
+    "마녀",
+    "슬롯",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 7,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 통합 마스터 프롬프트(v9) / 모델별 맞춤 튜닝 / 추천 설정: CFG 7.0, Steps 25, Sampler euler, Scheduler simple / 참고 이미지: 03_참고_자료실/이미지_리소스/슬롯_마녀_독사과.png (원본 경로, 미복사)",
+  "source": "comfyui_prompt/02_프롬프트_보관소/카툰_애니메이션/판타지_테마/2d_마녀_독사과.md",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "fantasy-magic",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "witches-and-wizards"
+  },
+  "management": {
+    "id": "8806b433-84d1-4ce5-b0ce-36664fe05cbc",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

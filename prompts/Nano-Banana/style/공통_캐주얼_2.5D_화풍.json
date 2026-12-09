@@ -1,0 +1,61 @@
+{
+  "name": "공통 캐주얼 2.5D 화풍 · 디즈니풍 무외곽선 스타일 (Common Casual 2.5D Style · Disney-inspired Outline-free Style)",
+  "model": "Nano-Banana",
+  "category": "style",
+  "positive": "masterpiece, high quality, lineless, Disney-style 2.5D animation style, appealing character design, rounded shape, absolutely no outlines, form defined solely by soft-edge shading and light, hand-painted smooth textures, clean surface shading, gentle global illumination, soft rim lighting, subtle glow, vibrant colors, high saturation, professional character art, clean solid-colored background, high-end storybook aesthetic, seamless finish",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "화풍",
+    "공통",
+    "디즈니",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 5,
+    "cfg_range": "5.0-7.0",
+    "steps": 25,
+    "steps_range": "25-30",
+    "sampler_name": "dpmpp_sde",
+    "scheduler": "karras"
+  },
+  "notes": "유형: 캐주얼 2.5D 화풍/공통 (디즈니 무선 스타일) / 다른 모델용 프롬프트를 그대로 복사 (원래 추천 모델 범위 밖)",
+  "source": "복사 (원본: Qwen-Image·Flux 계열/style/공통_캐주얼_2.5D_화풍.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "visual_style": [
+      "2.5d-slot-render",
+      "soft-cel-shaded"
+    ],
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "52db1ba9-7a8d-4e6b-933a-8b1830a43638",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5A 파일럿 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

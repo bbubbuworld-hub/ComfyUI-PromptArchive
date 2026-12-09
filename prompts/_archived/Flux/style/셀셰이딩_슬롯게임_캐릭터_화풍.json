@@ -1,0 +1,23 @@
+{
+  "name": "셀셰이딩 슬롯 게임 캐릭터 화풍",
+  "model": "Flux",
+  "category": "style",
+  "positive": "slot game character style, slightly reduced 3D rendering, semi-flat shading, softer lighting, simplified shadows, reduced specular highlights, less realistic material, stylized cartoon shading, smooth gradient but less depth, vibrant colors, clean slot game illustration style",
+  "negative": "",
+  "tags": [
+    "카툰_애니메이션",
+    "화풍",
+    "셀셰이딩",
+    "슬롯",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 2D 셀셰이딩 일러스트 / 추천 모델: Pony Diffusion V6 / Flux.1 / CFG 5.0, Steps 25, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/카툰_애니메이션/셀셰이딩_슬롯_게임_캐릭터_화풍.txt",
+  "created": "2026-07-09"
+}

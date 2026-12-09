@@ -1,0 +1,58 @@
+{
+  "name": "피라미드 외부 (Pyramid Exterior)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "exterior view of a great pyramid, massive limestone block construction, sun-baked desert sand dunes surrounding the base, distant palm trees, clear blue sky, monumental ancient scale",
+  "negative": "",
+  "tags": [
+    "서브테마",
+    "이집트",
+    "피라미드",
+    "egypt",
+    "pyramid-exterior"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 서브테마 (상위 테마: 이집트 테마, theme_family=egypt). 상위 테마 문구와 중복되는 단어(hieroglyphic/gold 등)는 배제하고 피라미드 외경 고유 요소만 포함.",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [
+      { "id": "cb67e7bb-494b-4571-bc54-71376dd07090", "relation": "sub-theme-of" }
+    ],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-08-06",
+        "change": "sub_theme 기능 최소 테스트 세트 (egypt, gate_allowed=false)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "중국 신년 (Chinese New Year)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "traditional home entrance with New Year red paper couplets, a potted mandarin tree beside the doorway",
+  "negative": "",
+  "tags": ["서브테마", "중국행운", "중국신년", "chinese-fortune", "chinese-new-year"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 중국 행운 테마, theme_family=chinese-fortune)",
+  "source": "직접 작성",
+  "created": "2026-08-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "chinese-fortune",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "c2d3e4f5-6789-4abc-9def-0123456789ab",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "25fb15df-d10f-447d-8a3b-15b838630437", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-13", "change": "sub_theme 전체 생성 (chinese-fortune) — semantic scope 원칙(나일강 왕국 실험 결과) 적용, home entrance 단일 장소로 설계해 Theme(lantern/firework/dragon-phoenix/red-gold palette)와 중복 없음", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "공통 동화 일러스트 화풍 (Common Fairy Tale Illustration Style)",
+  "model": "GPT-Image-2",
+  "category": "style",
+  "positive": "High-end casual 2D game illustration of [Subject] in a vibrant fairy tale style. The art features rich digital painting with 3D-like depth and smooth gradients. It uses dramatic rim lighting and magical glow effects to make the character pop. The colors are extremely vibrant and saturated. Polished surfaces, sharp highlights, clean painterly textures, and solid-colored background.",
+  "negative": "worst quality, low quality, normal quality, watermark, extrafingers, realistic photo, hyper-realistic, skin pores, wrinkles, messy detail, muted colors, dark cinematic tones, thin sketchy lines",
+  "tags": [
+    "카툰_애니메이션",
+    "화풍",
+    "공통",
+    "동화",
+    "migrated"
+  ],
+  "settings": {},
+  "notes": "유형: 2D 카툰/일러스트 (동화풍) / 다른 모델용 프롬프트를 그대로 복사 (원래 추천 모델 범위 밖). GPT Image 2는 샘플러/스텝 개념이 없는 API 모델이라 settings 비움.",
+  "source": "복사 (원본: Z-Image·Flux 계열/style/공통_동화_일러스트_화풍.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "b58699f6-c01b-4593-89d8-d6353646942f",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

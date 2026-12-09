@@ -1,0 +1,57 @@
+{
+  "name": "이집트 신전 석양 배경 (업스케일 지시)",
+  "model": "Nano-Banana",
+  "category": "background",
+  "positive": "4k 화질로 업스케일해.",
+  "negative": "",
+  "tags": [
+    "반실사",
+    "문명",
+    "이집트",
+    "배경",
+    "migrated"
+  ],
+  "settings": {
+    "seed": 486995478360226,
+    "resolution": "4K",
+    "aspect_ratio": "auto",
+    "modality": "IMAGE",
+    "thinking_level": "MINIMAL"
+  },
+  "notes": "유형: 반실사 (문명 테마 - 배경) / 추천 모델: Nano Banana 2 (Gemini 3.1 Flash Image) / Resolution 4K, Aspect Ratio auto, Modality IMAGE, Thinking Level MINIMAL / Seed: 486995478360226",
+  "source": "comfyui_prompt/02_프롬프트_보관소/반실사/문명_테마/배경/이집트_신전_석양_배경.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "asset_role": "background",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "ancient-civilization"
+  },
+  "management": {
+    "id": "9e7fcd82-62fb-4fec-b790-bee4f9f87a3e",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

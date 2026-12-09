@@ -1,0 +1,21 @@
+{
+  "name": "공용 품질 부스터 프롬프트",
+  "model": "Flux",
+  "category": "quality",
+  "positive": "masterpiece, best quality, ultra detailed, high resolution, professional game asset illustration, clean polished rendering, sharp focus, vibrant highly saturated colors, high contrast, smooth gradients, glossy clean surfaces, no noise, no artifacts",
+  "negative": "",
+  "tags": [
+    "공용",
+    "quality",
+    "품질부스터"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "positive 프롬프트 뒤에 이어붙여 쓰는 범용 품질 부스터. 캐릭터/스타일/배경 등 카테고리 무관하게 사용 가능.",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-13"
+}

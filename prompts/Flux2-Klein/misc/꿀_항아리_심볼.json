@@ -1,0 +1,57 @@
+{
+  "name": "꿀 항아리 심볼 (캐주얼 2.5D)",
+  "model": "Flux2-Klein",
+  "category": "misc",
+  "positive": "Cute stylized honey pot, slot game symbol style, rounded soft pot shape, simplified silhouette, no hard edges, completely smooth glossy surface, no texture, thick golden honey covering the rim and flowing down in soft rounded shapes, honey looks like soft jelly, drips are bulbous and rounded with soft droplet shapes, bright golden color with strong glow, intense rim light and inner glow, magical lighting, high contrast, vibrant colors, polished 2.5D render, soft gradients, clean shading, no noise, solid-colored background, masterpiece, high quality",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "소품",
+    "심볼",
+    "꿀",
+    "migrated"
+  ],
+  "settings": {
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 캐주얼 2.5D 화풍/소품 / 추천 모델: Flux.2 [klein] (기존 Flux.1 [dev] 프롬프트에서 마이그레이션) / Klein 권장: Steps 4, 내장 distilled guidance, Sampler euler, Scheduler simple",
+  "source": "재작성 (원본: Flux/misc/꿀_항아리_심볼.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "symbol",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "materials": [
+      "polished-gold"
+    ]
+  },
+  "management": {
+    "id": "60fb92cd-6b3e-4788-83ad-a9490a863233",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "촛불 만찬 테이블 (Candlelit Dinner Table)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "intimate candlelit dinner table setting, fine china place settings, dripping wax candlesticks, soft rose petal scatter, romantic tabletop ambiance",
+  "negative": "",
+  "tags": ["서브테마", "발렌타인", "촛불만찬", "valentine", "candlelit-dinner-table"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 발렌타인 테마, theme_family=valentine)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "valentine",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "0124ab85-6890-4abc-def0-345678901234",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "a0e4ace4-e171-4a5d-a611-d5c67f07b18f", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (valentine)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

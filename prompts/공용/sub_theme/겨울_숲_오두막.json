@@ -1,0 +1,35 @@
+{
+  "name": "겨울 숲 오두막 (Snowy Forest Cabin)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "secluded snowy forest cabin exterior, smoke curling from the chimney, snow-laden pine trees, tranquil winter retreat atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "크리스마스", "겨울숲오두막", "christmas", "snowy-forest-cabin"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 크리스마스 테마, theme_family=christmas)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "christmas",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "901344f8-9345-4ef0-7890-890123456789",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "435689be-4bbc-4cc0-a111-317973d0e701", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (christmas)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

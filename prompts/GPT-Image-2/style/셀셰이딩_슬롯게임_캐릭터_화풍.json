@@ -1,0 +1,54 @@
+{
+  "name": "셀셰이딩 슬롯 게임 캐릭터 화풍 (Cel-shaded Slot Game Character Style)",
+  "model": "GPT-Image-2",
+  "category": "style",
+  "positive": "slot game character style, slightly reduced 3D rendering, semi-flat shading, softer lighting, simplified shadows, reduced specular highlights, less realistic material, stylized cartoon shading, smooth gradient but less depth, vibrant colors, clean slot game illustration style",
+  "negative": "",
+  "tags": [
+    "카툰_애니메이션",
+    "화풍",
+    "셀셰이딩",
+    "슬롯",
+    "migrated"
+  ],
+  "settings": {},
+  "notes": "유형: 2D 셀셰이딩 일러스트 / 다른 모델용 프롬프트를 그대로 복사 (원래 추천 모델 범위 밖). GPT Image 2는 샘플러/스텝 개념이 없는 API 모델이라 settings 비움.",
+  "source": "복사 (원본: Flux 계열/style/셀셰이딩_슬롯게임_캐릭터_화풍.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "visual_style": [
+      "soft-cel-shaded",
+      "character-focused"
+    ]
+  },
+  "management": {
+    "id": "a26a4119-718c-4142-b5f0-5b179b75d3b1",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

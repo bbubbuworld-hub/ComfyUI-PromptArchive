@@ -1,0 +1,57 @@
+{
+  "name": "공통 캐주얼 2.5D 화풍 · 디즈니풍 무외곽선 스타일 (Common Casual 2.5D Style · Disney-inspired Outline-free Style)",
+  "model": "Flux2-Klein",
+  "category": "style",
+  "positive": "masterpiece, high quality, lineless, Disney-style 2.5D animation style, appealing character design, rounded shape, absolutely no outlines, form defined solely by soft-edge shading and light, hand-painted smooth textures, clean surface shading, gentle global illumination, soft rim lighting, subtle glow, vibrant colors, high saturation, professional character art, clean solid-colored background, high-end storybook aesthetic, seamless finish",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "화풍",
+    "공통",
+    "디즈니",
+    "migrated"
+  ],
+  "settings": {
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 캐주얼 2.5D 화풍/공통 (디즈니 무선 스타일) / 추천 모델: Flux.2 [klein] (기존 Flux.1 [dev] 프롬프트에서 마이그레이션) / Klein 권장: Steps 4, 내장 distilled guidance, Sampler euler, Scheduler simple",
+  "source": "재작성 (원본: Flux/style/공통_캐주얼_2.5D_화풍.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "visual_style": [
+      "2.5d-slot-render"
+    ]
+  },
+  "management": {
+    "id": "2db161e3-4073-4231-89c6-f3e9bcf65935",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

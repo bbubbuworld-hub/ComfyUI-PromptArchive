@@ -1,0 +1,11 @@
+{
+  "field": "symbol_tier",
+  "description": "slot.asset_role이 'symbol'일 때 필수인 slot.symbol_tier 표준값.",
+  "values": [
+    { "value": "high", "meaning": "고배당 심볼" },
+    { "value": "middle", "meaning": "중배당 심볼" },
+    { "value": "low", "meaning": "저배당 심볼 (카드/숫자류 등)" },
+    { "value": "special", "meaning": "특수 심볼 (feature_types.json의 special_type 필수)" },
+    { "value": "not-applicable", "meaning": "symbol이 아닌 asset_role에 사용" }
+  ]
+}

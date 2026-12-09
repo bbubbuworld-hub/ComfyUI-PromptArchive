@@ -1,0 +1,53 @@
+{
+  "name": "따뜻한 골든아워 역광 (Warm Golden Hour Backlight)",
+  "model": "Qwen-Image",
+  "category": "lighting",
+  "positive": "warm golden hour backlighting, sun positioned behind the subject, soft golden rim light outlining the silhouette, warm orange and amber light rays, gentle lens flare, soft glowing atmosphere, warm color temperature",
+  "negative": "",
+  "tags": [
+    "라이팅",
+    "역광",
+    "골든아워"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 라이팅 (광원/색/분위기 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "dbbb9cbe-f43d-4d0b-b1df-fe39032eb48b",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

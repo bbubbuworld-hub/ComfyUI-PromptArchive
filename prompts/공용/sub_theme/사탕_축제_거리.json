@@ -1,0 +1,35 @@
+{
+  "name": "사탕 축제 거리 (Trick-or-Treat Street)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "decorated neighborhood street, carved jack-o'-lanterns on porches, string of orange lights, playful spooky-fun atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "핼러윈", "사탕축제거리", "halloween", "trick-or-treat-street"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 핼러윈 테마, theme_family=halloween)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "halloween",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "123566a3-1567-4678-9012-012345678901",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "f550372e-4287-4295-9c49-5803f7ad201b", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (halloween)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

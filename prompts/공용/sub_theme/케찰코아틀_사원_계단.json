@@ -1,0 +1,35 @@
+{
+  "name": "케찰코아틀 사원 계단 (Feathered Serpent Temple Steps)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "steep stone temple staircase, carved serpent head at the base, weathered stone steps, dramatic ascending perspective",
+  "negative": "",
+  "tags": ["서브테마", "아즈텍", "케찰코아틀사원계단", "aztec-maya", "feathered-serpent-temple-steps"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 아즈텍 테마, theme_family=aztec-maya)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "aztec-maya",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "567900da-b901-4012-3456-456789012345",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "d4c6f5a7-8b9e-4d0f-2a1b-4c5d6e7f8a9b", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (aztec-maya)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "사파리 지프 트레일 (Safari Jeep Trail)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "dusty dirt trail path, tire tracks through tall grass, distant baobab trees, open horizon vista, exploratory journey atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "사파리", "지프트레일", "safari", "safari-jeep-trail"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 사파리 테마, theme_family=safari)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "safari",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "89ac2d0d-e678-4234-5678-123456789012",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "b55cf8ac-687a-446b-9262-3f118d1b791d", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (safari)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

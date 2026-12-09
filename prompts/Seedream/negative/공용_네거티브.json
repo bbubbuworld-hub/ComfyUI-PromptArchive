@@ -1,0 +1,53 @@
+{
+  "name": "공용 네거티브 프롬프트 (Common Negative Prompt)",
+  "model": "Seedream",
+  "category": "negative",
+  "positive": "",
+  "negative": "watermark, signature, logo, text, username, lowres, low quality, worst quality, jpeg artifacts, blurry, noisy, grainy, extra fingers, extra limbs, deformed, disfigured, bad anatomy, mutated, duplicate, cropped, out of frame, dull colors, low contrast, muted colors, photorealistic, real photography, real human face, raw photo, realistic skin texture, thin sketch lines, hard outlines, unfinished, rough edges",
+  "tags": [
+    "공용",
+    "negative",
+    "네거티브"
+  ],
+  "settings": {
+    "cfg": 7,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "캐릭터/스타일별 전용 negative가 없을 때 기본으로 붙이는 범용 네거티브. 카테고리 무관하게 사용 가능. ※ 미사용: 이 모델은 별도 negative 슬롯 없는 단일 텍스트 노드 구조라 실제 워크플로우에는 연결되지 않음 (2026-07-16 확인).",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "40dc8344-aebc-49b3-804f-c8f6bdb4d508",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

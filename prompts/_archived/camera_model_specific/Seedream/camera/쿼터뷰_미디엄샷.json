@@ -1,0 +1,53 @@
+{
+  "name": "3/4 쿼터뷰 미디엄샷 (3/4 View Medium Shot)",
+  "model": "Seedream",
+  "category": "camera",
+  "positive": "three-quarter quarter view angle, medium shot framing, slightly turned pose perspective, balanced composition showing depth",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "쿼터뷰",
+    "미디엄샷"
+  ],
+  "settings": {
+    "cfg": 7,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 카메라 (시점/구도 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "6e183b1d-a031-4d7b-ae53-077c5ca3b684",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

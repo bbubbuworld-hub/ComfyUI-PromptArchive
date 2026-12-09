@@ -1,0 +1,35 @@
+{
+  "name": "사파리 캠프장 (Safari Campsite)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "rustic safari campsite, canvas tents, crackling campfire pit, wooden supply crates, adventurous outdoor atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "사파리", "캠프장", "safari", "safari-campsite"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 사파리 테마, theme_family=safari)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "safari",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "678a0beb-c456-4012-3456-901234567890",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "b55cf8ac-687a-446b-9262-3f118d1b791d", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (safari)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

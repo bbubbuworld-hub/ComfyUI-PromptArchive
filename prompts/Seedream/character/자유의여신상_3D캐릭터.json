@@ -1,0 +1,55 @@
+{
+  "name": "자유의 여신상 (3D 캐주얼 슬롯 스타일)",
+  "model": "Seedream",
+  "category": "character",
+  "positive": "Generate a high-quality 3D stylized character art of the Lady Liberty as a cheerful and friendly gaming mascot. She is wearing a mint-green draped toga dress and a matching seven-pointed crown. In her right hand, she holds a glowing golden torch with a vibrant orange flame that casts a warm glow on her face. Her expression is happy and smiling, with bright eyes and soft facial features. The art style features clean edges, soft volume, and a polished Pixar-style matte finish with subtle subsurface scattering. The character is centered and pops out from the background via a bright white rim light. The color palette is vibrant and saturated. Set against a solid-colored blue background for a clean slot symbol look. Please emphasize the subsurface scattering on the skin and the dynamic glow effect of the torch flame.",
+  "negative": "blurriness, artifacts, lowres, anatomical distortions",
+  "tags": [
+    "캐주얼_3D",
+    "캐릭터",
+    "자유의여신상",
+    "슬롯",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "cfg_range": "3.5-5.0",
+    "steps": 30,
+    "sampler_name": "euler"
+  },
+  "notes": "유형: 3D 캐주얼 슬롯 캐릭터 / 모델별 맞춤 튜닝 / 추천 설정: CFG 3.5-5.0, Steps 30, Sampler Euler / 참고 이미지: 03_참고_자료실/이미지_리소스/symbol_liberty.png (원본 경로, 미복사) / 원본 최종 업데이트: 2026-03-30",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_3D/캐릭터_테마/3d_자유의여신상.md",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "66f51979-e6cf-4b53-8fa8-920f2f1a42ba",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

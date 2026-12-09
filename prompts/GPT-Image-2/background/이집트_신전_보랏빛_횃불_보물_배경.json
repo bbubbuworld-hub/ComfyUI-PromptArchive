@@ -1,0 +1,50 @@
+{
+  "name": "이집트 신전 보랏빛 횃불 보물 배경",
+  "model": "GPT-Image-2",
+  "category": "background",
+  "positive": "Ancient Egyptian temple ruins, massive weathered sandstone columns carved with hieroglyphics, grand stone archway, epic wide environment shot, no characters, semi-realistic matte painting, cinematic game background art, detailed stone texture, atmospheric depth, volumetric lighting, high detail, professional environment concept art, overall violet and purple color grading, rows of glowing golden torches lining the walls, piles of glittering gold treasure and gems scattered on the floor, warm torchlight contrasting cool purple ambience, mystical treasure chamber atmosphere",
+  "negative": "cartoon, anime, flat colors, line art, sketch, blurry, low quality, watermark, text, logo, people, characters, modern buildings, cars, distorted architecture, oversaturated, noise",
+  "tags": [
+    "반실사",
+    "문명",
+    "이집트",
+    "배경"
+  ],
+  "settings": {},
+  "notes": "유형: 반실사 (문명 테마 - 배경) / Nano-Banana의 이미지 편집 지시문(\"전체적으로 보라색 기조로 바꿔줘\")을 서술형 T2I 프롬프트로 재작성. GPT Image 2는 샘플러/스텝 개념이 없는 API 모델이라 settings 비움.",
+  "source": "재작성 (원본: Nano-Banana/background/이집트_신전_보랏빛_횃불_보물_배경.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "asset_role": "background",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "ancient-civilization"
+  },
+  "management": {
+    "id": "17bd1350-7187-493f-8079-73c0f93c066d",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

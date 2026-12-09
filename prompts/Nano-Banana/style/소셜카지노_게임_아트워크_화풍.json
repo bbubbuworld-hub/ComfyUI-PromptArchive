@@ -1,0 +1,61 @@
+{
+  "name": "소셜카지노 게임 아트워크 화풍 (Social Casino Game Artwork Style)",
+  "model": "Nano-Banana",
+  "category": "style",
+  "positive": "텍스처도 디테일하게 유지해줘. 소셜카지노 게임 아트워크 화풍으로 바꿔.",
+  "negative": "",
+  "tags": [
+    "2.5D",
+    "화풍",
+    "소셜카지노",
+    "아트워크",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 5,
+    "cfg_range": "5.0-7.0",
+    "steps": 25,
+    "steps_range": "25-30",
+    "sampler_name": "dpmpp_sde",
+    "scheduler": "karras"
+  },
+  "notes": "유형: 2.5D 게임 아트워크 / 다른 모델용 프롬프트를 그대로 복사 (원래 추천 모델 범위 밖). 원본은 Seedream 이미지 편집 지시문 형태.",
+  "source": "복사 (원본: Seedream/style/소셜카지노_게임_아트워크_화풍.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "visual_style": [
+      "2.5d-slot-render",
+      "reward-focused-presentation"
+    ]
+  },
+  "management": {
+    "id": "51afa694-5318-43ff-813e-0940fc6a6574",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

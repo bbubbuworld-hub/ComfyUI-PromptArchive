@@ -1,0 +1,50 @@
+{
+  "name": "와일드 (Wild)",
+  "model": "공용",
+  "category": "role",
+  "positive": "wild symbol, bold eye-catching design, radiant glow effect, marked as a substitute symbol",
+  "negative": "",
+  "tags": [
+    "role",
+    "와일드"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: role (심볼 등급/특수 역할 요소만). 내부적으로 slot.symbol_tier=special, special_type=wild에 대응",
+  "source": "직접 작성",
+  "created": "2026-07-21",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "symbol",
+    "symbol_tier": "special",
+    "special_type": "wild",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "d8c2cb80-6740-481a-9d1a-0180169c5992",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-21",
+        "change": "최초 작성 (프로토타입)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

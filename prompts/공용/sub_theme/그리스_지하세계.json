@@ -1,0 +1,35 @@
+{
+  "name": "그리스 지하 세계 (Greek Underworld)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "shadowy underworld realm, dark obsidian rock formations, eerie blue-green glow, misty river crossing, ominous cavernous atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "그리스신화", "지하세계", "greek-mythology", "greek-underworld"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 그리스 신화 테마, theme_family=greek-mythology)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "greek-mythology",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "c3d4e5f6-7809-4a2b-b4c5-d6e7f8091a2b",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "0d26bd03-84ae-468a-a5cb-47a8265befa8", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (greek-mythology)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

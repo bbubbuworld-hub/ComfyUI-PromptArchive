@@ -1,0 +1,53 @@
+{
+  "name": "네온 블룸 (Neon Bloom)",
+  "model": "공용",
+  "category": "lighting_bloom",
+  "positive": "vivid neon bloom",
+  "negative": "",
+  "tags": [
+    "lighting",
+    "light-bloom",
+    "neon-bloom"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: lighting_bloom (빛 번짐 정도만, 렌즈플레어/파티클 배제)",
+  "source": "신규 작성 (Lighting Builder 전용)",
+  "created": "2026-07-22",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "555f197f-af5c-47bb-a12f-07124c354467",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-22",
+        "change": "Lighting Builder 노드 신규 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

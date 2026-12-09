@@ -1,0 +1,21 @@
+{
+  "name": "정면 클로즈업",
+  "model": "Flux",
+  "category": "camera",
+  "positive": "front view close-up shot, direct eye-level angle, centered framing, tight crop on face and upper body, shallow depth of field",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "클로즈업",
+    "정면"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 카메라 (시점/구도 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14"
+}

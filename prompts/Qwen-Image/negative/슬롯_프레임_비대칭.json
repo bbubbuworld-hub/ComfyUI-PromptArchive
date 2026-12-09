@@ -1,0 +1,52 @@
+{
+  "name": "슬롯 프레임 비대칭 (Slot Frame Asymmetry)",
+  "model": "Qwen-Image",
+  "category": "negative",
+  "positive": "",
+  "negative": "asymmetric frame, uneven border thickness, misaligned frame corners, warped bevel, inconsistent frame width, crooked ornament placement, lopsided decoration",
+  "tags": [
+    "negative",
+    "slot",
+    "social-casino",
+    "frame"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 슬롯 프레임 비대칭 오류 방지용 negative / Qwen-Image는 실제 negative 슬롯이 연결되어 사용 가능한 모델 / 슬롯 확장 4단계 샘플",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "36b1502c-1579-4a69-bbee-491347d5eb8e",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "최초 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

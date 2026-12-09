@@ -1,0 +1,35 @@
+{
+  "name": "은행 내부 (Western Bank Interior)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "old western bank interior, iron vault door, teller counter with brass grilles, stacked money bags, wooden ceiling fans, marble floor tiles",
+  "negative": "",
+  "tags": ["서브테마", "서부", "은행", "western", "bank-interior"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 서부 테마, theme_family=western)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "western",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "1e2f3a4b-5c6d-4e7f-8091-a2b3c4d5e6f7",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "ba7cbfc4-c517-41c8-a380-f37c44489b40", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (western)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

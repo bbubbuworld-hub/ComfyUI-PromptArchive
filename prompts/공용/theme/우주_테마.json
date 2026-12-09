@@ -1,0 +1,54 @@
+{
+  "name": "우주 테마 (Cosmic Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Cosmic space theme, futuristic space station architecture, galaxy and nebula backdrop patterns, holographic neon panel ornamentation, metallic sci-fi surface textures, constellation motifs, deep purple and cyan color palette with electric blue accents",
+  "negative": "",
+  "tags": [
+    "테마",
+    "우주",
+    "SF"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "space-scifi",
+    "subtheme": "cosmic-scifi",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "f6e8b7c9-0d1a-4f2b-4c3d-6e7f8a9b0c1d",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "신규 테마 추가 (슬롯게임 활용도 A등급 우선순위)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

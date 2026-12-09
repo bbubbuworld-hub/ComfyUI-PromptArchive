@@ -1,0 +1,35 @@
+{
+  "name": "묘지 철문 (Graveyard Iron Gate)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "rusted wrought iron graveyard gate, weathered stone pillars, creeping fog at the threshold, ominous entrance atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "핼러윈", "묘지철문", "halloween", "graveyard-iron-gate"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 핼러윈 테마, theme_family=halloween, gate_allowed=true)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "halloween",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": true
+  },
+  "management": {
+    "id": "234677b4-2678-4789-0123-123456789012",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "f550372e-4287-4295-9c49-5803f7ad201b", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (halloween), gate_allowed=true", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

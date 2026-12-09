@@ -1,0 +1,25 @@
+{
+  "name": "이집트 날개 스카라베 심볼",
+  "model": "Flux",
+  "category": "misc",
+  "positive": "A detailed winged scarab beetle amulet, ancient Egyptian jewelry style, stylized 2.5d game icon, polished gold frame with symmetrical design, vibrant blue beetle shell with fine vertical lines, wings spread wide with feathers, cyan and blue gradient feathers with red tips, holding a red gemstone at the top, clean white background, sharp studio lighting, high contrast",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "소품",
+    "심볼",
+    "이집트",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "width": 2048,
+    "height": 2048
+  },
+  "notes": "유형: 캐주얼 2.5D (소품 테마) / 추천 모델: Flux.1 / Qwen-Image-Edit-2512 / CFG 3.5, Steps 25, Sampler euler, Scheduler simple / Size Preset 2048x2048 (1:1)",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_2.5D/소품_테마/이집트_날개_스카라베_심볼.txt",
+  "created": "2026-07-09"
+}

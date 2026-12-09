@@ -1,0 +1,35 @@
+{
+  "name": "연금술 실험실 (Alchemist's Laboratory)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "cluttered alchemy laboratory, bubbling potion cauldrons, shelved glass vials, glowing magical vapor, experimental mystical atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "판타지마법", "연금술실험실", "fantasy-magic", "alchemists-laboratory"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 판타지 마법 테마, theme_family=fantasy-magic)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "fantasy-magic",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "789122b1-7123-4678-5678-678901234567",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "e8a71df0-4f3d-497a-9264-cf2340b82d19", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (fantasy-magic)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

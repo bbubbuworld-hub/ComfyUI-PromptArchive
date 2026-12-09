@@ -1,0 +1,54 @@
+{
+  "name": "하마를 탄 뱅커 캐릭터 (동물/자연)",
+  "model": "Z-Image",
+  "category": "character",
+  "positive": "The image of a bancar character riding on the back of a hippo character and speeding through the grasslands of Africa.",
+  "negative": "",
+  "tags": [
+    "캐주얼_3D",
+    "동물자연",
+    "하마",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 캐주얼 일러스트 / 추천 모델: Flux.1 / Z-Image / CFG 3.5, Steps 25, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_3d/동물_자연_테마/3d_하마.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "ea67fe9f-c953-4b84-85d5-b52ab7cb3b88",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

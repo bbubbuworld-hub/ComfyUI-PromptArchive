@@ -1,0 +1,60 @@
+{
+  "name": "공통 소셜카지노 슬롯 캐릭터 화풍 (Common Social Casino Slot Character Style)",
+  "model": "Qwen-Image",
+  "category": "style",
+  "positive": "stylized slot machine character, painterly 3D illustration style, strong volume but simplified material shading, illustration lighting, controlled highlights, soft gradient shading, reduced ambient occlusion, subtle depth shading, vibrant colors, polished casino game character art, solid-colored background",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "화풍",
+    "소셜카지노",
+    "슬롯",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 3D 게임 자산 / 다른 모델용 프롬프트를 그대로 복사 (모델별 화풍 커버리지 확장)",
+  "source": "복사 (원본: GPT-Image-2/style/소셜카지노_슬롯_캐릭터_화풍.json)",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "visual_style": [
+      "2.5d-slot-render",
+      "reward-focused-presentation",
+      "character-focused"
+    ]
+  },
+  "management": {
+    "id": "a3c4d5e6-f7a8-4b9c-0d1e-2f3a4b5c6d7e",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "모델별 화풍 커버리지 확장 (테마-화풍 매칭 범용화)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "가면 무도회장 (Masquerade Ballroom)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "grand masquerade ballroom, ornate mask display stands, glittering chandelier lighting, polished dance floor, mysterious festive elegance",
+  "negative": "",
+  "tags": ["서브테마", "리우카니발", "가면무도회", "latin-carnival", "masquerade-ballroom"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 리우 카니발 테마, theme_family=latin-carnival)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "latin-carnival",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "def17852-3567-4789-abcd-012345678901",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "c9b1e0f2-3a4d-4c5e-7f6a-9b0c1d2e3f4a", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (latin-carnival)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

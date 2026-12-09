@@ -1,0 +1,35 @@
+{
+  "name": "해저 보물창고 (Underwater Treasure Vault)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "sunken treasure chamber, scattered gold coins and pearls on the seabed, old shipwreck fragments, shimmering light rays",
+  "negative": "",
+  "tags": ["서브테마", "아틀란티스", "해저보물창고", "underwater", "underwater-treasure-vault"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 아틀란티스 테마, theme_family=underwater)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "underwater",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "51223344-7865-4334-5243-253647586971",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "e5d7a6b8-9c0f-4e1a-3b2c-5d6e7f8a9b0c", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (underwater)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

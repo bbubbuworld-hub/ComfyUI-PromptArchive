@@ -1,0 +1,35 @@
+{
+  "name": "제우스 신전 (Temple of Zeus)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "grand temple facade, colossal marble statue silhouette, towering fluted columns, ceremonial altar, dramatic sunbeam lighting",
+  "negative": "",
+  "tags": ["서브테마", "그리스신화", "제우스신전", "greek-mythology", "temple-of-zeus"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 그리스 신화 테마, theme_family=greek-mythology)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "greek-mythology",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "90a1b2c3-d465-4f70-8192-a3b4c5d6e7f8",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "0d26bd03-84ae-468a-a5cb-47a8265befa8", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (greek-mythology)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

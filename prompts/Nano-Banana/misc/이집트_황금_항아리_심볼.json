@@ -1,0 +1,63 @@
+{
+  "name": "이집트 황금 항아리 심볼",
+  "model": "Nano-Banana",
+  "category": "misc",
+  "positive": "A polished golden ancient Egyptian urn, casual 2.5d game icon style, centered winged scarab beetle emblem on the body with a red ruby and blue wings, geometric turquoise and royal blue triangle patterns around the rim, two curved golden handles on sides, glowing golden sparkles emitting from the open top, smooth glossy metallic gold textures, high contrast, clean vector-slick shading, solid dark purple background, premium mobile game asset, masterpiece, 4k",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "소품",
+    "심볼",
+    "이집트",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 5,
+    "cfg_range": "5.0-7.0",
+    "steps": 25,
+    "steps_range": "25-30",
+    "sampler_name": "dpmpp_sde",
+    "scheduler": "karras",
+    "width": 2048,
+    "height": 2048
+  },
+  "notes": "유형: 캐주얼 2.5D (소품 테마) / 다른 모델용 프롬프트를 그대로 복사 (원래 추천 모델 범위 밖) / Size Preset 2048x2048 (1:1)",
+  "source": "복사 (원본: Qwen-Image·Flux 계열/misc/이집트_황금_항아리_심볼.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "asset_role": "symbol",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "ancient-civilization",
+    "materials": [
+      "polished-gold"
+    ]
+  },
+  "management": {
+    "id": "0b742afa-33f2-4833-85cc-3656ee2d0534",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

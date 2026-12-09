@@ -1,0 +1,35 @@
+{
+  "name": "왕실 연회장 (Royal Banquet Hall)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "opulent banquet hall, long feast table with candelabras, high vaulted ceiling, hanging tapestries, grand chandelier lighting",
+  "negative": "",
+  "tags": ["서브테마", "중세왕국", "연회장", "medieval-kingdom", "royal-banquet-hall"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 중세 왕국 테마, theme_family=medieval-kingdom)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "medieval-kingdom",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "40112233-6754-4223-4132-142536475869",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "a7f9c8d0-1e2b-4a3c-5d4e-7f8a9b0c1d2e", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (medieval-kingdom)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "description": "scripts/validate_prompts.py가 구현하는 규칙의 기계 판독용 목록. 상세 설명은 docs/SLOT_VALIDATION_RULES.md.",
+  "required": [
+    "json_parse_ok",
+    "required_fields_present",
+    "model_matches_parent_folder",
+    "category_matches_parent_folder",
+    "shared_theme_model_is_공용",
+    "created_date_format",
+    "positive_not_empty",
+    "tags_is_array"
+  ],
+  "warning": [
+    "slot_object_missing_for_slot_tagged_file",
+    "symbol_tier_missing_for_symbol_role",
+    "special_type_missing_for_special_tier",
+    "theme_mixed_with_style_camera_lighting_terms",
+    "style_or_quality_mixed_with_theme_terms",
+    "duplicate_name",
+    "duplicate_positive",
+    "negative_notes_missing_workflow_link_info"
+  ]
+}

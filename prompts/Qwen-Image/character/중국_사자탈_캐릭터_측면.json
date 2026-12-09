@@ -1,0 +1,52 @@
+{
+  "name": "중국 사자탈 캐릭터 측면 뷰 (반실사)",
+  "model": "Qwen-Image",
+  "category": "character",
+  "positive": "(Please change the viewpoint so that the sides of the lion mask character can be seen.:1.6)",
+  "negative": "",
+  "tags": [
+    "반실사",
+    "전통문화",
+    "사자탈",
+    "이미지편집",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 1,
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "lora": "qwen\\Qwen-Image-Lightning-4steps-V1.0.safetensors",
+    "lora_strength": 0.6,
+    "clip": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+    "vae": "qwen\\qwen_image_vae.safetensors"
+  },
+  "notes": "유형: 반실사 (전통/문화 테마) / 추천 모델: Qwen\\qwen_image_edit_fp8_e4m3fn.safetensors / CFG 1.0, Steps 4, Sampler euler, Scheduler simple / LoRA: qwen\\Qwen-Image-Lightning-4steps-V1.0.safetensors (Strength 0.6) / CLIP: qwen_2.5_vl_7b_fp8_scaled.safetensors / VAE: qwen\\qwen_image_vae.safetensors",
+  "source": "comfyui_prompt/02_프롬프트_보관소/반실사/전통_문화_테마/중국_사자탈_캐릭터_측면_화풍.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "chinese-fortune",
+    "subtheme": "lion-dance",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "7a7fbe7a-1b9c-4338-a155-f441ec6bf927",
+    "version": 1,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      { "version": 1, "date": "2026-07-20", "change": "5A 파일럿 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)", "by": "claude" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

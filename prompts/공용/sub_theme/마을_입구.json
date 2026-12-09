@@ -1,0 +1,58 @@
+{
+  "name": "마을 입구 (Town Entrance)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "western town entrance, wooden welcome arch signpost, hitching posts, dusty main street leading into town, weathered wooden buildings lining the entrance, saloon sign visible in the distance",
+  "negative": "",
+  "tags": [
+    "서브테마",
+    "서부",
+    "마을입구",
+    "western",
+    "town-entrance"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 서브테마 (상위 테마: 서부 테마, theme_family=western). 게이트 방지 규칙 예외 대상 — 입구 자체가 핵심 요소이므로 gate_allowed=true.",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "western",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": true
+  },
+  "management": {
+    "id": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [
+      { "id": "ba7cbfc4-c517-41c8-a380-f37c44489b40", "relation": "sub-theme-of" }
+    ],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-08-06",
+        "change": "sub_theme 기능 최소 테스트 세트 (western, gate_allowed=true)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

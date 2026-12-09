@@ -1,0 +1,64 @@
+{
+  "name": "이집트 날개 스카라베 심볼",
+  "model": "Z-Image",
+  "category": "misc",
+  "positive": "A detailed winged scarab beetle amulet, ancient Egyptian jewelry style, stylized 2.5d game icon, polished gold frame with symmetrical design, vibrant blue beetle shell with fine vertical lines, wings spread wide with feathers, cyan and blue gradient feathers with red tips, holding a red gemstone at the top, clean white background, sharp studio lighting, high contrast",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "소품",
+    "심볼",
+    "이집트",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 1.5,
+    "cfg_range": "1.5-2.0",
+    "steps": 4,
+    "steps_range": "4-8",
+    "sampler_name": "euler_ancestral",
+    "scheduler": "karras",
+    "width": 2048,
+    "height": 2048
+  },
+  "notes": "유형: 캐주얼 2.5D (소품 테마) / 다른 모델용 프롬프트를 그대로 복사 (원래 추천 모델 범위 밖) / Size Preset 2048x2048 (1:1)",
+  "source": "복사 (원본: Qwen-Image·Flux·GPT-Image-2/misc/이집트_날개_스카라베_심볼.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "asset_role": "symbol",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "ancient-civilization",
+    "materials": [
+      "polished-gold",
+      "gemstone-cluster"
+    ]
+  },
+  "management": {
+    "id": "bfe7276a-0ce9-43ec-9d38-8d79639989d3",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

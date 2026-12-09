@@ -1,0 +1,19 @@
+{
+  "field": "visual_style",
+  "description": "slot.visual_style 배열 표준값. 회사명 대신 관찰 가능한 시각 특성으로 표현 (SLOT_COMPANY_REFERENCES.md 참고).",
+  "values": [
+    "north-american-casual",
+    "premium-land-based-casino",
+    "2.5d-slot-render",
+    "classic-video-reel",
+    "high-decoration-density",
+    "mobile-readability",
+    "reward-focused-presentation",
+    "live-event-vfx",
+    "character-focused",
+    "premium-gold-material",
+    "clear-mobile-silhouette",
+    "soft-cel-shaded",
+    "hyper-casual-flat"
+  ]
+}

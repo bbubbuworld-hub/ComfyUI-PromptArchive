@@ -1,0 +1,55 @@
+{
+  "name": "탑다운 뷰 (Top-down View)",
+  "model": "Nano-Banana",
+  "category": "camera",
+  "positive": "top-down bird's eye view angle, overhead perspective, full body visible from above, wide environmental framing",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "탑뷰",
+    "구도"
+  ],
+  "settings": {
+    "cfg": 5,
+    "cfg_range": "5.0-7.0",
+    "steps": 25,
+    "steps_range": "25-30",
+    "sampler_name": "dpmpp_sde",
+    "scheduler": "karras"
+  },
+  "notes": "유형: 카메라 (시점/구도 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "b085e9a0-e43a-463a-adfb-557409d1e48e",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

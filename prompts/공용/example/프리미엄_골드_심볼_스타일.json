@@ -1,0 +1,48 @@
+{
+  "name": "프리미엄 골드 심볼 스타일",
+  "model": "공용",
+  "category": "example",
+  "positive": "polished gold surface with warm reflective highlights, glowing gemstone accents, radiant celebratory glow emanating from behind, clean beveled edges, premium slot game rendering, strong readable silhouette",
+  "negative": "",
+  "tags": [
+    "preset",
+    "스타일템플릿",
+    "골드"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "v3에서 preset 기능 자체가 제거되어 example 폴더로 이동됨 — material/style 등과 조합할 때 스타일 문구를 어떻게 쓰는지 참고용 예시. 어떤 INPUT_DEFINITIONS에도 subpath='example' 참조 없어 Prompt Builder 드롭다운엔 노출 안 됨",
+  "source": "재작성 (v3, 원래 '이집트 잭팟 심볼 프리셋'에서 이집트/잭팟 등 subject·theme 요소를 제거하고 스타일 요소만 추출)",
+  "created": "2026-07-21",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "materials": ["polished-gold", "gemstone-cluster"],
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "a2407849-f448-45f3-b804-ca9d9f6897cf",
+    "version": 3,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      { "version": 1, "date": "2026-07-21", "change": "최초 작성 (프로토타입 preset)", "by": "claude" },
+      { "version": 2, "date": "2026-07-21", "change": "v3 재설계: 완성형 프롬프트(이집트 잭팟 심볼)에서 순수 스타일 템플릿으로 전환. subject/theme 요소 제거, 재질·마감·렌더링 특성만 남김. 파일명 변경 (이집트_잭팟_심볼.json → 프리미엄_골드_심볼_스타일.json), id는 유지", "by": "claude" },
+      { "version": 3, "date": "2026-07-21", "change": "preset 기능 자체를 Artwork Generator에서 제거하기로 결정 (다른 modifier 카테고리와 내용 중복 우려) → slot_presets에서 example 폴더로 이동, category 필드 갱신. positive/tags 등 콘텐츠는 무변경, id 유지", "by": "claude" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

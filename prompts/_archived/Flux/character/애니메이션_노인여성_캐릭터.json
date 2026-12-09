@@ -1,0 +1,22 @@
+{
+  "name": "애니메이션 노인 여성 캐릭터",
+  "model": "Flux",
+  "category": "character",
+  "positive": "Beautiful American cheerful old middle aged female animated character (70 years old, adult, symmetrical face, full body), wearing wide brimmed straw hat, round gold glasses, red scarf, red short sleeve shirt, blue denim apron dress, brown work boots, short wavy grey hair swept under hat, stylized 3d cartoon character",
+  "negative": "",
+  "tags": [
+    "카툰_애니메이션",
+    "캐릭터",
+    "노인여성",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 7,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 애니메이션 스타일 / 추천 모델: Pony Diffusion V6 / Flux.1 / CFG 7.0, Steps 25, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/카툰_애니메이션/애니메이션_노인_여성_캐릭터.txt",
+  "created": "2026-07-09"
+}

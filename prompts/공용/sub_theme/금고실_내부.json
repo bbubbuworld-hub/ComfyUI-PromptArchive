@@ -1,0 +1,35 @@
+{
+  "name": "금고실 내부 (Vault Chamber Interior)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "reinforced steel vault chamber, rows of safety deposit boxes, dim security lighting, polished metal flooring, high-security atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "다이아몬드금고", "금고실", "wealth-jackpot", "vault-chamber"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 다이아몬드 금고 테마, theme_family=wealth-jackpot)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "wealth-jackpot",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "e0f10233-4456-4789-abcd-0123456789ab",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "b2a4d3e5-6f7c-4b8d-0e9f-2a3b4c5d6e7f", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (wealth-jackpot)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

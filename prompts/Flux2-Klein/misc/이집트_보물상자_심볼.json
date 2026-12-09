@@ -1,0 +1,61 @@
+{
+  "name": "이집트 보물상자 심볼",
+  "model": "Flux2-Klein",
+  "category": "misc",
+  "positive": "An ancient Egyptian treasure chest, casual 2.5d game symbol style, deep blue lapis lazuli stone texture with fine cracks, thick polished gold frame, a large oval red ruby gem at the top center, golden shield with ankh symbol on front, engraved golden eye of horus on the side, soft volumetric lighting, high contrast, dark studio gradient background, clean edges, premium game asset",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "소품",
+    "심볼",
+    "이집트",
+    "migrated"
+  ],
+  "settings": {
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "width": 2048,
+    "height": 2048
+  },
+  "notes": "유형: 캐주얼 2.5D (소품 테마) / 추천 모델: Flux.2 [klein] (기존 Flux.1 [dev] 프롬프트에서 마이그레이션) / Klein 권장: Steps 4, 내장 distilled guidance, Sampler euler, Scheduler simple / Size Preset 2048x2048 (1:1)",
+  "source": "재작성 (원본: Flux 계열/misc/이집트_보물상자_심볼.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "asset_role": "symbol",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "ancient-civilization",
+    "materials": [
+      "polished-gold",
+      "gemstone-cluster"
+    ]
+  },
+  "management": {
+    "id": "c277f79b-1c53-43fb-b149-8dc4829a0d3b",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

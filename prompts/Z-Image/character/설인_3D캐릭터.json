@@ -1,0 +1,54 @@
+{
+  "name": "설인 3D 캐릭터 (몬스터)",
+  "model": "Z-Image",
+  "category": "character",
+  "positive": "A fluffy yeti monster character, extremely soft white fur texture, expressive and joyful facial expression, stylized 3d, vibrant colors, polished character art, soft volumetric shading, bright ambient lighting, solid-colored background",
+  "negative": "worst quality, low quality, normal quality, watermark, extrafingers, sharp edges, dark atmosphere",
+  "tags": [
+    "캐주얼_3D",
+    "몬스터",
+    "설인",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 7,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 3D 카툰 캐릭터 자산 / 추천 모델: Z-Image / Qwen-Image-Edit-2512 / CFG 7.0, Steps 25, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_3d/몬스터_테마/3d_설인.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "c54848d2-de66-431b-b355-ab8c5be1e4ae",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

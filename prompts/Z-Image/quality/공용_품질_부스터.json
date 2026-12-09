@@ -1,0 +1,55 @@
+{
+  "name": "공용 품질 부스터 프롬프트 (Common Quality Booster Prompt)",
+  "model": "Z-Image",
+  "category": "quality",
+  "positive": "masterpiece, best quality, ultra detailed, high resolution, professional game asset illustration, clean polished rendering, sharp focus, vibrant highly saturated colors, high contrast, smooth gradients, glossy clean surfaces, no noise, no artifacts",
+  "negative": "",
+  "tags": [
+    "공용",
+    "quality",
+    "품질부스터"
+  ],
+  "settings": {
+    "cfg": 1.5,
+    "cfg_range": "1.5-2.0",
+    "steps": 4,
+    "steps_range": "4-8",
+    "sampler_name": "euler_ancestral",
+    "scheduler": "karras"
+  },
+  "notes": "positive 프롬프트 뒤에 이어붙여 쓰는 범용 품질 부스터. 캐릭터/스타일/배경 등 카테고리 무관하게 사용 가능.",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "f65db523-17a7-47be-9e01-89c6fdb0a0fc",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

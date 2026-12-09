@@ -1,0 +1,65 @@
+{
+  "name": "중세 왕국 테마 (Medieval Kingdom Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Medieval kingdom theme, stone castle wall architecture, heraldic banner and crest ornamentation, tapestry and stained glass motifs, wrought iron gate details, torch-lit stone corridor backdrop elements, deep crimson and grey color palette with iron and gold accents",
+  "backdrop_phrases": [
+    "stone castle wall architecture",
+    "wrought iron gate details",
+    "torch-lit stone corridor backdrop elements"
+  ],
+  "negative": "",
+  "tags": [
+    "테마",
+    "중세",
+    "왕국"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "medieval-kingdom",
+    "subtheme": "medieval-castle",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "a7f9c8d0-1e2b-4a3c-5d4e-7f8a9b0c1d2e",
+    "version": 2,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "신규 테마 추가 (슬롯게임 활용도 A등급 우선순위)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-08-10",
+        "change": "backdrop_phrases 추가 (B안 파일럿). positive 원문은 무변경 — suppress_parent_backdrop=true인 sub_theme 선택 시에만 nodes.py가 제거 적용",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

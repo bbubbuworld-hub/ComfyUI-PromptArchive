@@ -1,0 +1,63 @@
+{
+  "name": "슬롯 북미 캐주얼 2.5D (North American Slot Casual 2.5D)",
+  "model": "Qwen-Image",
+  "category": "style",
+  "positive": "high-quality casual 2.5D slot game render, clean bevels and soft global illumination, bright saturated colors, minimal black outlines, smooth polished surface shading, clear readable silhouette optimized for small mobile screens, appealing rounded character/object design, professional social-casino game art finish",
+  "negative": "",
+  "tags": [
+    "style",
+    "slot",
+    "social-casino",
+    "casual"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 슬롯게임 전용 아트 스타일 (북미 캐주얼 2.5D) / 슬롯 확장 4단계 샘플",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "visual_style": [
+      "north-american-casual",
+      "2.5d-slot-render",
+      "mobile-readability",
+      "clear-mobile-silhouette"
+    ],
+    "reference_companies": [],
+    "reference_traits": [
+      "north-american-casual",
+      "mobile-readability"
+    ],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "8d41e6d9-53f6-48c3-9a8e-b3affbb865cf",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "최초 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

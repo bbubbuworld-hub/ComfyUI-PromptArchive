@@ -1,0 +1,35 @@
+{
+  "name": "사랑의 문 (Heart Gate Archway)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "heart-shaped floral archway entrance, intertwined rose vine framing, soft pink ribbon accents, romantic threshold atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "발렌타인", "사랑의문", "valentine", "heart-gate-archway"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 발렌타인 테마, theme_family=valentine). 게이트 자체가 핵심 요소이므로 gate_allowed=true.",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "valentine",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": true
+  },
+  "management": {
+    "id": "4568efc9-a234-4ef0-1234-789012345678",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "a0e4ace4-e171-4a5d-a611-d5c67f07b18f", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (valentine), gate_allowed=true", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

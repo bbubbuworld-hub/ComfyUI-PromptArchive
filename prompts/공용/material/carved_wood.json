@@ -1,0 +1,53 @@
+{
+  "name": "조각 목재 (Carved Wood)",
+  "model": "공용",
+  "category": "material",
+  "positive": "carved wooden surface, visible natural grain, gently sculpted details",
+  "negative": "",
+  "tags": [
+    "material",
+    "wood"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: material (표면 재질 요소만, 화풍/색조 고정 표현 배제)",
+  "source": "직접 작성",
+  "created": "2026-07-21",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "materials": [
+      "carved-wood"
+    ],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "5efd5147-6a6a-4f73-9eb6-4ffac611eeed",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-21",
+        "change": "최초 작성 (v3 material 카테고리)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

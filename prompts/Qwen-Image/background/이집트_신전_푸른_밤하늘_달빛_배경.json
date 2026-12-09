@@ -1,0 +1,55 @@
+{
+  "name": "이집트 신전 푸른 밤하늘 달빛 배경",
+  "model": "Qwen-Image",
+  "category": "background",
+  "positive": "Ancient Egyptian temple ruins, massive weathered sandstone columns carved with hieroglyphics, grand stone archway, epic wide environment shot, no characters, semi-realistic matte painting, cinematic game background art, detailed stone texture, atmospheric depth, volumetric lighting, high detail, professional environment concept art, deep blue night sky, bright glowing full moon, twinkling stars, cool blue moonlight washing over the stone, soft blue rim lighting, serene mysterious atmosphere, cool color palette",
+  "negative": "cartoon, anime, flat colors, line art, sketch, blurry, low quality, watermark, text, logo, people, characters, modern buildings, cars, distorted architecture, oversaturated, noise",
+  "tags": [
+    "반실사",
+    "문명",
+    "이집트",
+    "배경"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 반실사 (문명 테마 - 배경) / Nano-Banana의 이미지 편집 지시문(\"달이 빛나는 푸른 밤으로 만들어줘\")을 서술형 T2I 프롬프트로 재작성",
+  "source": "재작성 (원본: Nano-Banana/background/이집트_신전_푸른_밤하늘_달빛_배경.json)",
+  "created": "2026-07-13",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "asset_role": "background",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "ancient-civilization"
+  },
+  "management": {
+    "id": "70bc0cfe-f880-42b4-865b-b63b9e6c25c7",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

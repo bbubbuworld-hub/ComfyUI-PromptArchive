@@ -1,0 +1,35 @@
+{
+  "name": "금고 문 (Vault Door)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "massive circular vault door mechanism, thick rotating steel bolts, embedded combination dial, reinforced door frame, imposing security entrance",
+  "negative": "",
+  "tags": ["서브테마", "다이아몬드금고", "금고문", "wealth-jackpot", "vault-door"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 다이아몬드 금고 테마, theme_family=wealth-jackpot). 게이트 자체가 핵심 요소이므로 gate_allowed=true.",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "wealth-jackpot",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": true
+  },
+  "management": {
+    "id": "24356677-889a-4bcd-ef01-456789abcdef",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "b2a4d3e5-6f7c-4b8d-0e9f-2a3b4c5d6e7f", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (wealth-jackpot), gate_allowed=true", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

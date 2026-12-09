@@ -1,0 +1,54 @@
+{
+  "name": "아즈텍 테마 (Aztec Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Ancient Aztec and Maya civilization theme, stepped pyramid architecture, jade and turquoise ornamentation, feathered serpent motifs, jungle vine and stone carving details, sun stone calendar backdrop elements, deep jade green and blood red color palette with gold accents",
+  "negative": "",
+  "tags": [
+    "테마",
+    "아즈텍",
+    "문명"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "aztec-maya",
+    "subtheme": "ancient-civilization",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "d4c6f5a7-8b9e-4d0f-2a1b-4c5d6e7f8a9b",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "신규 테마 추가 (슬롯게임 활용도 S등급 우선순위)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

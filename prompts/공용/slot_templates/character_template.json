@@ -1,0 +1,50 @@
+{
+  "name": "<표시 이름>",
+  "model": "<소속 모델명, 예: Qwen-Image>",
+  "category": "character",
+  "positive": "<영어 프롬프트: 캐릭터 외형/복장/포즈/스타일>",
+  "negative": "",
+  "tags": ["slot", "social-casino", "<테마 태그>"],
+  "settings": {
+    "cfg": null,
+    "steps": null,
+    "sampler_name": null,
+    "scheduler": null
+  },
+  "notes": "<참고 메모>",
+  "source": "직접 작성",
+  "created": "YYYY-MM-DD",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "<themes.json 표준값>",
+    "subtheme": "<자유 텍스트>",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "visual_style": ["<art_directions.json 표준값>"],
+    "reference_companies": [],
+    "reference_traits": ["<art_directions.json 표준값>"],
+    "view": "<예: front-quarter>",
+    "composition": "<예: single-centered-object>",
+    "materials": ["<materials.json 참고>"],
+    "palette": ["<색상>"],
+    "readability": "mobile-high",
+    "complexity": "medium",
+    "usage": ["base-game"],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "<UUID4 생성 — 최초 1회 부여, 이후 변경 금지>",
+    "version": 1,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      { "version": 1, "date": "YYYY-MM-DD", "change": "최초 작성", "by": "<user 또는 claude>" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

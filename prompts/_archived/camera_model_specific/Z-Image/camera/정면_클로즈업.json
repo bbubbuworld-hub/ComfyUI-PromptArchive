@@ -1,0 +1,55 @@
+{
+  "name": "정면 클로즈업 (Front-facing Close-up)",
+  "model": "Z-Image",
+  "category": "camera",
+  "positive": "front view close-up shot, direct eye-level angle, centered framing, tight crop on face and upper body, shallow depth of field",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "클로즈업",
+    "정면"
+  ],
+  "settings": {
+    "cfg": 1.5,
+    "cfg_range": "1.5-2.0",
+    "steps": 4,
+    "steps_range": "4-8",
+    "sampler_name": "euler_ancestral",
+    "scheduler": "karras"
+  },
+  "notes": "유형: 카메라 (시점/구도 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "552aec72-9dbc-4e00-8a19-70997cb47bb4",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "정면 전체 구도 (Front-facing Full Shot)",
+  "model": "공용",
+  "category": "camera",
+  "positive": "camera positioned directly in front of the subject, camera at eye level with a level viewing angle, looking straight ahead",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "정면",
+    "전체구도"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: camera (방향/거리/높이/투영 방식만, composition과 역할 미중복). 공용 통합 (2026-07-24) — 구 모델별 camera는 _archived/camera_model_specific/<모델명>/camera/ (Qwen-Image/Z-Image/Nano-Banana/Seedream/Flux2-Klein/GPT-Image-2)에 원본 그대로 보존.",
+  "source": "공용 통합 신규 작성 (구 모델별 camera 18개 대체)",
+  "created": "2026-07-24",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "25c7f1d4-da47-4216-ad94-36999e08b8c0",
+    "version": 3,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-24",
+        "change": "camera 공용 통합 신규 작성 (구 모델별 18개 → 공용 13개)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-08-11",
+        "change": "positive 강화 — 기존 문구가 View direction만 다루고 Camera elevation(eye-level)을 전혀 명시하지 않아 high-angle로 해석되는 문제 발견. eye level/level viewing angle을 명시적으로 추가. Nile/Egypt 등 소재어는 넣지 않아 모든 Theme/Sub Theme에 공용으로 재사용 가능. positive 부정 표현('neither elevated nor low') 없이 LEVEL 상태를 직접 정의하는 방식으로 작성",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-08-14",
+        "change": "Camera에서 Framing(medium/close/full subject) 표현 제거 — Framing은 Composition이 전담하도록 역할 분리 (View direction/Elevation/Perspective만 Camera에 남김). Composition JSON은 이번 라운드에서 미변경",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

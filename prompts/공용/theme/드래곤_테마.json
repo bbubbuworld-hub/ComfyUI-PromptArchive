@@ -1,0 +1,54 @@
+{
+  "name": "드래곤 테마 (Dragon Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Dragon fantasy theme, ancient dragon lair and volcanic mountain setting, dragon scale texture and claw motifs, fire and ember ornamentation, hoarded treasure and gemstone backdrop elements, deep crimson and obsidian black color palette with molten gold accents, powerful mythical atmosphere",
+  "negative": "",
+  "tags": [
+    "테마",
+    "드래곤",
+    "판타지"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "dragons",
+    "subtheme": "dragon-lair",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "ae5277a5-5c11-4096-b9c0-fd6a80b8826f",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "최초 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "아일랜드 행운 테마 (Irish Luck Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Irish luck and folklore theme, lush green rolling hills, four-leaf clover and shamrock motifs, rainbow and pot-of-gold imagery, Celtic knot ornamentation, leprechaun folklore elements, vibrant green color palette with gold accents, whimsical lucky atmosphere",
+  "negative": "",
+  "tags": [
+    "테마",
+    "아일랜드",
+    "행운"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "irish-luck",
+    "subtheme": "clover-and-rainbow",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "d9d5c670-8e36-4e4d-b9e5-748e42bf83e1",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "최초 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

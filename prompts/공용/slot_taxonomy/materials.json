@@ -1,0 +1,22 @@
+{
+  "field": "materials",
+  "description": "slot.materials 배열에서 참고하는 소재 어휘 후보 (자유 확장 가능, 완전 고정 목록 아님).",
+  "values": [
+    "polished-gold",
+    "brushed-gold",
+    "red-enamel",
+    "jade",
+    "ruby",
+    "sapphire",
+    "emerald",
+    "pearl",
+    "silver",
+    "bronze",
+    "wood-carved",
+    "stone-carved",
+    "fabric-velvet",
+    "leather",
+    "glass-crystal",
+    "gemstone-cluster"
+  ]
+}

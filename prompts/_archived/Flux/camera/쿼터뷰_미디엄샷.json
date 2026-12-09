@@ -1,0 +1,21 @@
+{
+  "name": "3/4 쿼터뷰 미디엄샷",
+  "model": "Flux",
+  "category": "camera",
+  "positive": "three-quarter quarter view angle, medium shot framing, slightly turned pose perspective, balanced composition showing depth",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "쿼터뷰",
+    "미디엄샷"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 카메라 (시점/구도 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14"
+}

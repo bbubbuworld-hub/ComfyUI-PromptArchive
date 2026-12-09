@@ -1,0 +1,35 @@
+{
+  "name": "박쥐 동굴 (Bat Cave Hollow)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "dark hollow cave interior, hanging bat colonies, damp dripping stone walls, faint moonlight seep, eerie subterranean atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "핼러윈", "박쥐동굴", "halloween", "bat-cave-hollow"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 핼러윈 테마, theme_family=halloween)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "halloween",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "345788c5-3789-489a-1234-234567890123",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "f550372e-4287-4295-9c49-5803f7ad201b", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (halloween)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

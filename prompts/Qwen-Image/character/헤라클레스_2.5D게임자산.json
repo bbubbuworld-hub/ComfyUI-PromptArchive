@@ -1,0 +1,56 @@
+{
+  "name": "헤라클레스 2.5D 게임 자산 (신화)",
+  "model": "Qwen-Image",
+  "category": "character",
+  "positive": "The image depicts a high-end casual 2.5D game character asset of Hercules. He has a powerful but stylized muscular build with smooth, polished peach skin and very clean surface shading without any grit or texture. He is wearing a lion pelt hood with a realistic lion head on his shoulder, and brown leather straps with golden circular ornaments. The art style is a sharp 3D-inspired illustrative rendering with vivid, high-saturation colors and soft global illumination. He stands in a sunny, heroic pose in a field of golden apples beside ancient Greek ruins. Polished character illustration, vibrant colors, clean vector-like shadows, high-gloss gold metallic accents, bright daylight, solid-colored background, masterpiece, high quality",
+  "negative": "worst quality, low quality, normal quality, watermark, extrafingers, hyper-realistic, skin pores, wrinkles, facial hair stubble, messy brushstrokes, dark cinematic lighting, muted tones",
+  "tags": [
+    "실사",
+    "신화",
+    "헤라클레스",
+    "2.5D",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 캐주얼 2.5D 게임 자산 / 추천 모델: Qwen-Image-Edit-2512 / Flux.1 / CFG 3.5, Steps 25, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/실사/신화_테마/real_헤라클레스.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "greek-mythology",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready",
+    "subtheme": "greek-gods-and-heroes"
+  },
+  "management": {
+    "id": "1c5f2997-0923-4f3e-8c17-f2fc71501132",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

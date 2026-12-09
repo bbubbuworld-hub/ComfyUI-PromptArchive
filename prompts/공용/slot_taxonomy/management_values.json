@@ -1,0 +1,21 @@
+{
+  "description": "management 객체(docs/PROMPT_MANAGEMENT_SCHEMA.md, PromptArchive v2 Final Schema)의 표준값. 슬롯 도메인 전용이 아니라 아카이브 전체에 적용됨.",
+  "fields": {
+    "dependencies[].relation": [
+      "requires",
+      "derived-from",
+      "variant-of",
+      "references",
+      "supersedes"
+    ],
+    "test_results[].status": [
+      "passed",
+      "failed",
+      "needs-review"
+    ],
+    "workspaces": [
+      { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" }
+    ]
+  },
+  "notes": "superseded-by는 저장하지 않음 — supersedes의 역방향은 향후 registry/index가 계산함. project/collection은 workspace 하위에서 개별 프로젝트·배치별로 자유롭게 생성하는 값이라 여기 표준값 목록에는 강제 등록하지 않음. test_results[].status에는 'untested'를 포함하지 않음 (테스트 기록이 없으면 배열이 비어있을 뿐)."
+}

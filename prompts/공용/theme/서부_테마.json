@@ -1,0 +1,54 @@
+{
+  "name": "서부 테마 (Western Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Wild West frontier theme, desert canyon and saloon architecture, horseshoe and sheriff star motifs, cactus and tumbleweed ornamentation, dusty frontier town backdrop elements, sun-bleached tan and rust-red color palette with weathered wood accents, rugged frontier atmosphere",
+  "negative": "",
+  "tags": [
+    "테마",
+    "서부",
+    "카우보이"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "western",
+    "subtheme": "wild-west-frontier",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "ba7cbfc4-c517-41c8-a380-f37c44489b40",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "최초 작성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

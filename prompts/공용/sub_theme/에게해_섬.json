@@ -1,0 +1,35 @@
+{
+  "name": "에게해 섬 (Aegean Island)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "sun-drenched island cliffside, whitewashed buildings, deep blue sea vista, olive groves, clear sky, Mediterranean coastal atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "그리스신화", "에게해섬", "greek-mythology", "aegean-island"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 그리스 신화 테마, theme_family=greek-mythology)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "greek-mythology",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "d4e5f607-8910-4b3c-c5d6-e7f8091a2b3c",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "0d26bd03-84ae-468a-a5cb-47a8265befa8", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (greek-mythology)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

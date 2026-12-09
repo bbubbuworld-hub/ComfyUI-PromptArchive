@@ -1,0 +1,35 @@
+{
+  "name": "소행성 광산 (Asteroid Mine)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "rocky asteroid mining site, industrial drilling equipment, floating rock debris, starfield backdrop, utilitarian metal scaffolding",
+  "negative": "",
+  "tags": ["서브테마", "우주", "소행성광산", "space-scifi", "asteroid-mine"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 우주 테마, theme_family=space-scifi)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "space-scifi",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "17889900-3421-4990-1809-819203142537",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "f6e8b7c9-0d1a-4f2b-4c3d-6e7f8a9b0c1d", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (space-scifi)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

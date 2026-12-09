@@ -1,0 +1,47 @@
+{
+  "name": "판타지 슬롯 배경 프리셋",
+  "model": "공용",
+  "category": "example",
+  "positive": "An enchanted fantasy castle environment, mystical towers rising into a glowing twilight sky, magical particles drifting through the air, ancient stone archways, no characters, epic wide environment shot, atmospheric depth",
+  "negative": "",
+  "tags": [
+    "preset",
+    "판타지",
+    "배경"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "v3 재편으로 example 폴더로 이동됨 — subject 작성법 참고용 완성형 예시. 새 Prompt Builder 노드 드롭다운에는 노출 안 함 (어떤 INPUT_DEFINITIONS에도 subpath='example' 참조 없음)",
+  "source": "직접 작성",
+  "created": "2026-07-21",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "fantasy-magic",
+    "subtheme": "enchanted-kingdom",
+    "asset_role": "background",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "65fd31e3-f8fa-4535-a09a-134accb36758",
+    "version": 2,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      { "version": 1, "date": "2026-07-21", "change": "최초 작성 (프로토타입 preset)", "by": "claude" },
+      { "version": 2, "date": "2026-07-21", "change": "v3 재설계: 완성형 프롬프트라 스타일 템플릿으로 전환 불가 판정 → slot_presets에서 example 폴더로 이동 (positive/tags 등 콘텐츠는 무변경, category 필드만 폴더에 맞게 갱신)", "by": "claude" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

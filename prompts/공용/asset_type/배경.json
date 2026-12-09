@@ -1,0 +1,50 @@
+{
+  "name": "배경 (Background)",
+  "model": "공용",
+  "category": "asset_type",
+  "positive": "slot game background, environment scene, no characters",
+  "negative": "",
+  "tags": [
+    "asset_type",
+    "배경"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: asset_type (에셋 유형 요소만)",
+  "source": "직접 작성",
+  "created": "2026-07-21",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "background",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "73c35799-9087-430c-940d-d50ac514e3cb",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-21",
+        "change": "최초 작성 (프로토타입)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

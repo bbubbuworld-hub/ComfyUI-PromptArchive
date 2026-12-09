@@ -1,0 +1,35 @@
+{
+  "name": "단풍 숲길 (Autumn Forest Trail)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "scenic forest trail lined with colorful fallen leaves, dappled sunlight, crisp cool air, peaceful seasonal atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "추수감사절", "단풍숲길", "thanksgiving", "autumn-forest-trail"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 추수감사절 테마, theme_family=thanksgiving)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "thanksgiving",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "345788f2-3789-489a-1234-234567890123",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "e71dad15-03eb-4b4e-908e-ce1f5371b35e", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (thanksgiving)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

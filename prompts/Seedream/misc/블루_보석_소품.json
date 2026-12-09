@@ -1,0 +1,48 @@
+{
+  "name": "블루 보석 소품 (3D)",
+  "model": "Seedream",
+  "category": "misc",
+  "positive": "(Make it super blender 3d high quality, upgrade, no blurry shape:1.3), For very detailed triangles, win with 4-6 large jackets.",
+  "negative": "",
+  "tags": [
+    "캐주얼_3D",
+    "소품",
+    "보석",
+    "migrated"
+  ],
+  "settings": {
+    "seed": 850094530,
+    "width": 2048,
+    "height": 2048,
+    "sequential_image_generation": "disabled",
+    "max_images": 1
+  },
+  "notes": "유형: 캐주얼 3D (소품 테마) / 추천 모델: seedream 5.0 lite (ByteDance Seedream 4) / Size Preset 2048x2048 (1:1), Seed 850094530, Sequential Image Generation disabled, Max Images 1",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_3d/소품_테마/3d_블루_보석_소품.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "symbol",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "materials": ["gemstone-cluster"],
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "d6923348-0d83-44d5-aeb5-9bbef8d555a9",
+    "version": 1,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      { "version": 1, "date": "2026-07-20", "change": "5A 파일럿 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)", "by": "claude" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

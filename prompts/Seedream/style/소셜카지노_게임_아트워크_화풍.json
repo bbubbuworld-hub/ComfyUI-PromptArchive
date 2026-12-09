@@ -1,0 +1,61 @@
+{
+  "name": "소셜카지노 게임 아트워크 화풍 (Social Casino Game Artwork Style)",
+  "model": "Seedream",
+  "category": "style",
+  "positive": "텍스처도 디테일하게 유지해줘. 소셜카지노 게임 아트워크 화풍으로 바꿔.",
+  "negative": "",
+  "tags": [
+    "2.5D",
+    "화풍",
+    "소셜카지노",
+    "아트워크",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 7,
+    "steps": 20,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "width": 1664,
+    "height": 2496
+  },
+  "notes": "유형: 2.5D 게임 아트워크 / 추천 모델: seedream-4-5-251128 (ByteDance Seedream 4) / CFG 7.0(기본값), Steps 20(기본값), Sampler euler, Scheduler simple / Size Preset 1664x2496 (2:3)",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_2.5D/소셜카지노_게임_아트워크_화풍.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "visual_style": [
+      "2.5d-slot-render",
+      "reward-focused-presentation"
+    ]
+  },
+  "management": {
+    "id": "94d107b9-564d-440d-92ce-90aa48eccfad",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

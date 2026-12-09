@@ -1,0 +1,83 @@
+{
+  "name": "이집트 테마 (Egyptian Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Ancient Egyptian aesthetic theme, sandstone temple architecture, hieroglyphic-inspired decorative motifs, gold and lapis lazuli ornamentation, papyrus and reed motifs, royal Egyptian iconography, ankh and scarab motifs, desert backdrop elements, pyramid backdrop elements, warm sandy color palette with gold accents",
+  "backdrop_phrases": [
+    "sandstone temple architecture",
+    "desert backdrop elements",
+    "pyramid backdrop elements"
+  ],
+  "negative": "",
+  "tags": [
+    "테마",
+    "이집트",
+    "문명"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "subtheme": "ancient-civilization",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "cb67e7bb-494b-4571-bc54-71376dd07090",
+    "version": 5,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5A 파일럿 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-08-10",
+        "change": "backdrop_phrases 추가 (B안 파일럿). positive 원문은 무변경 — suppress_parent_backdrop=true인 sub_theme 선택 시에만 nodes.py가 제거 적용",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-08-10",
+        "change": "positive의 'desert and pyramid backdrop elements'를 'desert backdrop elements'/'pyramid backdrop elements' 2개로 atomic 분리(의미 변경 아님, 제거 단위 분리 목적). backdrop_phrases도 3개로 갱신, suppress_parent_backdrop_phrases(list) 전환에 맞춤",
+        "by": "claude"
+      },
+      {
+        "version": 4,
+        "date": "2026-08-11",
+        "change": "Theme identity phrase 2개 진단용 최소 수정 — 'Ancient Egyptian civilization theme'->'Ancient Egyptian aesthetic theme'(civilization의 built-environment 함의 제거), 'hieroglyphic carvings'->'hieroglyphic-inspired decorative motifs'(carvings의 석조 표면 전제 제거). backdrop_phrases/pharaonic symbols/ankh and scarab motifs 등 나머지 identity는 무변경. Sub Theme/Camera/allow-list 로직 미변경 — Theme identity 단일 변수 격리 실험",
+        "by": "claude"
+      },
+      {
+        "version": 5,
+        "date": "2026-08-11",
+        "change": "Theme identity phrase 1개 추가 진단용 최소 수정 — 'pharaonic symbols'->'royal Egyptian iconography'('pharaonic'의 거대 석상/기념물 함의 제거, 'iconography'로 작은 도상 프레이밍 유지). 나머지 9개 조각(civilization/carvings 수정본 포함) 전부 무변경. Sub Theme/Camera/backdrop_phrases/allow-list 로직 미변경 — pharaonic symbols 단일 변수 격리 실험",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

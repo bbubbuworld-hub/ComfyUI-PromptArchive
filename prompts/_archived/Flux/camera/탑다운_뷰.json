@@ -1,0 +1,21 @@
+{
+  "name": "탑다운 뷰",
+  "model": "Flux",
+  "category": "camera",
+  "positive": "top-down bird's eye view angle, overhead perspective, full body visible from above, wide environmental framing",
+  "negative": "",
+  "tags": [
+    "카메라",
+    "탑뷰",
+    "구도"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 카메라 (시점/구도 요소만)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14"
+}

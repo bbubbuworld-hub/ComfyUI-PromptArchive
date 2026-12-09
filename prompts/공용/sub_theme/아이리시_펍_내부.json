@@ -1,0 +1,35 @@
+{
+  "name": "아이리시 펍 내부 (Irish Pub Interior)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "cozy traditional pub interior, wooden barrel tables, warm hearth fire, hanging brass lanterns, convivial folk atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "아일랜드행운", "펍내부", "irish-luck", "irish-pub-interior"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 아일랜드 행운 테마, theme_family=irish-luck)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "irish-luck",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "f0139474-5345-49ab-cdef-890123456789",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "d9d5c670-8e36-4e4d-b9e5-748e42bf83e1", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (irish-luck)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

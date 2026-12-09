@@ -1,0 +1,18 @@
+{
+  "field": "special_type",
+  "description": "slot.symbol_tier가 'special'일 때 필수인 slot.special_type 표준값 (슬롯 피처/스페셜 심볼 종류).",
+  "values": [
+    "wild",
+    "scatter",
+    "bonus",
+    "jackpot",
+    "free-spins",
+    "pick-bonus",
+    "buy-feature",
+    "mega-symbol",
+    "collector",
+    "multiplier",
+    "cash-value",
+    "not-applicable"
+  ]
+}

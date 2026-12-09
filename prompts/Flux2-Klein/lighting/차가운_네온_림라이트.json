@@ -1,0 +1,52 @@
+{
+  "name": "차가운 네온 윤곽광 (Cool Neon Rim Light)",
+  "model": "Flux2-Klein",
+  "category": "lighting",
+  "positive": "cool neon rim lighting, vivid cyan and magenta rim light along the edges, dark moody background, strong contrast between subject and shadow, futuristic neon glow, cool color temperature, dramatic accent lighting",
+  "negative": "",
+  "tags": [
+    "라이팅",
+    "림라이트",
+    "네온"
+  ],
+  "settings": {
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 라이팅 (광원/색/분위기 요소만). Klein은 내장 distilled guidance라 cfg 미지정.",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "426a0d95-6daa-407c-8aaf-d87642909d09",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

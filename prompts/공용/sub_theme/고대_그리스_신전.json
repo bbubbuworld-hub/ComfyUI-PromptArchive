@@ -1,0 +1,35 @@
+{
+  "name": "고대 그리스 신전 (Ancient Greek Temple)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "classical temple ruins, weathered marble steps, broken column fragments, overgrown ivy vines, golden hour sunlight, archaeological atmosphere",
+  "negative": "",
+  "tags": ["서브테마", "그리스신화", "고대신전", "greek-mythology", "ancient-greek-temple"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 그리스 신화 테마, theme_family=greek-mythology). 이집트 테마의 '고대 이집트 신전'과 이름 충돌 방지를 위해 '그리스' 명시.",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "greek-mythology",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "a1b2c3d4-e576-4081-92a3-b4c5d6e7f809",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "0d26bd03-84ae-468a-a5cb-47a8265befa8", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (greek-mythology), 이름 충돌 방지 위해 '그리스' 명시", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "이집트 황금 피라미드 심볼",
+  "model": "Qwen-Image",
+  "category": "misc",
+  "positive": "A golden Egyptian pyramid artifact, casual game icon style, stylized 2.5d render, engraved ancient hieroglyphs all over the surface, large eye of horus at the center, glowing orange gemstone at the pupil, turquoise and orange geometric line accents, polished gold textures, clean bevels, strong highlights, isolated on a white background",
+  "negative": "",
+  "tags": [
+    "캐주얼_2.5D",
+    "소품",
+    "심볼",
+    "이집트",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "width": 2048,
+    "height": 2048
+  },
+  "notes": "유형: 캐주얼 2.5D (소품 테마) / 추천 모델: Flux.1 / Qwen-Image-Edit-2512 / CFG 3.5, Steps 25, Sampler euler, Scheduler simple / Size Preset 2048x2048 (1:1)",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_2.5D/소품_테마/이집트_황금_피라미드_심볼.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "egypt",
+    "subtheme": "ancient-civilization",
+    "asset_role": "symbol",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "materials": ["polished-gold"],
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "08459680-22f9-4f83-820b-bcbfbfe529f0",
+    "version": 1,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [
+      { "id": "cb67e7bb-494b-4571-bc54-71376dd07090", "relation": "references" }
+    ],
+    "history": [
+      { "version": 1, "date": "2026-07-20", "change": "5A 파일럿 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)", "by": "claude" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

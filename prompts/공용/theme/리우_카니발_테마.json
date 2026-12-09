@@ -1,0 +1,54 @@
+{
+  "name": "리우 카니발 테마 (Rio Carnival Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Rio carnival festival theme, vibrant feathered parade float ornamentation, confetti and streamer patterns, samba drum motifs, tropical flower garland details, festive stage backdrop elements, vivid yellow and green color palette with purple and pink accents",
+  "negative": "",
+  "tags": [
+    "테마",
+    "카니발",
+    "축제"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음)",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "latin-carnival",
+    "subtheme": "latin-festival",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "c9b1e0f2-3a4d-4c5e-7f6a-9b0c1d2e3f4a",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "신규 테마 추가 (슬롯게임 활용도 B등급 우선순위)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

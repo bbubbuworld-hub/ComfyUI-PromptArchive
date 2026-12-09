@@ -1,0 +1,59 @@
+{
+  "name": "컵헤드 스타일 공학도 캐릭터",
+  "model": "Qwen-Image",
+  "category": "character",
+  "positive": "The character's pupil should be facing the user. Cuphead animation style. An engineering student character in his early 20s. (The character should be holding a round round radar detector.:1.5) This character should be wearing a check -shirt that (American engineering students often wear. In red. The sleeve was kicked up.:1.5) solid-colored background (a big ugly American nose:1.4)",
+  "negative": "",
+  "tags": [
+    "카툰_애니메이션",
+    "캐주얼",
+    "컵헤드",
+    "빈티지애니메이션",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 1,
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "lora": "qwen\\Qwen-Image-Lightning-4steps-V1.0.safetensors",
+    "lora_strength": 0.6,
+    "clip": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+    "vae": "qwen\\qwen_image_vae.safetensors"
+  },
+  "notes": "유형: 완전 2D 카툰 스타일 (1930년대 빈티지 애니메이션) / 추천 모델: Qwen\\qwen_image_edit_fp8_e4m3fn.safetensors / CFG 1.0, Steps 4, Sampler euler, Scheduler simple / LoRA: qwen\\Qwen-Image-Lightning-4steps-V1.0.safetensors (Strength 0.6) / CLIP: qwen_2.5_vl_7b_fp8_scaled.safetensors / VAE: qwen\\qwen_image_vae.safetensors",
+  "source": "comfyui_prompt/02_프롬프트_보관소/카툰_애니메이션/캐주얼_테마/컵헤드_애니메이션_스타일_공학도.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "fb80cd7b-a1fe-4ce0-866c-4c37526cbe74",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

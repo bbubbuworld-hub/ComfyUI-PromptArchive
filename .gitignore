@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# 타임스탬프 롤백 스냅샷 (기능 추가 직전 nodes.py 상태 보관용, 배포 저장소엔 불필요)
+nodes_before_*.py
+
+# nodes.py와 항상 동일하게 유지하는 개발용 작업 사본 (배포 저장소엔 불필요)
+bbubbu_prompt_archive_backup.py

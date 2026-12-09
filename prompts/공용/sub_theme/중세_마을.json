@@ -1,0 +1,35 @@
+{
+  "name": "중세 마을 (Medieval Village)",
+  "model": "공용",
+  "category": "sub_theme",
+  "positive": "timber-framed village houses, thatched roofs, cobblestone streets, market square well, distant castle silhouette",
+  "negative": "",
+  "tags": ["서브테마", "중세왕국", "마을", "medieval-kingdom", "medieval-village"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "notes": "유형: 서브테마 (상위 테마: 중세 왕국 테마, theme_family=medieval-kingdom)",
+  "source": "직접 작성",
+  "created": "2026-08-06",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "medieval-kingdom",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "gate_allowed": false
+  },
+  "management": {
+    "id": "f5667788-1209-4dbe-f687-697081920314",
+    "version": 1,
+    "status": "draft",
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "project": null,
+    "collection": null,
+    "dependencies": [{"id": "a7f9c8d0-1e2b-4a3c-5d4e-7f8a9b0c1d2e", "relation": "sub-theme-of"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (medieval-kingdom)", "by": "claude"}],
+    "test_results": [],
+    "assets": []
+  }
+}

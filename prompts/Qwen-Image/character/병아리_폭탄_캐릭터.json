@@ -1,0 +1,59 @@
+{
+  "name": "병아리 폭탄 캐릭터 (캐주얼)",
+  "model": "Qwen-Image",
+  "category": "character",
+  "positive": "The chick character has a look of crying with a bomb in only one hand",
+  "negative": "low-quality, blurry, Incomplete, tears",
+  "tags": [
+    "캐주얼",
+    "병아리",
+    "이미지편집",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 1,
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "denoise": 1,
+    "seed": 0,
+    "lora": "Qwen-Image-Lightning-4steps-V1.0.safetensors",
+    "resolution": "1MP",
+    "resample": "lanczos"
+  },
+  "notes": "유형: 이미지 편집 지시문 / 추천 모델: Qwen-Image-Edit-2512 (qwen_image_edit_2509_fp8_e4m3fn.safetensors) / LoRA: Qwen-Image-Lightning-4steps-V1.0.safetensors / Sampler euler/simple / Steps 4 / CFG 1.0 / Denoise 1.0 / Seed 0(fixed) / Input Image: Eyebrow-less Sad Blue Chick.png / Resolution: 1MP(lanczos)",
+  "source": "comfyui_prompt/02_프롬프트_보관소/캐주얼_2.5D/캐주얼_테마/2.5d_병아리_폭탄.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "c5a84ae1-59f7-41d9-8b27-2b7d7f2897a1",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

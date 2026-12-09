@@ -1,0 +1,47 @@
+{
+  "name": "제우스 컨셉 아트 (신화)",
+  "model": "Flux2-Klein",
+  "category": "character",
+  "positive": "Zeus, full body, muscular and powerful pose, majestic white beards and long hair, intense blue eyes, golden Greek key patterned royal white kitton (kilt/skirt), large and colorful golden belt with lion head buckle, golden snakebrace (armguard) and Greaves (leg armor), noble and bright white cape (cap), with a bright blue lightning bolt (thunder) in his right hand, dramatic lighting, detail, cinematic quality, epic, 8k, photorealist rendering, dark muted background, character concept art.",
+  "negative": "",
+  "tags": [
+    "실사",
+    "신화",
+    "제우스",
+    "컨셉아트",
+    "migrated"
+  ],
+  "settings": {
+    "steps": 4,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 컨셉 아트 / 추천 모델: Flux.2 [klein] (기존 Flux.1 [dev] 프롬프트에서 마이그레이션) / Klein 권장: Steps 4, 내장 distilled guidance, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/실사/신화_테마/real_제우스.txt",
+  "created": "2026-07-09",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "greek-mythology",
+    "subtheme": "zeus",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "cc31afd7-8a39-4895-a759-d35a6d525ace",
+    "version": 1,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      { "version": 1, "date": "2026-07-20", "change": "5A 파일럿 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)", "by": "claude" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "황금 원보 잭팟 심볼",
+  "model": "Qwen-Image",
+  "category": "misc",
+  "positive": "A golden Chinese yuanbao ingot jackpot symbol, casual 2.5D slot game icon style, polished gold surface with bright highlights and deep amber-brown shadow gradation, subtle red enamel accents, engraved auspicious cloud pattern, radiant golden glow behind the object, clean bevels, isolated on a plain background",
+  "negative": "",
+  "tags": [
+    "slot",
+    "social-casino",
+    "chinese",
+    "yuanbao",
+    "jackpot"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "width": 2048,
+    "height": 2048
+  },
+  "notes": "중국 행운 테마 잭팟 심볼 / 슬롯 확장 4단계 샘플",
+  "source": "직접 작성",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "chinese-fortune",
+    "subtheme": "wealth-and-prosperity",
+    "asset_role": "symbol",
+    "symbol_tier": "special",
+    "special_type": "jackpot",
+    "visual_style": ["2.5d-slot-render", "premium-gold-material"],
+    "reference_companies": [],
+    "reference_traits": ["premium-gold-material", "clear-mobile-silhouette"],
+    "view": "front-quarter",
+    "composition": "single-centered-object",
+    "materials": ["polished-gold", "red-enamel"],
+    "palette": ["gold", "red", "amber"],
+    "readability": "mobile-high",
+    "complexity": "medium",
+    "usage": ["base-game", "jackpot-feature", "paytable"],
+    "prompt_scope": "production-ready"
+  },
+  "management": {
+    "id": "19f32fcf-1f67-4de1-8470-67fec8f02430",
+    "version": 1,
+    "status": "draft",
+    "workspace": { "id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브" },
+    "project": null,
+    "collection": null,
+    "dependencies": [
+      { "id": "25fb15df-d10f-447d-8a3b-15b838630437", "relation": "references" }
+    ],
+    "history": [
+      { "version": 1, "date": "2026-07-20", "change": "최초 작성", "by": "claude" }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

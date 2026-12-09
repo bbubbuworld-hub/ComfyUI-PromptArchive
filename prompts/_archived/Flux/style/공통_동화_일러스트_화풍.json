@@ -1,0 +1,23 @@
+{
+  "name": "공통 동화 일러스트 화풍",
+  "model": "Flux",
+  "category": "style",
+  "positive": "High-end casual 2D game illustration of [Subject] in a vibrant fairy tale style. The art features rich digital painting with 3D-like depth and smooth gradients. It uses dramatic rim lighting and magical glow effects to make the character pop. The colors are extremely vibrant and saturated. Polished surfaces, sharp highlights, clean painterly textures, and solid-colored background.",
+  "negative": "worst quality, low quality, normal quality, watermark, extrafingers, realistic photo, hyper-realistic, skin pores, wrinkles, messy detail, muted colors, dark cinematic tones, thin sketchy lines",
+  "tags": [
+    "카툰_애니메이션",
+    "화풍",
+    "공통",
+    "동화",
+    "migrated"
+  ],
+  "settings": {
+    "cfg": 7,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 2D 카툰/일러스트 (동화풍) / 추천 모델: Pony Diffusion V6 / Flux.1 / Z-Image / CFG 7.0, Steps 25, Sampler euler, Scheduler simple",
+  "source": "comfyui_prompt/02_프롬프트_보관소/카툰_애니메이션/공통_동화_일러스트_화풍.txt",
+  "created": "2026-07-09"
+}

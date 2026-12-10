@@ -2,7 +2,7 @@
   "name": "정면 클로즈업 (Front-facing Close-up)",
   "model": "공용",
   "category": "camera",
-  "positive": "front-facing orientation, straight-on camera angle, minimal perspective distortion, tight close-up framing, subject fills most of the frame, surrounding context cropped out",
+  "positive": "camera positioned very close to the subject, front-facing orientation, straight-on camera angle, minimal perspective distortion, strong magnification of the subject's primary visual details, subject occupies nearly the entire frame, minimal surrounding space",
   "negative": "",
   "tags": [
     "카메라",
@@ -15,7 +15,7 @@
     "sampler_name": "euler",
     "scheduler": "simple"
   },
-  "notes": "유형: camera (방향/거리/높이/투영 + 프레이밍). 2026-12-10부로 Close-up/Medium/Full Shot 3단계는 Composition과 같은 방향의 프레이밍 축을 함께 서술 — Composition 미선택 시에도 Camera만으로 샷 거리가 작동하도록 보강(2026-08-14에 역할 분리 목적으로 제거했던 Framing을 사용자 실사용 테스트에서 발견된 문제로 부분 재도입, 사용자 승인). Composition과 동시 선택 시 서로 다른 어휘로 같은 방향을 보강하며 충돌 없음. 공용 통합 (2026-07-24) — 구 모델별 camera는 _archived/camera_model_specific/<모델명>/camera/ (Qwen-Image/Z-Image/Nano-Banana/Seedream/Flux2-Klein/GPT-Image-2)에 원본 그대로 보존.",
+  "notes": "유형: camera (방향/거리/높이/투영 + 거리감·확대 정도). 2026-12-10 2차 개선: 사용자가 보고한 재테스트(subject='여성', Full Shot은 정상 작동하나 Close-up/Medium은 부분 적용)를 분석해 Full Shot이 이미 쓰던 'camera positioned...' 패턴(물리적 거리 명시)을 Close-up/Medium에도 적용. 1차 수정(버전)에서 썼던 'subject's upper/lower portion' 같은 인체 전제 표현은 보석/열쇠/동물/슬롯 심볼 등에 부적절한 크롭을 유도할 수 있어 범용성 문제로 제거 — 'camera positioned [거리] + magnification(확대 정도)' 축으로만 재구성해 피사체 종류에 따라 모델이 자연스럽게 해석하도록 함(인물=얼굴 중심 확대, 심볼=전체 디자인 확대). 'framing'/'shot' 단어는 의도적으로 사용하지 않음(2026-08-14에 Composition 전담으로 명시적으로 넘겼던 어휘). Composition과 반대 계열(예: Camera=Close-up + Composition=Full Shot)을 동시에 선택하면 충돌 가능 — docs/SLOT_PROMPT_RULES.md에 가이드 추가. 공용 통합 (2026-07-24) — 구 모델별 camera는 _archived/camera_model_specific/<모델명>/camera/ (Qwen-Image/Z-Image/Nano-Banana/Seedream/Flux2-Klein/GPT-Image-2)에 원본 그대로 보존.",
   "source": "공용 통합 신규 작성 (구 모델별 camera 18개 대체)",
   "created": "2026-07-24",
   "slot": {
@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "10ac2bc3-48cd-4399-88ab-62b7710c1da9",
-    "version": 3,
+    "version": 4,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -56,6 +56,12 @@
         "version": 3,
         "date": "2026-12-10",
         "change": "GPT를 통해 사용자가 보고한 실사용 테스트 결과(subject='여성 전신' + Camera=정면 클로즈업 + Composition=선택 안 함 → 실제로는 전신 풀샷이 생성됨) 분석. 2026-08-14에 역할 분리 목적으로 제거했던 Framing 표현이 없어서, Composition을 선택하지 않으면 Camera만으로는 샷 거리가 전혀 통제되지 않는 문제를 확인 — Composition의 기존 3종(전체_중앙_배치/미디엄샷_중앙_배치/클로즈업_중앙_배치)은 무변경, Camera 쪽에 같은 방향의 프레이밍 구절을 추가해 Camera 단독으로도 작동하도록 보강(사용자 승인, 옵션 2).",
+        "by": "claude"
+      },
+      {
+        "version": 4,
+        "date": "2026-12-10",
+        "change": "GPT를 통해 사용자가 보고한 2차 재테스트 결과(subject='여성'으로 정정, Full Shot은 정상 작동하나 Close-up/Medium Shot은 부분 적용) 분석. Full Shot만 유일하게 'camera positioned directly in front of the subject...'처럼 물리적 카메라 위치를 문장 맨 앞에 명시하는데, Close-up/Medium은 각도 서술만 하고 거리를 전혀 말하지 않아 뒤에 붙인 프레이밍 구절이 약하게 작동한 것으로 분석. 1차 수정(버전 3/4)에서 추가했던 'subject's upper/lower portion visible/cropped' 표현은 인체 구조를 전제해 보석/열쇠/동물/슬롯 심볼에 부적절한 크롭을 유도할 수 있다는 사용자 지적에 따라 제거하고, 'camera positioned [거리]' + magnification(확대 정도)만으로 재구성(사용자 승인) — 특정 신체 부위를 언급하지 않아 어떤 피사체든 '카메라가 가까워서 크게/확대돼 보인다'는 보편적 사실만 전달.",
         "by": "claude"
       }
     ],

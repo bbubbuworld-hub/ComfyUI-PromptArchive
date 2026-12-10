@@ -64,59 +64,6 @@ def _scale_to_long_side(width, height, long_side):
     return _round_to_16(long_side * width / height), long_side
 
 
-def _ceil_to_16(value):
-    """가장 가까운 16배수가 아니라, 항상 "위로" 올림한 16배수를 반환한다.
-
-    GPT-Image-2의 gpt_image2_width/height 출력 전용 — 생성 요청 해상도가 원본보다
-    작아지면 ImageCrop으로 원본 크기까지 다시 못 늘리므로(크롭은 잘라내기만 가능),
-    두 축 모두 원본 이상이 되도록 독립적으로 올림한다. _round_to_16()(2K/4K Auto
-    Resolution이 쓰는 가장 가까운 16배수 반올림)과는 용도가 다르므로 혼용하지 않는다."""
-    return int(-(-value // 16) * 16)
-
-
-# GPT-Image-2 Custom 해상도의 실제 제약 (comfy_api_nodes/nodes_openai.py의
-# OpenAIGPTImage1.execute()/OpenAIGPTImageNodeV2 쪽 검증 로직과 동일한 값으로 유지).
-# 이 노드는 clamp/자동 보정을 하지 않고, 위반 시 print 경고만 한다 — 조용히 다른
-# 값으로 바꾸면 사용자가 왜 해상도가 달라졌는지 알 수 없기 때문이다.
-GPT_IMAGE2_MAX_EDGE = 3840
-GPT_IMAGE2_MAX_ASPECT_RATIO = 3.0
-GPT_IMAGE2_MIN_TOTAL_PIXELS = 655_360
-GPT_IMAGE2_MAX_TOTAL_PIXELS = 8_294_400
-
-
-def _check_gpt_image2_limits(width, height):
-    """GPT-Image-2 Custom 해상도 제약 위반 여부를 문자열 리스트로 반환 (위반 없으면 빈 리스트)."""
-    violations = []
-    if max(width, height) > GPT_IMAGE2_MAX_EDGE:
-        violations.append(
-            f"최대 변 {GPT_IMAGE2_MAX_EDGE} 초과 (현재 {max(width, height)})"
-        )
-    ratio = max(width, height) / min(width, height)
-    if ratio > GPT_IMAGE2_MAX_ASPECT_RATIO:
-        violations.append(
-            f"가로:세로 비율 {GPT_IMAGE2_MAX_ASPECT_RATIO}:1 초과 (현재 {ratio:.2f}:1)"
-        )
-    total_pixels = width * height
-    if not (GPT_IMAGE2_MIN_TOTAL_PIXELS <= total_pixels <= GPT_IMAGE2_MAX_TOTAL_PIXELS):
-        violations.append(
-            f"총 픽셀수 범위({GPT_IMAGE2_MIN_TOTAL_PIXELS:,}~{GPT_IMAGE2_MAX_TOTAL_PIXELS:,}) "
-            f"벗어남 (현재 {total_pixels:,})"
-        )
-    return violations
-
-
-def _scale_up_for_min_pixels(width, height, min_pixels):
-    """원본 비율을 유지한 채 총 픽셀수가 min_pixels 이상이 되도록 확대한 뒤 16배수로 올림.
-
-    gpt_image2_width/height 전용 보정 — width/height(원본 그대로) 출력이나 Manual/
-    Auto Resolution 로직에는 쓰이지 않는다. 확대 비율은 반올림 전의 원본 width/height
-    기준으로 계산해 비율을 최대한 정확히 보존하고, 그 결과만 _ceil_to_16으로 올림한다
-    (이미 16배수로 올려둔 값을 다시 기준으로 쓰면 오차가 누적되므로 원본을 기준으로 한다).
-    """
-    scale = (min_pixels / (width * height)) ** 0.5
-    return _ceil_to_16(width * scale), _ceil_to_16(height * scale)
-
-
 def _scan_prompt_files():
     if not os.path.isdir(PROMPT_ROOT):
         return []
@@ -374,26 +321,12 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
     즉 이 노드는 항상 Manual 값을 기본/fallback으로 두고, Auto 조건이 전부 충족될 때만
     override한다. image는 Load Image 등 IMAGE를 출력하는 어떤 노드에도 연결 가능한
     일반 IMAGE 소켓이며, 특정 노드에 종속되지 않는다.
-
-    gpt_image2_width/gpt_image2_height는 width/height(위 Manual/Auto 로직으로 이미
-    결정된 최종값)를 가로/세로 독립적으로 16배수 "올림"(_ceil_to_16)한 추가 출력이다.
-    GPT-Image-2의 Custom 해상도가 16배수를 요구하기 때문에 존재하며, width/height
-    자체는 전혀 바꾸지 않는다(다른 모델은 지금처럼 width/height만 쓰면 되고 영향 없음).
-    올림이라 결과가 항상 원본 이상이므로, GPT-Image-2로 생성 후 ImageCrop 등으로
-    width/height(원본 그대로) 크기로 다시 잘라낼 수 있다 — 반대로 가장 가까운 값으로
-    반올림하면 한쪽이 원본보다 작아질 수 있어 크롭으로 복원이 불가능해진다. 최대 변/
-    비율/총 픽셀수 등 GPT-Image-2의 나머지 Custom 제약은 조용히 보정하지 않고,
-    위반 시 print 경고만 한다(_check_gpt_image2_limits).
     """
 
     # PromptArchiveBase의 7개 출력(positive~scheduler)은 그대로 유지하고 width/height를
     # 8, 9번째 출력으로 맨 뒤에 추가한다. base 클래스 자체는 건드리지 않는다.
-    # gpt_image2_width/gpt_image2_height는 10, 11번째로 추가 — 기존 width/height(8, 9번째)
-    # 출력 슬롯 인덱스는 그대로 유지되므로 기존 워크플로의 출력 연결에는 영향이 없다.
-    RETURN_TYPES = PromptArchiveBase.RETURN_TYPES + ("INT", "INT", "INT", "INT")
-    RETURN_NAMES = PromptArchiveBase.RETURN_NAMES + (
-        "width", "height", "gpt_image2_width", "gpt_image2_height",
-    )
+    RETURN_TYPES = PromptArchiveBase.RETURN_TYPES + ("INT", "INT")
+    RETURN_NAMES = PromptArchiveBase.RETURN_NAMES + ("width", "height")
 
     # 항상 이 값을 사용한다. 모델별 생성 설정이 필요해지면 별도 카테고리(model_profile/
     # generation_profile)로 분리할 것.
@@ -581,25 +514,7 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
                     "그대로 사용합니다."
                 )
 
-        gpt_image2_width = _ceil_to_16(canvas_width)
-        gpt_image2_height = _ceil_to_16(canvas_height)
-        if gpt_image2_width * gpt_image2_height < GPT_IMAGE2_MIN_TOTAL_PIXELS:
-            gpt_image2_width, gpt_image2_height = _scale_up_for_min_pixels(
-                canvas_width, canvas_height, GPT_IMAGE2_MIN_TOTAL_PIXELS
-            )
-        gpt2_violations = _check_gpt_image2_limits(gpt_image2_width, gpt_image2_height)
-        if gpt2_violations:
-            print(
-                "[PromptArchive] gpt_image2_width/height"
-                f"({gpt_image2_width}x{gpt_image2_height})가 GPT-Image-2 Custom 해상도 "
-                f"제한을 벗어났습니다: {'; '.join(gpt2_violations)}. GPT-Image-2 노드에서 "
-                "오류가 발생할 수 있습니다."
-            )
-
-        return (
-            positive, negative, tags, steps, cfg, sampler_name, scheduler,
-            canvas_width, canvas_height, gpt_image2_width, gpt_image2_height,
-        )
+        return (positive, negative, tags, steps, cfg, sampler_name, scheduler, canvas_width, canvas_height)
 
 
 class BbubbuPromptArchiveLightingBuilder(PromptArchiveBase):

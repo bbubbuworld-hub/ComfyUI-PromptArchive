@@ -1,0 +1,66 @@
+{
+  "name": "해저 테마 (Underwater Theme)",
+  "model": "공용",
+  "category": "theme",
+  "positive": "Underwater ocean theme, pearl and coral material accents, deep teal and aqua color palette with silver and coral highlights, mysterious fluid atmosphere",
+  "negative": "",
+  "tags": [
+    "테마",
+    "해저",
+    "바다"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 테마 (세계관/시대/문화/장식 요소만, 캐릭터 정보 없음). 2026-12-10 리네임+재설계(아틀란티스_테마 -> 해저_테마) — 별도였던 해저_산호초_테마(theme_family=ocean-reef)를 이 테마로 흡수 통합. 신비로운 유적/왕국(기존 아틀란티스 SubTheme 6개)과 밝은 산호초(산호초_정원)를 모두 포괄하는 일반적인 해저 정체성으로 재작성 — 구체적인 분위기(유적 vs 산호초)는 SubTheme이 담당.",
+  "source": "리네임+재설계 (원본: 아틀란티스_테마, 2026-07-20 작성)",
+  "created": "2026-07-20",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "underwater",
+    "subtheme": "underwater-general",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "e5d7a6b8-9c0f-4e1a-3b2c-5d6e7f8a9b0c",
+    "version": 3,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-07-20",
+        "change": "신규 테마 추가 (슬롯게임 활용도 A등급 우선순위)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "아틀란티스_테마 -> 해저_테마로 리네임, positive를 '가라앉은 왕국/유적' 전용에서 '일반 해저' 정체성으로 재작성 — 별도 운영하던 해저_산호초_테마(theme_family=ocean-reef)를 이 테마에 흡수 통합(사용자 요청). 기존 SubTheme 6개(해저_왕국/산호_궁전/침몰한_신전/인어_마을/해저_보물창고/심해_유적)는 theme_family=underwater, dependencies.id 그대로라 변경 불필요. 산호초_정원은 theme_family를 ocean-reef에서 underwater로 변경. id는 유지",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-10",
+        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

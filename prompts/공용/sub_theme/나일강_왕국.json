@@ -4,8 +4,19 @@
   "category": "sub_theme",
   "positive": "Nile river, small boats, reed marshes",
   "negative": "sandstone temple, temple columns, pyramid, sphinx statue",
-  "tags": ["서브테마", "이집트", "나일강", "egypt", "nile-kingdom"],
-  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "tags": [
+    "서브테마",
+    "이집트",
+    "나일강",
+    "egypt",
+    "nile-kingdom"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
   "notes": "유형: 서브테마 (상위 테마: 이집트 테마, theme_family=egypt)",
   "source": "직접 작성",
   "created": "2026-08-06",
@@ -18,30 +29,80 @@
     "reference_companies": [],
     "reference_traits": [],
     "prompt_scope": "atomic",
-    "gate_allowed": false,
-    "suppress_parent_backdrop_phrases": [
-      "sandstone temple architecture",
-      "pyramid backdrop elements"
-    ]
+    "gate_allowed": false
   },
   "management": {
     "id": "29304b5c-d465-4081-9203-3c4d5e6f7081",
-    "version": 8,
+    "version": 9,
     "status": "draft",
-    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
     "project": null,
     "collection": null,
-    "dependencies": [{"id": "cb67e7bb-494b-4571-bc54-71376dd07090", "relation": "sub-theme-of"}],
+    "dependencies": [
+      {
+        "id": "cb67e7bb-494b-4571-bc54-71376dd07090",
+        "relation": "sub-theme-of"
+      }
+    ],
     "history": [
-        {"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (egypt)", "by": "claude"},
-        {"version": 2, "date": "2026-08-07", "change": "negative 추가 — 부모 theme(이집트)의 temple/pyramid backdrop 상쇄, desert와 Egypt identity는 유지 (theme/sub_theme 역할 분리 규칙 적용)", "by": "claude"},
-        {"version": 3, "date": "2026-08-10", "change": "suppress_parent_backdrop=true 추가 — 부모 theme(이집트)의 backdrop_phrases 제거 대상으로 지정 (B안 파일럿)", "by": "claude"},
-        {"version": 4, "date": "2026-08-10", "change": "suppress_parent_backdrop(boolean) 폐기 -> suppress_parent_backdrop_phrases(list)로 전환. desert backdrop elements는 명시적으로 제외해 유지(강변 정체성과 겹치므로)", "by": "claude"},
-        {"version": 5, "date": "2026-08-10", "change": "positive를 scene-dominance 강화 버전으로 재작성 (강이 장면을 지배, 강변 생활권/습지/농경지 포함, modest 명시로 거대 건축물 재발 방지). Theme identity/backdrop_phrases 로직은 무변경", "by": "claude"},
-        {"version": 6, "date": "2026-08-11", "change": "Scene dominance 표현에 포함된 implicit camera/framing leakage 제거. 환경 구성요소만 남겨 Camera JSON과 역할 분리 (dominating the scene/sweeping/stretching into the distance/broad expanse 등 촬영·구도 암시 어휘 삭제, Nile river/river channels/riverbanks/wetlands/farmland/boats/village life만 유지). Camera JSON·allow-list·suppress_parent_backdrop_phrases는 무변경", "by": "claude"},
-        {"version": 7, "date": "2026-08-12", "change": "Semantic scope 실험(Candidate 2) — positive를 'Nile river, small boats'로 최소화. river channels/farmland/cultivated fields/village life처럼 카메라 단어 없이도 넓은 면적·다지점 시야를 암묵적으로 요구하는 phrase를 제거해 Front/Top-down/Low-angle 어디에서도 성립하는 단일 공용 Scene을 목표로 함. Theme/Camera/allow-list/negative 미변경", "by": "claude"},
-        {"version": 8, "date": "2026-12-09", "change": "Candidate 2(Nile river, small boats) 실제 Front 카메라 테스트 PASS 확인 — Candidate 3로 'reed marshes' 단일 요소를 원자적으로 추가해 재질감/환경 디테일을 보강. 역시 카메라/구도 암시 어휘는 넣지 않음. Theme/Camera/allow-list/negative 미변경", "by": "claude"}
-      ],
+      {
+        "version": 1,
+        "date": "2026-08-06",
+        "change": "sub_theme 전체 생성 (egypt)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-08-07",
+        "change": "negative 추가 — 부모 theme(이집트)의 temple/pyramid backdrop 상쇄, desert와 Egypt identity는 유지 (theme/sub_theme 역할 분리 규칙 적용)",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-08-10",
+        "change": "suppress_parent_backdrop=true 추가 — 부모 theme(이집트)의 backdrop_phrases 제거 대상으로 지정 (B안 파일럿)",
+        "by": "claude"
+      },
+      {
+        "version": 4,
+        "date": "2026-08-10",
+        "change": "suppress_parent_backdrop(boolean) 폐기 -> suppress_parent_backdrop_phrases(list)로 전환. desert backdrop elements는 명시적으로 제외해 유지(강변 정체성과 겹치므로)",
+        "by": "claude"
+      },
+      {
+        "version": 5,
+        "date": "2026-08-10",
+        "change": "positive를 scene-dominance 강화 버전으로 재작성 (강이 장면을 지배, 강변 생활권/습지/농경지 포함, modest 명시로 거대 건축물 재발 방지). Theme identity/backdrop_phrases 로직은 무변경",
+        "by": "claude"
+      },
+      {
+        "version": 6,
+        "date": "2026-08-11",
+        "change": "Scene dominance 표현에 포함된 implicit camera/framing leakage 제거. 환경 구성요소만 남겨 Camera JSON과 역할 분리 (dominating the scene/sweeping/stretching into the distance/broad expanse 등 촬영·구도 암시 어휘 삭제, Nile river/river channels/riverbanks/wetlands/farmland/boats/village life만 유지). Camera JSON·allow-list·suppress_parent_backdrop_phrases는 무변경",
+        "by": "claude"
+      },
+      {
+        "version": 7,
+        "date": "2026-08-12",
+        "change": "Semantic scope 실험(Candidate 2) — positive를 'Nile river, small boats'로 최소화. river channels/farmland/cultivated fields/village life처럼 카메라 단어 없이도 넓은 면적·다지점 시야를 암묵적으로 요구하는 phrase를 제거해 Front/Top-down/Low-angle 어디에서도 성립하는 단일 공용 Scene을 목표로 함. Theme/Camera/allow-list/negative 미변경",
+        "by": "claude"
+      },
+      {
+        "version": 8,
+        "date": "2026-12-09",
+        "change": "Candidate 2(Nile river, small boats) 실제 Front 카메라 테스트 PASS 확인 — Candidate 3로 'reed marshes' 단일 요소를 원자적으로 추가해 재질감/환경 디테일을 보강. 역시 카메라/구도 암시 어휘는 넣지 않음. Theme/Camera/allow-list/negative 미변경",
+        "by": "claude"
+      },
+      {
+        "version": 9,
+        "date": "2026-12-10",
+        "change": "상위 Theme의 backdrop_phrases 필드 제거(Theme 다이어트)에 따라 suppress_parent_backdrop_phrases(제거 대상: ['sandstone temple architecture', 'pyramid backdrop elements'])가 가리킬 대상이 없어져 삭제. positive/theme_family/dependencies 무변경",
+        "by": "claude"
+      }
+    ],
     "test_results": [],
     "assets": []
   }

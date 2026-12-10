@@ -2,12 +2,7 @@
   "name": "이집트 테마 (Egyptian Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Ancient Egyptian aesthetic theme, sandstone temple architecture, hieroglyphic-inspired decorative motifs, gold and lapis lazuli ornamentation, papyrus and reed motifs, royal Egyptian iconography, ankh and scarab motifs, desert backdrop elements, pyramid backdrop elements, warm sandy color palette with gold accents",
-  "backdrop_phrases": [
-    "sandstone temple architecture",
-    "desert backdrop elements",
-    "pyramid backdrop elements"
-  ],
+  "positive": "Ancient Egyptian aesthetic theme, gold and lapis lazuli material accents, warm sandy color palette with gold highlights, regal timeless atmosphere",
   "negative": "",
   "tags": [
     "테마",
@@ -36,7 +31,7 @@
   },
   "management": {
     "id": "cb67e7bb-494b-4571-bc54-71376dd07090",
-    "version": 5,
+    "version": 6,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -74,6 +69,12 @@
         "version": 5,
         "date": "2026-08-11",
         "change": "Theme identity phrase 1개 추가 진단용 최소 수정 — 'pharaonic symbols'->'royal Egyptian iconography'('pharaonic'의 거대 석상/기념물 함의 제거, 'iconography'로 작은 도상 프레이밍 유지). 나머지 9개 조각(civilization/carvings 수정본 포함) 전부 무변경. Sub Theme/Camera/backdrop_phrases/allow-list 로직 미변경 — pharaonic symbols 단일 변수 격리 실험",
+        "by": "claude"
+      },
+      {
+        "version": 6,
+        "date": "2026-12-10",
+        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경. backdrop_phrases 필드 제거(제거된 요소: ['sandstone temple architecture', 'desert backdrop elements', 'pyramid backdrop elements']) — 더 이상 positive에 없어 suppress 대상 자체가 소멸",
         "by": "claude"
       }
     ],

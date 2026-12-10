@@ -4,8 +4,19 @@
   "category": "sub_theme",
   "positive": "mystical forest clearing, glowing floating particles, twisted ancient trees, soft ethereal moonlight, moss-covered stones",
   "negative": "stone castle wall, castle courtyard, wrought iron gate, stone corridor, throne room, royal hall, fortress wall",
-  "tags": ["서브테마", "중세왕국", "마법숲", "medieval-kingdom", "enchanted-forest"],
-  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
+  "tags": [
+    "서브테마",
+    "중세왕국",
+    "마법숲",
+    "medieval-kingdom",
+    "enchanted-forest"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
   "notes": "유형: 서브테마 (상위 테마: 중세 왕국 테마, theme_family=medieval-kingdom)",
   "source": "직접 작성",
   "created": "2026-08-06",
@@ -18,27 +29,56 @@
     "reference_companies": [],
     "reference_traits": [],
     "prompt_scope": "atomic",
-    "gate_allowed": false,
-    "suppress_parent_backdrop_phrases": [
-      "stone castle wall architecture",
-      "wrought iron gate details",
-      "torch-lit stone corridor backdrop elements"
-    ]
+    "gate_allowed": false
   },
   "management": {
     "id": "39001122-5643-4112-3021-031425364758",
-    "version": 4,
+    "version": 5,
     "status": "draft",
-    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
     "project": null,
     "collection": null,
-    "dependencies": [{"id": "a7f9c8d0-1e2b-4a3c-5d4e-7f8a9b0c1d2e", "relation": "sub-theme-of"}],
+    "dependencies": [
+      {
+        "id": "a7f9c8d0-1e2b-4a3c-5d4e-7f8a9b0c1d2e",
+        "relation": "sub-theme-of"
+      }
+    ],
     "history": [
-        {"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (medieval-kingdom)", "by": "claude"},
-        {"version": 2, "date": "2026-08-07", "change": "negative 추가 — 부모 theme(중세 왕국)의 castle/실내 backdrop 상쇄, 세계관 identity는 유지 (theme/sub_theme 역할 분리 규칙 적용)", "by": "claude"},
-        {"version": 3, "date": "2026-08-10", "change": "suppress_parent_backdrop=true 추가 — 부모 theme(중세 왕국)의 backdrop_phrases 제거 대상으로 지정 (B안 파일럿)", "by": "claude"},
-        {"version": 4, "date": "2026-08-10", "change": "suppress_parent_backdrop(boolean) 폐기 -> suppress_parent_backdrop_phrases(list)로 전환. 제거 대상은 기존과 동일(castle wall/gate/corridor 3개)", "by": "claude"}
-      ],
+      {
+        "version": 1,
+        "date": "2026-08-06",
+        "change": "sub_theme 전체 생성 (medieval-kingdom)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-08-07",
+        "change": "negative 추가 — 부모 theme(중세 왕국)의 castle/실내 backdrop 상쇄, 세계관 identity는 유지 (theme/sub_theme 역할 분리 규칙 적용)",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-08-10",
+        "change": "suppress_parent_backdrop=true 추가 — 부모 theme(중세 왕국)의 backdrop_phrases 제거 대상으로 지정 (B안 파일럿)",
+        "by": "claude"
+      },
+      {
+        "version": 4,
+        "date": "2026-08-10",
+        "change": "suppress_parent_backdrop(boolean) 폐기 -> suppress_parent_backdrop_phrases(list)로 전환. 제거 대상은 기존과 동일(castle wall/gate/corridor 3개)",
+        "by": "claude"
+      },
+      {
+        "version": 5,
+        "date": "2026-12-10",
+        "change": "상위 Theme의 backdrop_phrases 필드 제거(Theme 다이어트)에 따라 suppress_parent_backdrop_phrases(제거 대상: ['stone castle wall architecture', 'wrought iron gate details', 'torch-lit stone corridor backdrop elements'])가 가리킬 대상이 없어져 삭제. positive/theme_family/dependencies 무변경",
+        "by": "claude"
+      }
+    ],
     "test_results": [],
     "assets": []
   }

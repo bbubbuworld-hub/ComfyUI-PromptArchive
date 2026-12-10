@@ -1,0 +1,53 @@
+{
+  "name": "따뜻한 골든아워 역광 (Warm Golden Hour Backlight)",
+  "model": "공용",
+  "category": "lighting",
+  "positive": "warm golden hour backlighting, sun positioned behind the subject, soft golden rim light outlining the silhouette, warm orange and amber light rays, gentle lens flare, soft glowing atmosphere, warm color temperature",
+  "negative": "",
+  "tags": [
+    "라이팅",
+    "역광",
+    "골든아워"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 라이팅 (광원/색/분위기 요소만). 공용 통합 (2026-12-10) — 구 모델별 lighting은 _archived/lighting_model_specific/<모델명>/lighting/ (Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image)에 원본 그대로 보존.",
+  "source": "공용 통합 신규 작성 (구 모델별 6개 대체)",
+  "created": "2026-12-10",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "25e88cae-01b1-4c6a-b229-f7057d78d5ec",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-10",
+        "change": "lighting 공용 통합 — 모델별 6개(Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image) positive/negative/tags가 전부 동일하고 Artwork Generator가 모델별 settings를 읽지 않는 것이 확인되어 camera/style/quality와 동일한 방식으로 공용 통합. 구 파일은 _archived/lighting_model_specific/에 보존",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

@@ -2,7 +2,7 @@
   "name": "중국 행운 테마 (Chinese Luck Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Chinese fortune and prosperity theme, gold and jade material accents, warm red and gold palette with jade green highlights, festive prosperous atmosphere",
+  "positive": "Chinese fortune and prosperity theme, red and gold color scheme, traditional Chinese lanterns, auspicious clouds motif, gold ingot (yuanbao) and jade ornamentation, dragon and phoenix motifs, firework and fan-shaped decorative elements, festive Lunar New Year atmosphere, warm red and gold palette with jade green accents",
   "negative": "",
   "tags": [
     "테마",
@@ -33,7 +33,7 @@
   },
   "management": {
     "id": "25fb15df-d10f-447d-8a3b-15b838630437",
-    "version": 2,
+    "version": 1,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -47,12 +47,6 @@
         "version": 1,
         "date": "2026-07-20",
         "change": "최초 작성",
-        "by": "claude"
-      },
-      {
-        "version": 2,
-        "date": "2026-12-10",
-        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

@@ -1,12 +1,12 @@
 {
-  "name": "미디엄샷 중앙 배치 (Medium-shot Centered Composition)",
+  "name": "정면 단독 중앙 배치 (Front-facing Single-subject Centered Composition)",
   "model": "공용",
   "category": "composition",
-  "positive": "medium shot, centered composition, upper portion of subject visible within frame",
+  "positive": "front view, single subject, centered composition, isolated on background",
   "negative": "",
   "tags": [
     "composition",
-    "미디엄샷",
+    "정면",
     "중앙배치"
   ],
   "settings": {
@@ -15,9 +15,9 @@
     "sampler_name": "euler",
     "scheduler": "simple"
   },
-  "notes": "유형: composition (화면 내 배치 요소만, camera의 각도/시점과는 별개). 전체_중앙_배치/클로즈업_중앙_배치와 세트 — Camera에서 Framing을 제거한 뒤(2026-08-14) 비어있던 Medium 단계를 Composition에 신설.",
+  "notes": "유형: composition (화면 내 배치 요소만, camera의 각도/시점과는 별개)",
   "source": "직접 작성",
-  "created": "2026-12-10",
+  "created": "2026-07-21",
   "slot": {
     "domain": "social-casino",
     "theme_family": "not-applicable",
@@ -27,7 +27,7 @@
     "prompt_scope": "atomic"
   },
   "management": {
-    "id": "988c1cbe-ddd6-424a-83cf-09e735c9aa24",
+    "id": "dc60dc6d-de0d-4b09-a99a-2399b6b9d22c",
     "version": 1,
     "status": "draft",
     "workspace": {
@@ -40,8 +40,9 @@
     "history": [
       {
         "version": 1,
-        "date": "2026-12-10",
-        "change": "신규 작성 — Composition의 전체/미디엄/클로즈업 3단계 Framing 세트를 완성하기 위해 추가. View 방향 단어는 넣지 않음(Camera 담당)", "by": "claude"
+        "date": "2026-07-21",
+        "change": "최초 작성 (프로토타입)",
+        "by": "claude"
       }
     ],
     "test_results": [],

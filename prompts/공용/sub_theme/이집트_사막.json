@@ -4,19 +4,8 @@
   "category": "sub_theme",
   "positive": "vast golden sand dunes, rippled desert terrain, distant heat haze, scattered rock outcrops, clear pale sky, arid open expanse",
   "negative": "",
-  "tags": [
-    "서브테마",
-    "이집트",
-    "사막",
-    "egypt",
-    "egyptian-desert"
-  ],
-  "settings": {
-    "cfg": 3.5,
-    "steps": 25,
-    "sampler_name": "euler",
-    "scheduler": "simple"
-  },
+  "tags": ["서브테마", "이집트", "사막", "egypt", "egyptian-desert"],
+  "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
   "notes": "유형: 서브테마 (상위 테마: 이집트 테마, theme_family=egypt)",
   "source": "직접 작성",
   "created": "2026-08-06",
@@ -29,44 +18,24 @@
     "reference_companies": [],
     "reference_traits": [],
     "prompt_scope": "atomic",
-    "gate_allowed": false
+    "gate_allowed": false,
+    "suppress_parent_backdrop_phrases": [
+      "sandstone temple architecture",
+      "pyramid backdrop elements"
+    ]
   },
   "management": {
     "id": "e5f60718-9021-4c4d-d6e7-f8091a2b3c4d",
-    "version": 3,
+    "version": 2,
     "status": "draft",
-    "workspace": {
-      "id": "social-casino-slots",
-      "name": "소셜카지노 슬롯게임 아카이브"
-    },
+    "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
     "project": null,
     "collection": null,
-    "dependencies": [
-      {
-        "id": "cb67e7bb-494b-4571-bc54-71376dd07090",
-        "relation": "sub-theme-of"
-      }
-    ],
+    "dependencies": [{"id": "cb67e7bb-494b-4571-bc54-71376dd07090", "relation": "sub-theme-of"}],
     "history": [
-      {
-        "version": 1,
-        "date": "2026-08-06",
-        "change": "sub_theme 전체 생성 (egypt)",
-        "by": "claude"
-      },
-      {
-        "version": 2,
-        "date": "2026-08-10",
-        "change": "suppress_parent_backdrop_phrases 추가 — temple/pyramid 제거, desert backdrop elements는 유지 (사막 정체성과 일치)",
-        "by": "claude"
-      },
-      {
-        "version": 3,
-        "date": "2026-12-10",
-        "change": "상위 Theme의 backdrop_phrases 필드 제거(Theme 다이어트)에 따라 suppress_parent_backdrop_phrases(제거 대상: ['sandstone temple architecture', 'pyramid backdrop elements'])가 가리킬 대상이 없어져 삭제. positive/theme_family/dependencies 무변경",
-        "by": "claude"
-      }
-    ],
+        {"version": 1, "date": "2026-08-06", "change": "sub_theme 전체 생성 (egypt)", "by": "claude"},
+        {"version": 2, "date": "2026-08-10", "change": "suppress_parent_backdrop_phrases 추가 — temple/pyramid 제거, desert backdrop elements는 유지 (사막 정체성과 일치)", "by": "claude"}
+      ],
     "test_results": [],
     "assets": []
   }

@@ -2,7 +2,7 @@
   "name": "반측면 클로즈업 (3/4 View Close-up)",
   "model": "공용",
   "category": "camera",
-  "positive": "three-quarter view orientation, minimal perspective distortion, visible depth from the angled viewpoint",
+  "positive": "three-quarter view orientation, visible depth from the angled viewpoint",
   "negative": "",
   "tags": [
     "카메라",
@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "b58c8f7c-68ba-4b82-9e8d-7927e38597c4",
-    "version": 3,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -50,12 +50,6 @@
         "version": 2,
         "date": "2026-08-14",
         "change": "Camera에서 Framing(medium/close/full subject) 표현 제거 — Framing은 Composition이 전담하도록 역할 분리 (View direction/Elevation/Perspective만 Camera에 남김). Composition JSON은 이번 라운드에서 미변경",
-        "by": "claude"
-      },
-      {
-        "version": 3,
-        "date": "2026-12-10",
-        "change": "Framing 제거 이후 반측면 3개 파일이 전부 동일 문구가 되는 문제 확인 — 정면 계열(natural perspective vs minimal perspective distortion)과 동일한 원칙으로 렌즈/거리감 차이를 복원해 재차별화. Framing 단어는 넣지 않음(Composition 담당 유지)",
         "by": "claude"
       }
     ],

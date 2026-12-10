@@ -2,7 +2,12 @@
   "name": "중세 왕국 테마 (Medieval Kingdom Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Medieval kingdom theme, iron and tapestry material accents, deep crimson and grey color palette with iron and gold highlights, noble regal atmosphere",
+  "positive": "Medieval kingdom theme, stone castle wall architecture, heraldic banner and crest ornamentation, tapestry and stained glass motifs, wrought iron gate details, torch-lit stone corridor backdrop elements, deep crimson and grey color palette with iron and gold accents",
+  "backdrop_phrases": [
+    "stone castle wall architecture",
+    "wrought iron gate details",
+    "torch-lit stone corridor backdrop elements"
+  ],
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +36,7 @@
   },
   "management": {
     "id": "a7f9c8d0-1e2b-4a3c-5d4e-7f8a9b0c1d2e",
-    "version": 3,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -51,12 +56,6 @@
         "version": 2,
         "date": "2026-08-10",
         "change": "backdrop_phrases 추가 (B안 파일럿). positive 원문은 무변경 — suppress_parent_backdrop=true인 sub_theme 선택 시에만 nodes.py가 제거 적용",
-        "by": "claude"
-      },
-      {
-        "version": 3,
-        "date": "2026-12-10",
-        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경. backdrop_phrases 필드 제거(제거된 요소: ['stone castle wall architecture', 'wrought iron gate details', 'torch-lit stone corridor backdrop elements']) — 더 이상 positive에 없어 suppress 대상 자체가 소멸",
         "by": "claude"
       }
     ],

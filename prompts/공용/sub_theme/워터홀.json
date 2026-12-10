@@ -2,7 +2,7 @@
   "name": "워터홀 (Watering Hole)",
   "model": "공용",
   "category": "sub_theme",
-  "positive": "natural savanna watering hole, muddy banks, scattered reeds, still reflective water, a majestic lion drinking at the water's edge, quiet wildlife gathering atmosphere",
+  "positive": "natural savanna watering hole, muddy banks, scattered reeds, still reflective water, quiet wildlife gathering atmosphere",
   "negative": "",
   "tags": ["서브테마", "사파리", "워터홀", "safari", "watering-hole"],
   "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
@@ -22,13 +22,13 @@
   },
   "management": {
     "id": "789b1cfc-d567-4123-4567-012345678901",
-    "version": 2,
+    "version": 1,
     "status": "draft",
     "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
     "project": null,
     "collection": null,
     "dependencies": [{"id": "b55cf8ac-687a-446b-9262-3f118d1b791d", "relation": "sub-theme-of"}],
-    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (safari)", "by": "claude"}, {"version": 2, "date": "2026-12-09", "change": "동물(사자) clause 추가 — 북미 야생동물과 동일한 방향을 사파리에도 적용. 워터홀을 선정한 이유는 기존 문구 자체가 '야생동물이 모이는 분위기'를 이미 담고 있어 가장 자연스럽기 때문", "by": "claude"}],
+    "history": [{"version": 1, "date": "2026-08-06", "change": "sub_theme 확장 생성 (safari)", "by": "claude"}],
     "test_results": [],
     "assets": []
   }

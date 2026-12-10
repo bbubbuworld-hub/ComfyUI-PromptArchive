@@ -2,7 +2,7 @@
   "name": "드래곤 테마 (Dragon Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Dragon fantasy theme, dragon scale texture material accents, deep crimson and obsidian black color palette with molten gold highlights, powerful mythical atmosphere",
+  "positive": "Dragon fantasy theme, ancient dragon lair and volcanic mountain setting, dragon scale texture and claw motifs, fire and ember ornamentation, hoarded treasure and gemstone backdrop elements, deep crimson and obsidian black color palette with molten gold accents, powerful mythical atmosphere",
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "ae5277a5-5c11-4096-b9c0-fd6a80b8826f",
-    "version": 2,
+    "version": 1,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -45,12 +45,6 @@
         "version": 1,
         "date": "2026-07-20",
         "change": "최초 작성",
-        "by": "claude"
-      },
-      {
-        "version": 2,
-        "date": "2026-12-10",
-        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

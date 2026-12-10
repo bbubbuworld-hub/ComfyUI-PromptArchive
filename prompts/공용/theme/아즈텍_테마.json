@@ -2,7 +2,7 @@
   "name": "아즈텍 테마 (Aztec Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Ancient Aztec and Maya civilization theme, jade and turquoise material accents, deep jade green and blood red color palette with gold highlights, sacred ancient atmosphere",
+  "positive": "Ancient Aztec and Maya civilization theme, stepped pyramid architecture, jade and turquoise ornamentation, feathered serpent motifs, jungle vine and stone carving details, sun stone calendar backdrop elements, deep jade green and blood red color palette with gold accents",
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "d4c6f5a7-8b9e-4d0f-2a1b-4c5d6e7f8a9b",
-    "version": 2,
+    "version": 1,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -45,12 +45,6 @@
         "version": 1,
         "date": "2026-07-20",
         "change": "신규 테마 추가 (슬롯게임 활용도 S등급 우선순위)",
-        "by": "claude"
-      },
-      {
-        "version": 2,
-        "date": "2026-12-10",
-        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

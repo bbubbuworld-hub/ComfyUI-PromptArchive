@@ -1,14 +1,14 @@
 {
-  "name": "공통 캐주얼 2.5D 화풍 · 디즈니풍 무외곽선 스타일 (Common Casual 2.5D Style · Disney-inspired Outline-free Style)",
+  "name": "소셜카지노 게임 아트워크 - 슬롯 캐릭터 · 페인터리 3D (Social Casino Game Artwork - Slot Character · Painterly 3D)",
   "model": "공용",
   "category": "style",
-  "positive": "Lineless Disney-style 2.5D character design, absolutely no outlines, form shaped purely by soft gradient shading and ambient light, rounded friendly silhouette, hand-painted storybook polish, gentle global illumination, pastel-leaning color harmony",
+  "positive": "Dimensional painterly 3D slot character render, richly rendered metallic and gemstone material texture, sculpted volumetric form, polished casino prop realism, directional studio-style illustration lighting, premium reward-ready presentation",
   "negative": "",
   "tags": [
     "캐주얼_2.5D",
     "화풍",
-    "공통",
-    "디즈니"
+    "소셜카지노",
+    "슬롯"
   ],
   "settings": {
     "cfg": 3.5,
@@ -16,7 +16,7 @@
     "sampler_name": "euler",
     "scheduler": "simple"
   },
-  "notes": "유형: 캐주얼 2.5D 화풍/공통 (디즈니 무선 스타일). 공용 통합 (2026-12-10) — 구 모델별 style은 _archived/style_model_specific/<모델명>/style/ (Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image)에 원본 그대로 보존.",
+  "notes": "유형: 3D 게임 자산. 공용 통합 (2026-12-10) — 구 모델별 style은 _archived/style_model_specific/<모델명>/style/ (Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image)에 원본 그대로 보존.",
   "source": "공용 통합 신규 작성 (구 모델별 6개 대체)",
   "created": "2026-12-10",
   "slot": {
@@ -29,12 +29,14 @@
     "reference_traits": [],
     "prompt_scope": "atomic",
     "visual_style": [
-      "2.5d-slot-render"
+      "2.5d-slot-render",
+      "reward-focused-presentation",
+      "character-focused"
     ]
   },
   "management": {
-    "id": "7ca27da2-545e-40e9-b3db-e291fc37a8a1",
-    "version": 2,
+    "id": "ec8fd522-5ab0-4858-9b0a-0d58b933b89c",
+    "version": 3,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -54,6 +56,12 @@
         "version": 2,
         "date": "2026-12-10",
         "change": "화풍 5종 간 어휘 중복(최대 18개 공통 단어)이 확인되어 서로 겹치지 않는 고유 축으로 positive 재작성. name/tags/negative/settings 등은 무변경",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-10",
+        "change": "'소셜카지노 게임 아트워크'를 대분류(umbrella) 개념으로 삼고, 그 하위 스타일임을 name에서 알 수 있도록 '소셜카지노 게임 아트워크 - <하위명>' 형식으로 통일(사용자 요청). nodes.py의 style 드롭다운은 여전히 단일 평면 목록 — 계층 구조는 표기상으로만 구현, 실제 UI/로직 변경 없음. positive/tags/negative 등 다른 필드는 무변경(파일명 변경에 따른 management.history 추가만)",
         "by": "claude"
       }
     ],

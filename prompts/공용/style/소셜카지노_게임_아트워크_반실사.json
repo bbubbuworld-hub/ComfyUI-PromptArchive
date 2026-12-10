@@ -1,5 +1,5 @@
 {
-  "name": "소셜카지노 게임 아트워크 화풍 (Social Casino Game Artwork Style)",
+  "name": "소셜카지노 게임 아트워크 - 반실사 (Social Casino Game Artwork - Semi-realistic)",
   "model": "공용",
   "category": "style",
   "positive": "High-fidelity textured game artwork rendering, finely preserved surface material detail, semi-realistic weight and texture fidelity, crisp micro-detail clarity, naturalistic light falloff, premium production-grade finish",
@@ -35,7 +35,7 @@
   },
   "management": {
     "id": "cba9363f-748a-41ad-ab49-faaf2c194659",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -55,6 +55,12 @@
         "version": 2,
         "date": "2026-12-10",
         "change": "화풍 5종 간 어휘 중복(최대 18개 공통 단어)이 확인되어 서로 겹치지 않는 고유 축으로 positive 재작성. name/tags/negative/settings 등은 무변경",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-10",
+        "change": "'소셜카지노 게임 아트워크'를 대분류(umbrella) 개념으로 삼고, 그 하위 스타일임을 name에서 알 수 있도록 '소셜카지노 게임 아트워크 - <하위명>' 형식으로 통일(사용자 요청). nodes.py의 style 드롭다운은 여전히 단일 평면 목록 — 계층 구조는 표기상으로만 구현, 실제 UI/로직 변경 없음. positive/tags/negative 등 다른 필드는 무변경(파일명 변경에 따른 management.history 추가만)",
         "by": "claude"
       }
     ],

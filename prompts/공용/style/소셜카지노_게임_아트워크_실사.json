@@ -1,0 +1,57 @@
+{
+  "name": "소셜카지노 게임 아트워크 - 실사 (Social Casino Game Artwork - Photorealistic)",
+  "model": "공용",
+  "category": "style",
+  "positive": "Photorealistic rendering, true-to-life skin and material rendering, naturalistic camera lighting and depth of field, lifelike micro-texture detail, realistic shadow and reflection behavior, cinematic photographic finish",
+  "negative": "",
+  "tags": [
+    "실사",
+    "화풍",
+    "공통",
+    "포토리얼"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 실사 화풍/공통. '소셜카지노 게임 아트워크' 대분류의 하위 스타일 — 사용자가 제시한 화풍 재구조(셀셰이딩/캐주얼 2.5D/동화 일러스트/반실사/실사/슬롯 캐릭터 6종) 중 신규 작성분. 카메라/사진 어휘(camera lighting, depth of field, cinematic photographic)를 축으로 삼아 '반실사' 화풍(소셜카지노_게임_아트워크_반실사.json, game artwork rendering 프레이밍)과 구분",
+  "source": "신규 작성 (공용 아카이브)",
+  "created": "2026-12-10",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic",
+    "visual_style": [
+      "photorealistic"
+    ]
+  },
+  "management": {
+    "id": "d440ccb3-7c29-4052-8ac4-39894d36a4a6",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-10",
+        "change": "신규 작성 — '소셜카지노 게임 아트워크' 대분류 재구조화의 일환으로 기존에 없던 '실사(포토리얼)' 하위 스타일 추가. 셀셰이딩/캐주얼 2.5D/동화 일러스트/반실사/슬롯 캐릭터(페인터리 3D) 5종과 나란히 6번째 하위 스타일",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

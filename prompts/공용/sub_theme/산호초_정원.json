@@ -4,14 +4,14 @@
   "category": "sub_theme",
   "positive": "vibrant coral reef garden, colorful anemone and sea fan clusters, schools of small tropical fish, dappled sunlight through clear water, lively playful atmosphere",
   "negative": "",
-  "tags": ["서브테마", "해저_산호초", "산호초_정원", "ocean-reef", "coral-garden"],
+  "tags": ["서브테마", "해저", "산호초_정원", "underwater", "coral-garden"],
   "settings": {"cfg": 3.5, "steps": 25, "sampler_name": "euler", "scheduler": "simple"},
-  "notes": "유형: 서브테마 (상위 테마: 해저 산호초 테마, theme_family=ocean-reef)",
+  "notes": "유형: 서브테마 (상위 테마: 해저 테마, theme_family=underwater)",
   "source": "직접 작성",
   "created": "2026-12-09",
   "slot": {
     "domain": "social-casino",
-    "theme_family": "ocean-reef",
+    "theme_family": "underwater",
     "asset_role": "reference",
     "symbol_tier": "not-applicable",
     "special_type": "not-applicable",
@@ -22,13 +22,16 @@
   },
   "management": {
     "id": "9f79dfbf-1181-4a38-bef3-763b89246a8f",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {"id": "social-casino-slots", "name": "소셜카지노 슬롯게임 아카이브"},
     "project": null,
     "collection": null,
-    "dependencies": [{"id": "fff9df79-543d-448c-9f86-39327c398cad", "relation": "sub-theme-of"}],
-    "history": [{"version": 1, "date": "2026-12-09", "change": "sub_theme 전체 생성 (ocean-reef) — semantic scope 원칙 적용, 단일 산호초 정원 장면으로 설계. 아틀란티스(underwater) 계열 유적/왕국 분위기와 겹치지 않게 밝고 경쾌한 톤으로 작성", "by": "claude"}],
+    "dependencies": [{"id": "e5d7a6b8-9c0f-4e1a-3b2c-5d6e7f8a9b0c", "relation": "sub-theme-of"}],
+    "history": [
+      {"version": 1, "date": "2026-12-09", "change": "sub_theme 전체 생성 (ocean-reef) — semantic scope 원칙 적용, 단일 산호초 정원 장면으로 설계. 아틀란티스(underwater) 계열 유적/왕국 분위기와 겹치지 않게 밝고 경쾌한 톤으로 작성", "by": "claude"},
+      {"version": 2, "date": "2026-12-10", "change": "해저_산호초_테마가 해저_테마(구 아틀란티스_테마)로 흡수 통합됨에 따라 theme_family(ocean-reef->underwater)와 dependencies.id(새 해저_테마 id로 변경), tags 갱신. positive는 변경 없음", "by": "claude"}
+    ],
     "test_results": [],
     "assets": []
   }

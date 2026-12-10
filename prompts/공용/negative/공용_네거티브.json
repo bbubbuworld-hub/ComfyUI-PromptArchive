@@ -1,0 +1,53 @@
+{
+  "name": "공용 네거티브 프롬프트 (Common Negative Prompt)",
+  "model": "공용",
+  "category": "negative",
+  "positive": "",
+  "negative": "watermark, signature, logo, text, username, lowres, low quality, worst quality, jpeg artifacts, blurry, noisy, grainy, extra fingers, extra limbs, deformed, disfigured, bad anatomy, mutated, duplicate, cropped, out of frame, dull colors, low contrast, muted colors, photorealistic, real photography, real human face, raw photo, realistic skin texture, thin sketch lines, hard outlines, unfinished, rough edges",
+  "tags": [
+    "공용",
+    "negative",
+    "네거티브"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "캐릭터/스타일별 전용 negative가 없을 때 기본으로 붙이는 범용 네거티브. 카테고리 무관하게 사용 가능. 공용 통합 (2026-12-10) — 구 모델별 negative는 _archived/negative_model_specific/<모델명>/negative/에 원본 그대로 보존. [모델별 실제 적용 여부(통합 전 각 파일 notes에서 이관, 정보 손실 방지)] Qwen-Image: 적용됨. Flux2-Klein: 적용됨(단, 내장 distilled guidance라 cfg 미지정/영향 없음). GPT-Image-2/Nano-Banana/Seedream/Z-Image: 미적용 — 이 4개 모델은 별도 negative 슬롯 없는 단일 텍스트 노드 구조라 실제 워크플로우에는 연결되지 않음(2026-07-16 확인). 즉 이 파일을 negative로 연결해도 이 4개 모델에서는 반영되지 않으니 실제 생성 전 워크플로우 구조를 확인할 것.",
+  "source": "공용 통합 신규 작성 (구 모델별 6개 대체)",
+  "created": "2026-12-10",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "92ce5582-23dd-46a0-92a9-0644e17863eb",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-10",
+        "change": "negative 공용 통합 — 모델별 6개(Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image) positive/negative/tags가 전부 동일한 것이 확인되어 공용 통합. 단 negative는 모델마다 '실제로 적용되는지'가 notes에 기록되어 있어 다른 카테고리와 달리 신중히 검토, 그 정보를 전부 이 파일의 notes 한 곳에 모아 정보 손실 없이 통합(사용자 승인 2026-12-10). settings는 Artwork Generator가 읽지 않으므로 무관. 구 파일은 _archived/negative_model_specific/에 보존",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

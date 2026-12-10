@@ -2,7 +2,7 @@
   "name": "반측면 전체 구도 (3/4 View Full Shot)",
   "model": "공용",
   "category": "camera",
-  "positive": "three-quarter view orientation, wide natural perspective, visible depth from the angled viewpoint, full shot framing, entire subject visible within frame from top to bottom",
+  "positive": "three-quarter view orientation, wide natural perspective, visible depth from the angled viewpoint, full shot framing, entire subject visible within frame from top to bottom, body turned at an angle while the head and gaze remain directed toward the camera",
   "negative": "",
   "tags": [
     "카메라",
@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "9ab19b48-d848-4202-b2f6-43556a68c7bc",
-    "version": 4,
+    "version": 5,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -62,6 +62,12 @@
         "version": 4,
         "date": "2026-12-10",
         "change": "GPT를 통해 사용자가 보고한 실사용 테스트 결과(subject='여성 전신' + Camera=정면 클로즈업 + Composition=선택 안 함 → 실제로는 전신 풀샷이 생성됨) 분석. 2026-08-14에 역할 분리 목적으로 제거했던 Framing 표현이 없어서, Composition을 선택하지 않으면 Camera만으로는 샷 거리가 전혀 통제되지 않는 문제를 확인 — Composition의 기존 3종(전체_중앙_배치/미디엄샷_중앙_배치/클로즈업_중앙_배치)은 무변경, Camera 쪽에 같은 방향의 프레이밍 구절을 추가해 Camera 단독으로도 작동하도록 보강(사용자 승인, 옵션 2).",
+        "by": "claude"
+      },
+      {
+        "version": 5,
+        "date": "2026-12-10",
+        "change": "사용자 실사용 테스트(Subject=파라오, SubTheme=고대 이집트 신전, Camera=반측면 미디엄샷) 보고 — Medium Shot인데 Full Shot처럼 전신이 나오고, 몸통은 반측면인데 얼굴/시선까지 옆을 향함. 원인: (1) SubTheme의 'grand'/'towering' 같은 웅장한 스케일 묘사가 Camera의 거리 지시보다 우세해 Medium이 Full로 밀림 — Close-up/Medium에 '환경 규모와 무관하게 피사체가 크고 지배적' 구절 추가. (2) Camera의 'three-quarter view orientation'은 몸통/카메라 각도만 서술하고 얼굴·시선 방향을 구분하지 않아, 더 앞쪽에 위치한 asset_type의 'making direct eye contact with the viewer' 기본값이 묻힘 — 반측면 3종에 '몸통은 각도를 틀지만 머리와 시선은 카메라를 향한다' 구절 추가. 정면 2종/Full Shot 2종 중 정면은 애초에 몸통·얼굴 충돌이 없어 시선 구절 추가 안 함, Full Shot은 이미 정상 동작해 Scale/Background 구절 추가 안 함(단, 반측면_전체_구도만 시선 구절 추가). 사용자 승인(옵션 A).",
         "by": "claude"
       }
     ],

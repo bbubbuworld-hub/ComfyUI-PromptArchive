@@ -2,7 +2,7 @@
   "name": "정면 미디엄샷 (Front-facing Medium Shot)",
   "model": "공용",
   "category": "camera",
-  "positive": "camera positioned at a moderate distance from the subject, front-facing orientation, straight-on camera angle, natural perspective, moderate magnification wider than a close-up view, subject's main form clearly visible along with some surrounding space",
+  "positive": "camera positioned at a moderate distance from the subject, front-facing orientation, straight-on camera angle, natural perspective, moderate magnification wider than a close-up view, subject's main form clearly visible along with some surrounding space, the subject appears large and dominant in the frame regardless of the surrounding environment's scale, only a partial section of the background visible around the subject",
   "negative": "",
   "tags": [
     "카메라",
@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "72eb80c1-512f-433c-ab4f-c9723ac5e2b5",
-    "version": 4,
+    "version": 5,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -62,6 +62,12 @@
         "version": 4,
         "date": "2026-12-10",
         "change": "GPT를 통해 사용자가 보고한 2차 재테스트 결과(subject='여성'으로 정정, Full Shot은 정상 작동하나 Close-up/Medium Shot은 부분 적용) 분석. Full Shot만 유일하게 'camera positioned directly in front of the subject...'처럼 물리적 카메라 위치를 문장 맨 앞에 명시하는데, Close-up/Medium은 각도 서술만 하고 거리를 전혀 말하지 않아 뒤에 붙인 프레이밍 구절이 약하게 작동한 것으로 분석. 1차 수정(버전 3/4)에서 추가했던 'subject's upper/lower portion visible/cropped' 표현은 인체 구조를 전제해 보석/열쇠/동물/슬롯 심볼에 부적절한 크롭을 유도할 수 있다는 사용자 지적에 따라 제거하고, 'camera positioned [거리]' + magnification(확대 정도)만으로 재구성(사용자 승인) — 특정 신체 부위를 언급하지 않아 어떤 피사체든 '카메라가 가까워서 크게/확대돼 보인다'는 보편적 사실만 전달.",
+        "by": "claude"
+      },
+      {
+        "version": 5,
+        "date": "2026-12-10",
+        "change": "사용자 실사용 테스트(Subject=파라오, SubTheme=고대 이집트 신전, Camera=반측면 미디엄샷) 보고 — Medium Shot인데 Full Shot처럼 전신이 나오고, 몸통은 반측면인데 얼굴/시선까지 옆을 향함. 원인: (1) SubTheme의 'grand'/'towering' 같은 웅장한 스케일 묘사가 Camera의 거리 지시보다 우세해 Medium이 Full로 밀림 — Close-up/Medium에 '환경 규모와 무관하게 피사체가 크고 지배적' 구절 추가. (2) Camera의 'three-quarter view orientation'은 몸통/카메라 각도만 서술하고 얼굴·시선 방향을 구분하지 않아, 더 앞쪽에 위치한 asset_type의 'making direct eye contact with the viewer' 기본값이 묻힘 — 반측면 3종에 '몸통은 각도를 틀지만 머리와 시선은 카메라를 향한다' 구절 추가. 정면 2종/Full Shot 2종 중 정면은 애초에 몸통·얼굴 충돌이 없어 시선 구절 추가 안 함, Full Shot은 이미 정상 동작해 Scale/Background 구절 추가 안 함(단, 반측면_전체_구도만 시선 구절 추가). 사용자 승인(옵션 A).",
         "by": "claude"
       }
     ],

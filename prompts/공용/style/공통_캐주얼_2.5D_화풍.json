@@ -2,7 +2,7 @@
   "name": "공통 캐주얼 2.5D 화풍 · 디즈니풍 무외곽선 스타일 (Common Casual 2.5D Style · Disney-inspired Outline-free Style)",
   "model": "공용",
   "category": "style",
-  "positive": "masterpiece, high quality, lineless, Disney-style 2.5D animation style, appealing character design, rounded shape, absolutely no outlines, form defined solely by soft-edge shading and light, hand-painted smooth textures, clean surface shading, gentle global illumination, soft rim lighting, subtle glow, vibrant colors, high saturation, professional character art, clean solid-colored background, high-end storybook aesthetic, seamless finish",
+  "positive": "Lineless Disney-style 2.5D character design, absolutely no outlines, form shaped purely by soft gradient shading and ambient light, rounded friendly silhouette, hand-painted storybook polish, gentle global illumination, pastel-leaning color harmony",
   "negative": "",
   "tags": [
     "캐주얼_2.5D",
@@ -34,7 +34,7 @@
   },
   "management": {
     "id": "7ca27da2-545e-40e9-b3db-e291fc37a8a1",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -48,6 +48,12 @@
         "version": 1,
         "date": "2026-12-10",
         "change": "style 공용 통합 — 모델별 6개(Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image) positive/negative/tags가 전부 동일하고 Artwork Generator가 모델별 settings를 읽지 않는 것이 확인되어 camera와 동일한 방식으로 공용 통합. 구 파일은 _archived/style_model_specific/에 보존",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "화풍 5종 간 어휘 중복(최대 18개 공통 단어)이 확인되어 서로 겹치지 않는 고유 축으로 positive 재작성. name/tags/negative/settings 등은 무변경",
         "by": "claude"
       }
     ],

@@ -2,7 +2,7 @@
   "name": "소셜카지노 게임 아트워크 화풍 (Social Casino Game Artwork Style)",
   "model": "공용",
   "category": "style",
-  "positive": "텍스처도 디테일하게 유지해줘. 소셜카지노 게임 아트워크 화풍으로 바꿔.",
+  "positive": "High-fidelity textured game artwork rendering, finely preserved surface material detail, semi-realistic weight and texture fidelity, crisp micro-detail clarity, naturalistic light falloff, premium production-grade finish",
   "negative": "",
   "tags": [
     "2.5D",
@@ -35,7 +35,7 @@
   },
   "management": {
     "id": "cba9363f-748a-41ad-ab49-faaf2c194659",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -49,6 +49,12 @@
         "version": 1,
         "date": "2026-12-10",
         "change": "style 공용 통합 — 기존엔 GPT-Image-2/Nano-Banana/Seedream 3개 모델에만 존재했고 positive/negative/tags가 동일한 것이 확인되어 공용 통합(전 모델에서 사용 가능해짐). Artwork Generator가 모델별 settings를 읽지 않는 것도 확인. 구 파일은 _archived/style_model_specific/에 보존",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "화풍 5종 간 어휘 중복(최대 18개 공통 단어)이 확인되어 서로 겹치지 않는 고유 축으로 positive 재작성. name/tags/negative/settings 등은 무변경",
         "by": "claude"
       }
     ],

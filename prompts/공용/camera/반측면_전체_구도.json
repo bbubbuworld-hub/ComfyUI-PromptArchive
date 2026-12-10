@@ -2,7 +2,7 @@
   "name": "반측면 전체 구도 (3/4 View Full Shot)",
   "model": "공용",
   "category": "camera",
-  "positive": "three-quarter view orientation, wide natural perspective, visible depth from the angled viewpoint",
+  "positive": "three-quarter view orientation, wide natural perspective, visible depth from the angled viewpoint, full shot framing, entire subject visible within frame from top to bottom",
   "negative": "",
   "tags": [
     "카메라",
@@ -15,7 +15,7 @@
     "sampler_name": "euler",
     "scheduler": "simple"
   },
-  "notes": "유형: camera (방향/거리/높이/투영 방식만, composition과 역할 미중복). 공용 통합 (2026-07-24) — 구 모델별 camera는 _archived/camera_model_specific/<모델명>/camera/ (Qwen-Image/Z-Image/Nano-Banana/Seedream/Flux2-Klein/GPT-Image-2)에 원본 그대로 보존.",
+  "notes": "유형: camera (방향/거리/높이/투영 + 프레이밍). 2026-12-10부로 Close-up/Medium/Full Shot 3단계는 Composition과 같은 방향의 프레이밍 축을 함께 서술 — Composition 미선택 시에도 Camera만으로 샷 거리가 작동하도록 보강(2026-08-14에 역할 분리 목적으로 제거했던 Framing을 사용자 실사용 테스트에서 발견된 문제로 부분 재도입, 사용자 승인). Composition과 동시 선택 시 서로 다른 어휘로 같은 방향을 보강하며 충돌 없음. 공용 통합 (2026-07-24) — 구 모델별 camera는 _archived/camera_model_specific/<모델명>/camera/ (Qwen-Image/Z-Image/Nano-Banana/Seedream/Flux2-Klein/GPT-Image-2)에 원본 그대로 보존.",
   "source": "공용 통합 신규 작성 (구 모델별 camera 18개 대체)",
   "created": "2026-07-24",
   "slot": {
@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "9ab19b48-d848-4202-b2f6-43556a68c7bc",
-    "version": 3,
+    "version": 4,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -56,6 +56,12 @@
         "version": 3,
         "date": "2026-12-10",
         "change": "Framing 제거 이후 반측면 3개 파일이 전부 동일 문구가 되는 문제 확인 — 정면 계열(natural perspective vs minimal perspective distortion)과 동일한 원칙으로 렌즈/거리감 차이를 복원해 재차별화. Framing 단어는 넣지 않음(Composition 담당 유지)",
+        "by": "claude"
+      },
+      {
+        "version": 4,
+        "date": "2026-12-10",
+        "change": "GPT를 통해 사용자가 보고한 실사용 테스트 결과(subject='여성 전신' + Camera=정면 클로즈업 + Composition=선택 안 함 → 실제로는 전신 풀샷이 생성됨) 분석. 2026-08-14에 역할 분리 목적으로 제거했던 Framing 표현이 없어서, Composition을 선택하지 않으면 Camera만으로는 샷 거리가 전혀 통제되지 않는 문제를 확인 — Composition의 기존 3종(전체_중앙_배치/미디엄샷_중앙_배치/클로즈업_중앙_배치)은 무변경, Camera 쪽에 같은 방향의 프레이밍 구절을 추가해 Camera 단독으로도 작동하도록 보강(사용자 승인, 옵션 2).",
         "by": "claude"
       }
     ],

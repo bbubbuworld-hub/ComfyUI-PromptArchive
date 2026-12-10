@@ -2,7 +2,7 @@
   "name": "역광 (Backlight)",
   "model": "공용",
   "category": "lighting_type",
-  "positive": "strong backlight from behind the subject",
+  "positive": "strong backlight from behind the subject, glowing rim-light outline along the silhouette",
   "negative": "",
   "tags": [
     "lighting",
@@ -15,7 +15,7 @@
     "sampler_name": "euler",
     "scheduler": "simple"
   },
-  "notes": "유형: lighting_type (주광 방식만, 색/방향/강도 배제)",
+  "notes": "유형: lighting_type (주광 방식 + 피사체에 미치는 효과, 색/방향/강도 배제). 2026-12-10: 다른 7종(림 라이트/마법적 글로우/바운스 라이트/스포트라이트/에너지 오라/탑 라이트/언더라이트)은 전부 피사체에 생기는 효과를 명시하는데 Backlight만 광원 위치만 서술하던 비일관성을 발견해 실루엣 림라이트 효과를 명시(사용자 실사용 테스트: Backlight+Electric Blue가 배경/환경에만 반영되고 피사체에 뚜렷한 블루 림라이트가 안 생기는 문제).",
   "source": "신규 작성 (Lighting Builder 전용)",
   "created": "2026-07-22",
   "slot": {
@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "206248a3-f84d-4f39-ac25-f38e7e61652b",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -44,6 +44,12 @@
         "version": 1,
         "date": "2026-07-22",
         "change": "Lighting Builder 노드 신규 작성",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "GPT를 통해 사용자가 보고한 실사용 테스트 결과(Backlight+Electric Blue 선택 시 피사체에 명확한 블루 림라이트가 안 생기고 배경/환경 조명에만 반영됨) 분석. lighting_type 8종 중 7종(림 라이트 등)은 피사체에 생기는 효과(실루엣 윤곽/폼/오라 등)를 명시하는데 Backlight만 광원 위치('from behind the subject')만 서술하고 효과를 명시하지 않는 비일관성을 발견 — 실루엣 림라이트 효과 문구 추가(사용자 승인). lighting_color(일렉트릭 블루 등)는 배경/아이템에도 쓰이는 범용 문구라 무변경 — MERGE_ORDER상 light_type이 먼저 와서 뒤따르는 color가 이 효과의 색으로 자연스럽게 읽히도록 함.",
         "by": "claude"
       }
     ],

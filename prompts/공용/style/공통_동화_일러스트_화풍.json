@@ -1,0 +1,54 @@
+{
+  "name": "공통 동화 일러스트 화풍 (Common Fairy Tale Illustration Style)",
+  "model": "공용",
+  "category": "style",
+  "positive": "High-end casual 2D game illustration of [Subject] in a vibrant fairy tale style. The art features rich digital painting with 3D-like depth and smooth gradients. It uses dramatic rim lighting and magical glow effects to make the character pop. The colors are extremely vibrant and saturated. Polished surfaces, sharp highlights, clean painterly textures, and solid-colored background.",
+  "negative": "worst quality, low quality, normal quality, watermark, extrafingers, realistic photo, hyper-realistic, skin pores, wrinkles, messy detail, muted colors, dark cinematic tones, thin sketchy lines",
+  "tags": [
+    "카툰_애니메이션",
+    "화풍",
+    "공통",
+    "동화"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: 2D 카툰/일러스트 (동화풍). 공용 통합 (2026-12-10) — 구 모델별 style은 _archived/style_model_specific/<모델명>/style/ (Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image)에 원본 그대로 보존.",
+  "source": "공용 통합 신규 작성 (구 모델별 6개 대체)",
+  "created": "2026-12-10",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "reference_companies": [],
+    "reference_traits": [],
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "85ac66d1-0469-4029-ad9c-3af14c6f8c69",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-10",
+        "change": "style 공용 통합 — 모델별 6개(Flux2-Klein/GPT-Image-2/Nano-Banana/Qwen-Image/Seedream/Z-Image) positive/negative/tags가 전부 동일하고 Artwork Generator가 모델별 settings를 읽지 않는 것이 확인되어 camera와 동일한 방식으로 공용 통합. 구 파일은 _archived/style_model_specific/에 보존",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

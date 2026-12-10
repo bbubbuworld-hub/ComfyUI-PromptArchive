@@ -2,7 +2,7 @@
   "name": "소셜카지노 게임 아트워크 - 캐주얼 2.5D · 픽사·디즈니풍 무외곽선 스타일 (Social Casino Game Artwork - Casual 2.5D · Pixar/Disney-inspired Outline-free Style)",
   "model": "공용",
   "category": "style",
-  "positive": "Lineless Disney-style 2.5D character design, absolutely no outlines, form shaped purely by soft gradient shading and ambient light, rounded friendly silhouette, hand-painted storybook polish, gentle global illumination, pastel-leaning color harmony",
+  "positive": "Dimensional painterly 3D character design, Pixar/Disney-inspired style, richly rendered metallic and gemstone material texture, sculpted volumetric form, no hard outlines, large expressive eyes, warm friendly cartoon-like expression, rounded approachable proportions",
   "negative": "",
   "tags": [
     "캐주얼_2.5D",
@@ -34,7 +34,7 @@
   },
   "management": {
     "id": "7ca27da2-545e-40e9-b3db-e291fc37a8a1",
-    "version": 3,
+    "version": 4,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -60,6 +60,12 @@
         "version": 3,
         "date": "2026-12-10",
         "change": "'소셜카지노 게임 아트워크'를 대분류(umbrella) 개념으로 삼고, 그 하위 스타일임을 name에서 알 수 있도록 '소셜카지노 게임 아트워크 - <하위명>' 형식으로 통일(사용자 요청). nodes.py의 style 드롭다운은 여전히 단일 평면 목록 — 계층 구조는 표기상으로만 구현, 실제 UI/로직 변경 없음. positive/tags/negative 등 다른 필드는 무변경(파일명 변경에 따른 management.history 추가만)",
+        "by": "claude"
+      },
+      {
+        "version": 4,
+        "date": "2026-12-10",
+        "change": "사용자가 제공한 레퍼런스 이미지 15장(이집트 테마 신/여왕/미라/프랑켄슈타인 캐릭터) 분석 결과 'pastel-leaning color harmony'/'storybook polish' 등 기존 서술이 실제 레퍼런스(채도 높은 금속·보석 재질, 조각적 입체감)와 맞지 않아 재작성. '소셜카지노 게임 아트워크 - 슬롯 캐릭터'와 재질/입체감/조명 축은 동일하게 공유하되, '큰 눈·친근한 카툰풍 표정·둥근 비례'만 차별화 축으로 명시(사용자 확인). 레퍼런스의 실루엣 림라이트/글로우는 사용자가 배경과 함께 별도로 추가하는 요소로 확인되어 positive에 미반영",
         "by": "claude"
       }
     ],

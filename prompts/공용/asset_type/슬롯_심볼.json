@@ -2,7 +2,7 @@
   "name": "슬롯 심볼 (Slot Symbol)",
   "model": "공용",
   "category": "asset_type",
-  "positive": "slot game symbol, standalone icon design, clean simplified silhouette",
+  "positive": "slot game symbol, standalone icon design, clean simplified silhouette, making direct eye contact with the viewer",
   "negative": "",
   "tags": [
     "asset_type",
@@ -14,7 +14,7 @@
     "sampler_name": "euler",
     "scheduler": "simple"
   },
-  "notes": "유형: asset_type (에셋 유형 요소만)",
+  "notes": "유형: asset_type (에셋 유형 요소만). 2026-12-10: 캐릭터형 심볼(아누비스/클레오파트라/산타 등)이 실제로는 이 asset_type으로 생성되는 경우가 많아, 모든 캐릭터는 기본적으로 사용자(카메라)를 바라봐야 한다는 사용자 지시를 여기에도 동일하게 적용(사용자 승인) — 'making direct eye contact with the viewer' 추가. 얼굴 없는 심볼(과일/벨 등)에도 같이 붙지만 그 경우 문구가 자연스럽게 무시되는 것으로 간주(사용자 확인).",
   "source": "직접 작성",
   "created": "2026-07-21",
   "slot": {
@@ -27,7 +27,7 @@
   },
   "management": {
     "id": "d7021a46-943c-4b84-9621-a6bc2dde8159",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -41,6 +41,12 @@
         "version": 1,
         "date": "2026-07-21",
         "change": "최초 작성 (프로토타입)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "캐릭터형 심볼도 기본적으로 사용자(카메라)를 바라봐야 한다는 사용자 지시에 따라 positive에 'making direct eye contact with the viewer' 추가",
         "by": "claude"
       }
     ],

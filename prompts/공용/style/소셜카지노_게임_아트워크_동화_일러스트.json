@@ -2,7 +2,7 @@
   "name": "소셜카지노 게임 아트워크 - 동화 일러스트 (Social Casino Game Artwork - Fairy Tale Illustration)",
   "model": "공용",
   "category": "style",
-  "positive": "Storybook fairy tale illustration of [Subject], dreamy painterly brushwork, dramatic magical rim glow, sparkling ambient particles, enchanted atmosphere, richly saturated jewel-toned palette, soft painterly edges, whimsical narrative mood",
+  "positive": "Storybook fairy tale illustration of [Subject], dreamy painterly brushwork, sparkling ambient particles, enchanted atmosphere, richly saturated jewel-toned palette, soft painterly edges, whimsical narrative mood",
   "negative": "worst quality, low quality, normal quality, watermark, extrafingers, realistic photo, hyper-realistic, skin pores, wrinkles, messy detail, muted colors, dark cinematic tones, thin sketchy lines",
   "tags": [
     "카툰_애니메이션",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "85ac66d1-0469-4029-ad9c-3af14c6f8c69",
-    "version": 3,
+    "version": 4,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -57,6 +57,12 @@
         "version": 3,
         "date": "2026-12-10",
         "change": "'소셜카지노 게임 아트워크'를 대분류(umbrella) 개념으로 삼고, 그 하위 스타일임을 name에서 알 수 있도록 '소셜카지노 게임 아트워크 - <하위명>' 형식으로 통일(사용자 요청). nodes.py의 style 드롭다운은 여전히 단일 평면 목록 — 계층 구조는 표기상으로만 구현, 실제 UI/로직 변경 없음. positive/tags/negative 등 다른 필드는 무변경(파일명 변경에 따른 management.history 추가만)",
+        "by": "claude"
+      },
+      {
+        "version": 4,
+        "date": "2026-12-10",
+        "change": "사용자 보고(일부 화풍에서 Lighting Builder 설정이 전혀 안 먹힘)를 분석한 결과, Lighting Builder의 custom_lighting(보통 Artwork Generator 전체 출력)이 light_type/color/direction 등 Lighting Builder 자체 선택값보다 항상 뒤에 붙는 조립 구조(nodes.py)에서, 이 화풍 자체가 조명을 스스로 못박는 구절을 갖고 있어 Lighting Builder의 명시적 선택과 경합하는 문제를 발견 — 해당 구절만 제거(재질/질감/분위기 등 다른 구절은 무변경). 사용자 승인.",
         "by": "claude"
       }
     ],

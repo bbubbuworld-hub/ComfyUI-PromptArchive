@@ -2,7 +2,7 @@
   "name": "소셜카지노 게임 아트워크 - 실사 (Social Casino Game Artwork - Photorealistic)",
   "model": "공용",
   "category": "style",
-  "positive": "Photorealistic rendering, true-to-life skin and material rendering, naturalistic camera lighting and depth of field, lifelike micro-texture detail, realistic shadow and reflection behavior, cinematic photographic finish",
+  "positive": "Photorealistic rendering, true-to-life skin and material rendering, cinematic depth of field, lifelike micro-texture detail, realistic shadow and reflection behavior, cinematic photographic finish",
   "negative": "",
   "tags": [
     "실사",
@@ -34,7 +34,7 @@
   },
   "management": {
     "id": "d440ccb3-7c29-4052-8ac4-39894d36a4a6",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -48,6 +48,12 @@
         "version": 1,
         "date": "2026-12-10",
         "change": "신규 작성 — '소셜카지노 게임 아트워크' 대분류 재구조화의 일환으로 기존에 없던 '실사(포토리얼)' 하위 스타일 추가. 셀셰이딩/캐주얼 2.5D/동화 일러스트/반실사/슬롯 캐릭터(페인터리 3D) 5종과 나란히 6번째 하위 스타일",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "사용자 보고(일부 화풍에서 Lighting Builder 설정이 전혀 안 먹힘)를 분석한 결과, Lighting Builder의 custom_lighting(보통 Artwork Generator 전체 출력)이 light_type/color/direction 등 Lighting Builder 자체 선택값보다 항상 뒤에 붙는 조립 구조(nodes.py)에서, 이 화풍 자체가 조명을 스스로 못박는 구절을 갖고 있어 Lighting Builder의 명시적 선택과 경합하는 문제를 발견 — 해당 구절만 제거(재질/질감/분위기 등 다른 구절은 무변경). 사용자 승인.",
         "by": "claude"
       }
     ],

@@ -2,7 +2,7 @@
   "name": "핼러윈 테마 (Halloween Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Halloween spooky theme, haunted mansion and moonlit graveyard setting, pumpkin and bat motifs, cobweb and candy ornamentation, foggy night backdrop elements, deep purple and pumpkin-orange color palette with black accents, playful spooky atmosphere",
+  "positive": "Halloween spooky theme, cobweb and candy material accents, deep purple and pumpkin-orange color palette with black highlights, playful spooky atmosphere",
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "f550372e-4287-4295-9c49-5803f7ad201b",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -45,6 +45,12 @@
         "version": 1,
         "date": "2026-07-20",
         "change": "최초 작성",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

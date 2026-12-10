@@ -2,7 +2,7 @@
   "name": "해저 테마 (Underwater Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Underwater ocean theme, coral reef formations, seashell and pearl ornamentation, flowing water current patterns, bioluminescent glow accents, deep teal and aqua color palette with silver and coral highlights",
+  "positive": "Underwater ocean theme, pearl and coral material accents, deep teal and aqua color palette with silver and coral highlights, mysterious fluid atmosphere",
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "e5d7a6b8-9c0f-4e1a-3b2c-5d6e7f8a9b0c",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -51,6 +51,12 @@
         "version": 2,
         "date": "2026-12-10",
         "change": "아틀란티스_테마 -> 해저_테마로 리네임, positive를 '가라앉은 왕국/유적' 전용에서 '일반 해저' 정체성으로 재작성 — 별도 운영하던 해저_산호초_테마(theme_family=ocean-reef)를 이 테마에 흡수 통합(사용자 요청). 기존 SubTheme 6개(해저_왕국/산호_궁전/침몰한_신전/인어_마을/해저_보물창고/심해_유적)는 theme_family=underwater, dependencies.id 그대로라 변경 불필요. 산호초_정원은 theme_family를 ocean-reef에서 underwater로 변경. id는 유지",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-10",
+        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

@@ -2,7 +2,7 @@
   "name": "일본 테마 (Japanese Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Japanese traditional theme, wooden pagoda architecture, torii gate ornamentation, cherry blossom motifs, koi fish pond patterns, folding screen and paper lantern details, soft pastel pink and deep indigo color palette with gold accents",
+  "positive": "Japanese traditional theme, wood and paper material accents, soft pastel pink and deep indigo color palette with gold highlights, serene traditional atmosphere",
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "b8a0d9e1-2f3c-4b4d-6e5f-8a9b0c1d2e3f",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -45,6 +45,12 @@
         "version": 1,
         "date": "2026-07-20",
         "change": "신규 테마 추가 (슬롯게임 활용도 B등급 우선순위)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

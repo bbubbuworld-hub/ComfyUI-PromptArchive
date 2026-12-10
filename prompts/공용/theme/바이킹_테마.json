@@ -2,7 +2,7 @@
   "name": "바이킹 테마 (Viking Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Viking Norse civilization theme, rugged wood and iron architecture, longship and dragon-head carvings, runic inscriptions, fur and leather textures, braided rope patterns, cold northern fjord backdrop elements, weathered wood and iron color palette with steel-blue accents",
+  "positive": "Viking Norse civilization theme, rugged wood and iron material accents with fur and leather textures, weathered wood and iron color palette with steel-blue highlights, rugged fierce atmosphere",
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "fb5a99d6-079f-4aab-904f-4eea741124ad",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -45,6 +45,12 @@
         "version": 1,
         "date": "2026-07-20",
         "change": "5B 일괄 마이그레이션: slot/management 메타데이터 부여 (기존 필드 보존)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

@@ -2,7 +2,7 @@
   "name": "클래식 베가스 테마 (Classic Vegas Theme)",
   "model": "공용",
   "category": "theme",
-  "positive": "Classic Vegas retro casino theme, vintage neon sign architecture, checkerboard floor patterns, velvet curtain drapery, retro casino interior backdrop elements, vibrant red and purple neon color palette with gold accents",
+  "positive": "Classic Vegas retro casino theme, velvet and neon material accents, vibrant red and purple neon color palette with gold highlights, glamorous retro atmosphere",
   "negative": "",
   "tags": [
     "테마",
@@ -31,7 +31,7 @@
   },
   "management": {
     "id": "c3b5e4f6-7a8d-4c9e-1f0a-3b4c5d6e7f8a",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -45,6 +45,12 @@
         "version": 1,
         "date": "2026-07-20",
         "change": "신규 테마 추가 (슬롯게임 활용도 S등급 우선순위)",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-10",
+        "change": "Theme 다이어트 — SubTheme 선택 없이 Theme만 골라도 이미지가 과밀해지는 문제 해결을 위해 구체적 아이템/모티프 enumeration을 전부 제거하고 정체성+재질+팔레트+분위기만 남김. 제거된 구체 요소들은 기존 SubTheme들이 이미 담당하고 있음(신규 SubTheme 추가 없음). positive 외 필드 무변경",
         "by": "claude"
       }
     ],

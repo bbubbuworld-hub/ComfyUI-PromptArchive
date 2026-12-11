@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "99181636-59b6-4958-9063-0067d2986c90",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -51,9 +51,26 @@
         "date": "2026-08-10",
         "change": "positive 강화 — 'moderate' 완화어 제거, 'converging vertical lines'(건축 특화) 대신 'pronounced vertical foreshortening'(범용) 채택. Nile/Egypt/landscape 등 소재어는 넣지 않아 모든 Theme/Sub Theme에 공용으로 재사용 가능",
         "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계(2026-12-11) 도입에 따른 메타데이터 추가. positive(이 파일)는 변경되지 않았으며, 신규 축과 겹치는 phrase만 선택적으로 제거하기 위한 angle_phrases/distance_phrases/gaze_phrases(최상위 필드, theme.backdrop_phrases와 동일 패턴) 추가.",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "angle_phrases": [
+    "camera positioned near ground level",
+    "looking steeply upward",
+    "strong upward perspective",
+    "pronounced vertical foreshortening",
+    "lower-facing surfaces visible where applicable",
+    "forms rising dramatically through the frame",
+    "open space visible above"
+  ],
+  "distance_phrases": [],
+  "gaze_phrases": []
 }

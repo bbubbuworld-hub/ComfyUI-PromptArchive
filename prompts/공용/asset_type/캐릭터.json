@@ -27,7 +27,7 @@
   },
   "management": {
     "id": "cccbf58c-46be-4f0a-9fd3-72398523ede8",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -48,9 +48,18 @@
         "date": "2026-12-10",
         "change": "모든 캐릭터는 기본적으로 사용자(카메라)를 바라봐야 한다는 사용자 지시에 따라 positive에 'making direct eye contact with the viewer' 추가",
         "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-11",
+        "change": "Gaze Direction 신규 체계 도입 — gaze_phrases(최상위 필드) 추가. 신규 gaze_direction을 선택하면 이 목록에 적힌 문구가 positive에서 자동 제거되어 서로 다른 시선 지시가 동시에 들어가는 모순을 방지함(nodes.py).",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "gaze_phrases": [
+    "making direct eye contact with the viewer"
+  ]
 }

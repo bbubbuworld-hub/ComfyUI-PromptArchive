@@ -29,7 +29,7 @@
   },
   "management": {
     "id": "3cc8fba9-60a8-4e9d-a8d5-5546995de15e",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -44,9 +44,23 @@
         "date": "2026-07-24",
         "change": "camera 공용 통합 신규 작성 (구 모델별 18개 → 공용 13개)",
         "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계(2026-12-11) 도입에 따른 메타데이터 추가. positive(이 파일)는 변경되지 않았으며, 신규 축과 겹치는 phrase만 선택적으로 제거하기 위한 angle_phrases/distance_phrases/gaze_phrases(최상위 필드, theme.backdrop_phrases와 동일 패턴) 추가.",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "angle_phrases": [
+    "side profile orientation",
+    "90-degree lateral camera angle",
+    "clear side silhouette",
+    "subject perpendicular to camera"
+  ],
+  "distance_phrases": [],
+  "gaze_phrases": []
 }

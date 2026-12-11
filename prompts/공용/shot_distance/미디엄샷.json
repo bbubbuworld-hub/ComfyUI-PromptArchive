@@ -1,0 +1,55 @@
+{
+  "name": "미디엄샷 (Medium Shot)",
+  "model": "공용",
+  "category": "shot_distance",
+  "positive": "camera positioned at a moderate distance from the subject, noticeably farther back than a close-up and noticeably closer than a full shot, when the subject is a person or human-like character the frame is cropped at waist height, the lower body, legs, and feet are not visible, showing the upper body in clear detail, when the subject is an animal, object, or slot symbol its complete recognizable form fills a large portion of the frame, the subject appears significantly larger and more prominent than the surrounding environment, only a limited portion of the background remains visible around the subject",
+  "negative": "",
+  "tags": [
+    "shot_distance"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: shot_distance (촬영 거리/프레이밍 전용, 카메라 각도 정보 없음). 인물/동물/아이템/슬롯 심볼에 공통 적용 가능한 범용 문구이며, 인물에 한해 구체적 크롭 기준(얼굴 중심/허리 높이)을 병기함. 기존 camera(각도+거리 결합형)와 독립적으로 동작.",
+  "source": "직접 작성",
+  "created": "2026-12-11",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "157151c2-1226-4d80-86be-f6588e48eacb",
+    "version": 2,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계 도입으로 최초 생성",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-11",
+        "change": "실사용 테스트 결과(미디엄샷이 상반신보다 약간 넓게 나올 여지) 반영 — 인물 구간을 '대략적인 허리 높이 크롭'에서 '허리에서 크롭, 하반신/다리/발 안 보임'으로 더 단정적인 크롭 경계 문구로 보강. 동물/아이템/심볼 구간과 Close-up/Full Shot은 무변경.",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

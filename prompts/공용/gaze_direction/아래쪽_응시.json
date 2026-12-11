@@ -1,0 +1,49 @@
+{
+  "name": "아래쪽 응시 (Look Down)",
+  "model": "공용",
+  "category": "gaze_direction",
+  "positive": "head tilted downward, gaze directed downward, away from the camera",
+  "negative": "",
+  "tags": [
+    "gaze_direction"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: gaze_direction (얼굴/눈동자 시선 방향 전용). 왼쪽/오른쪽은 캐릭터 자신의 해부학적 좌우가 아니라 화면(시청자) 기준이며, 모호함을 피하기 위해 positive 문구에 직접 'viewer's left/right'로 명시함. 선택 시 asset_type의 기본 'making direct eye contact with the viewer' 문구는 nodes.py에서 자동 제거됨(중복/충돌 방지). 완전 후면 각도처럼 얼굴 자체가 보이지 않는 조합에서 '카메라 응시'를 선택하면 nodes.py가 이 시선 지시를 자동 제외하고 콘솔에 경고를 출력함.",
+  "source": "직접 작성",
+  "created": "2026-12-11",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "1cec8474-ba17-40f6-98fe-3705e1e94f2d",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계 도입으로 최초 생성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

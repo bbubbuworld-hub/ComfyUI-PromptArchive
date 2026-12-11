@@ -1,0 +1,49 @@
+{
+  "name": "클로즈업 (Close-up)",
+  "model": "공용",
+  "category": "shot_distance",
+  "positive": "camera positioned extremely close to the subject, when the subject is a person or human-like character the shot is tightly framed around the face and head, when the subject is an animal, object, or slot symbol its most visually distinctive detail fills nearly the entire frame, frame edges crop tightly around the subject with almost no surrounding space, significantly tighter and more magnified than a medium shot",
+  "negative": "",
+  "tags": [
+    "shot_distance"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: shot_distance (촬영 거리/프레이밍 전용, 카메라 각도 정보 없음). 인물/동물/아이템/슬롯 심볼에 공통 적용 가능한 범용 문구이며, 인물에 한해 구체적 크롭 기준(얼굴 중심/허리 높이)을 병기함. 기존 camera(각도+거리 결합형)와 독립적으로 동작.",
+  "source": "직접 작성",
+  "created": "2026-12-11",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "28a5b0e6-0e9e-46f9-9b32-c349edfa3e3d",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계 도입으로 최초 생성",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

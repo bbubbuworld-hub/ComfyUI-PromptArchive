@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "72eb80c1-512f-433c-ab4f-c9723ac5e2b5",
-    "version": 5,
+    "version": 6,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -69,9 +69,28 @@
         "date": "2026-12-10",
         "change": "사용자 실사용 테스트(Subject=파라오, SubTheme=고대 이집트 신전, Camera=반측면 미디엄샷) 보고 — Medium Shot인데 Full Shot처럼 전신이 나오고, 몸통은 반측면인데 얼굴/시선까지 옆을 향함. 원인: (1) SubTheme의 'grand'/'towering' 같은 웅장한 스케일 묘사가 Camera의 거리 지시보다 우세해 Medium이 Full로 밀림 — Close-up/Medium에 '환경 규모와 무관하게 피사체가 크고 지배적' 구절 추가. (2) Camera의 'three-quarter view orientation'은 몸통/카메라 각도만 서술하고 얼굴·시선 방향을 구분하지 않아, 더 앞쪽에 위치한 asset_type의 'making direct eye contact with the viewer' 기본값이 묻힘 — 반측면 3종에 '몸통은 각도를 틀지만 머리와 시선은 카메라를 향한다' 구절 추가. 정면 2종/Full Shot 2종 중 정면은 애초에 몸통·얼굴 충돌이 없어 시선 구절 추가 안 함, Full Shot은 이미 정상 동작해 Scale/Background 구절 추가 안 함(단, 반측면_전체_구도만 시선 구절 추가). 사용자 승인(옵션 A).",
         "by": "claude"
+      },
+      {
+        "version": 6,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계(2026-12-11) 도입에 따른 메타데이터 추가. positive(이 파일)는 변경되지 않았으며, 신규 축과 겹치는 phrase만 선택적으로 제거하기 위한 angle_phrases/distance_phrases/gaze_phrases(최상위 필드, theme.backdrop_phrases와 동일 패턴) 추가.",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "angle_phrases": [
+    "front-facing orientation",
+    "straight-on camera angle",
+    "natural perspective"
+  ],
+  "distance_phrases": [
+    "camera positioned at a moderate distance from the subject",
+    "moderate magnification wider than a close-up view",
+    "subject's main form clearly visible along with some surrounding space",
+    "the subject appears large and dominant in the frame regardless of the surrounding environment's scale",
+    "only a partial section of the background visible around the subject"
+  ],
+  "gaze_phrases": []
 }

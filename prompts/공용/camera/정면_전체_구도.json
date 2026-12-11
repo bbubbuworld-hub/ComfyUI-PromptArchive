@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "25c7f1d4-da47-4216-ad94-36999e08b8c0",
-    "version": 4,
+    "version": 5,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -63,9 +63,25 @@
         "date": "2026-12-10",
         "change": "GPT를 통해 사용자가 보고한 실사용 테스트 결과(subject='여성 전신' + Camera=정면 클로즈업 + Composition=선택 안 함 → 실제로는 전신 풀샷이 생성됨) 분석. 2026-08-14에 역할 분리 목적으로 제거했던 Framing 표현이 없어서, Composition을 선택하지 않으면 Camera만으로는 샷 거리가 전혀 통제되지 않는 문제를 확인 — Composition의 기존 3종(전체_중앙_배치/미디엄샷_중앙_배치/클로즈업_중앙_배치)은 무변경, Camera 쪽에 같은 방향의 프레이밍 구절을 추가해 Camera 단독으로도 작동하도록 보강(사용자 승인, 옵션 2).",
         "by": "claude"
+      },
+      {
+        "version": 5,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계(2026-12-11) 도입에 따른 메타데이터 추가. positive(이 파일)는 변경되지 않았으며, 신규 축과 겹치는 phrase만 선택적으로 제거하기 위한 angle_phrases/distance_phrases/gaze_phrases(최상위 필드, theme.backdrop_phrases와 동일 패턴) 추가.",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "angle_phrases": [
+    "camera positioned directly in front of the subject",
+    "camera at eye level with a level viewing angle",
+    "looking straight ahead"
+  ],
+  "distance_phrases": [
+    "full shot framing",
+    "entire subject visible within frame from top to bottom"
+  ],
+  "gaze_phrases": []
 }

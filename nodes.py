@@ -173,9 +173,15 @@ def _join(*parts):
     return ", ".join(part for part in parts if part)
 
 
-def _strip_backdrop_phrases(theme_data, remove_phrases):
+def _strip_phrases(data, remove_phrases):
+    """data["positive"]에서 remove_phrases에 있는 콤마 구절만 제거한다.
+
+    원래는 Theme/SubTheme 배경 문구 제거 전용(_strip_backdrop_phrases)이었으나, Camera Angle/
+    Shot Distance/Gaze Direction 신규 체계(2026-12-11) 도입으로 asset_type의 기본 시선 문구,
+    기존 camera의 각도/거리/시선 구절 제거에도 동일하게 재사용하면서 이름을 범용화했다.
+    """
     phrases = remove_phrases or []
-    positive = theme_data.get("positive", "")
+    positive = data.get("positive", "")
     if not phrases:
         return positive
     parts = [p.strip() for p in positive.split(",")]
@@ -349,11 +355,19 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
         {"key": "camera", "subpath": "camera", "label": "시점"},
         {"key": "quality", "subpath": "quality", "label": "품질"},
         {"key": "negative", "subpath": "negative", "label": "제외 요소"},
+        # 2026-12-11: Camera Angle/Shot Distance/Gaze Direction 신규 체계. 위젯 등록 순서는
+        # INPUT_TYPES()에서 별도로 맨 끝에 배치하므로(기존 workflow 호환성), 이 리스트 안의
+        # 위치는 위젯 순서에 영향을 주지 않는다 — _resolve()의 선형 탐색에만 쓰인다.
+        {"key": "camera_angle", "subpath": "camera_angle", "label": "카메라 각도"},
+        {"key": "shot_distance", "subpath": "shot_distance", "label": "촬영 거리"},
+        {"key": "gaze_direction", "subpath": "gaze_direction", "label": "시선 방향"},
     ]
 
     MERGE_ORDER = [
         "theme", "sub_theme", "asset_type", "role", "material",
-        "composition", "style", "lighting", "camera", "quality",
+        "composition", "style", "lighting", "camera",
+        "camera_angle", "shot_distance", "gaze_direction",
+        "quality",
     ]
 
     @classmethod
@@ -369,6 +383,12 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
         # 마지막에 다시 넣는다.
         optional = input_types["optional"]
         negative_option = optional.pop("negative", None)
+        # 2026-12-11: camera_angle/shot_distance/gaze_direction도 negative와 동일하게 미리
+        # 꺼내뒀다가 맨 끝(auto_resolution 다음, image 소켓 전)에 다시 넣는다 — 그래야 기존
+        # workflow의 widgets_values 길이보다 항상 뒤에 위치해 인덱스가 밀리지 않는다.
+        camera_angle_option = optional.pop("camera_angle", None)
+        shot_distance_option = optional.pop("shot_distance", None)
+        gaze_direction_option = optional.pop("gaze_direction", None)
         # aspect_ratio/resolution_preset은 canvas_width/height 값을 채워주는 JS 보조
         # 위젯일 뿐이며 load()에서 계산에 쓰이지 않는다 (실시간 자동 계산은
         # web/dynamic_canvas_size.js가 담당 — Python INPUT_TYPES는 위젯 등록 시점에만
@@ -421,6 +441,15 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
         # IMAGE를 출력하는 임의의 노드를 연결할 수 있다. 연결 안 하면 load()에 이
         # 키워드 인자 자체가 전달되지 않으므로 기본값 None으로 받는다. 소켓이라
         # widgets_values 배열에는 포함되지 않으므로 위젯 인덱스에 영향을 주지 않는다.
+        # 신규 3종: 기존 workflow가 저장한 widgets_values보다 항상 뒤에 위치해야 안전하므로
+        # image 소켓 바로 앞, 지금까지 등록된 모든 위젯보다 뒤에 추가한다.
+        if camera_angle_option is not None:
+            optional["camera_angle"] = camera_angle_option
+        if shot_distance_option is not None:
+            optional["shot_distance"] = shot_distance_option
+        if gaze_direction_option is not None:
+            optional["gaze_direction"] = gaze_direction_option
+
         optional["image"] = ("IMAGE", {})
 
         return input_types
@@ -442,6 +471,77 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
             raise ValueError("bbubbu Prompt Archive - Artwork Generator: subject를 입력해야 합니다.")
 
         resolved = {key: self._resolve(key, value) for key, value in kwargs.items()}
+
+        # ----------------------------------------------------------------
+        # 2026-12-11: Camera Angle / Shot Distance / Gaze Direction 신규 체계.
+        # 기존 camera(각도+거리+일부 시선 결합형) 13종은 그대로 보존하고, 신규 3개 축과
+        # 겹치는 phrase만 선택적으로 제거한다(전체 무시 아님) — 신규 축 중 선택 안 한
+        # 것이 있으면 기존 camera의 그 부분 정보는 그대로 살아남는다.
+        # ----------------------------------------------------------------
+        new_angle_selected = bool(resolved.get("camera_angle", {}).get("positive"))
+        new_distance_selected = bool(resolved.get("shot_distance", {}).get("positive"))
+        new_gaze_selected = bool(resolved.get("gaze_direction", {}).get("positive"))
+
+        camera_data = resolved.get("camera", {})
+        if camera_data:
+            remove_list = []
+            if new_angle_selected:
+                remove_list += camera_data.get("angle_phrases", [])
+            if new_distance_selected:
+                remove_list += camera_data.get("distance_phrases", [])
+            if new_gaze_selected:
+                remove_list += camera_data.get("gaze_phrases", [])
+            if remove_list:
+                camera_data = dict(camera_data)
+                camera_data["positive"] = _strip_phrases(camera_data, remove_list)
+                resolved["camera"] = camera_data
+
+        # "완전 후면"처럼 얼굴 자체가 보이지 않는 각도 + "카메라 응시"의 물리적 모순 처리.
+        # 최종 유효 각도는 camera_angle이 선택되어 있으면 그걸 기준으로, 아니면 기존 camera를
+        # 기준으로 판정한다(레거시 camera에 남은 blocks_camera_gaze가 신규 camera_angle 선택을
+        # 무시하고 잘못 충돌 판정하는 것을 방지).
+        # 신규 체계(camera_angle 또는 gaze_direction)를 전혀 안 쓰는 완전 레거시 워크플로우는
+        # 이 블록 자체를 건너뛰어 기존 출력(이미 존재하던 완전 후면+asset_type 기본 시선 간
+        # 잠재적 충돌 포함)을 그대로 보존한다 — 이 문제는 신규 체계 사용 시에만 해결한다.
+        if new_angle_selected or new_gaze_selected:
+            effective_angle_data = resolved.get("camera_angle", {}) if new_angle_selected else resolved.get("camera", {})
+            facing_away_conflict = bool(effective_angle_data.get("blocks_camera_gaze"))
+
+            if facing_away_conflict:
+                gaze_data = resolved.get("gaze_direction", {})
+                removed_something = False
+
+                if gaze_data.get("implies_camera_contact"):
+                    resolved["gaze_direction"] = {}
+                    new_gaze_selected = False
+                    removed_something = True
+
+                asset_type_data = dict(resolved.get("asset_type", {}))
+                default_gaze_phrases = asset_type_data.get("gaze_phrases") or []
+                if default_gaze_phrases:
+                    stripped = _strip_phrases(asset_type_data, default_gaze_phrases)
+                    if stripped != asset_type_data.get("positive"):
+                        asset_type_data["positive"] = stripped
+                        resolved["asset_type"] = asset_type_data
+                        removed_something = True
+
+                if removed_something:
+                    print(
+                        "[PromptArchive] 완전 후면(Back View) 각도에서는 얼굴이 보이지 않아 "
+                        "'카메라 응시' 시선 지시를 제외했습니다. 카메라 각도가 우선 적용됩니다."
+                    )
+
+        # 신규 gaze_direction을 선택한 경우, asset_type의 기본 시선 문구("making direct eye
+        # contact with the viewer")가 함께 남아 서로 다른 방향의 시선이 동시에 들어가는 것을
+        # 막는다. gaze_direction을 선택 안 함으로 두면(옛 workflow 포함) 전혀 영향 없음.
+        if new_gaze_selected:
+            asset_type_data = dict(resolved.get("asset_type", {}))
+            gaze_phrases = asset_type_data.get("gaze_phrases") or []
+            if gaze_phrases:
+                stripped = _strip_phrases(asset_type_data, gaze_phrases)
+                if stripped != asset_type_data.get("positive"):
+                    asset_type_data["positive"] = stripped
+                    resolved["asset_type"] = asset_type_data
 
         theme_family = resolved.get("theme", {}).get("slot", {}).get("theme_family")
         sub_theme_data = resolved.get("sub_theme", {})
@@ -466,7 +566,7 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
         requested_phrases = sub_theme_data.get("slot", {}).get("suppress_parent_backdrop_phrases") or []
         effective_remove_phrases = [p for p in requested_phrases if p in allowed_phrases]
         if effective_remove_phrases:
-            theme_data["positive"] = _strip_backdrop_phrases(theme_data, effective_remove_phrases)
+            theme_data["positive"] = _strip_phrases(theme_data, effective_remove_phrases)
             resolved["theme"] = theme_data
 
         positive_parts = [subject] + [

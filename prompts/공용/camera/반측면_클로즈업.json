@@ -2,7 +2,7 @@
   "name": "반측면 클로즈업 (3/4 View Close-up)",
   "model": "공용",
   "category": "camera",
-  "positive": "camera positioned very close to the subject, three-quarter view orientation, minimal perspective distortion, visible depth from the angled viewpoint, strong magnification of the subject's primary visual details, subject occupies nearly the entire frame, minimal surrounding space, the subject appears large and dominant in the frame regardless of the surrounding environment's scale, body turned at an angle while the head and gaze remain directed toward the camera",
+  "positive": "camera positioned very close to the subject, three-quarter view orientation, minimal perspective distortion, visible depth from the angled viewpoint, strong magnification of the subject's primary visual details, subject occupies nearly the entire frame, minimal surrounding space, the subject appears large and dominant in the frame regardless of the surrounding environment's scale, body turned at an angle, head and gaze remain directed toward the camera",
   "negative": "",
   "tags": [
     "카메라",
@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "b58c8f7c-68ba-4b82-9e8d-7927e38597c4",
-    "version": 6,
+    "version": 7,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -75,9 +75,31 @@
         "date": "2026-12-10",
         "change": "사용자 실사용 테스트(Subject=파라오, SubTheme=고대 이집트 신전, Camera=반측면 미디엄샷) 보고 — Medium Shot인데 Full Shot처럼 전신이 나오고, 몸통은 반측면인데 얼굴/시선까지 옆을 향함. 원인: (1) SubTheme의 'grand'/'towering' 같은 웅장한 스케일 묘사가 Camera의 거리 지시보다 우세해 Medium이 Full로 밀림 — Close-up/Medium에 '환경 규모와 무관하게 피사체가 크고 지배적' 구절 추가. (2) Camera의 'three-quarter view orientation'은 몸통/카메라 각도만 서술하고 얼굴·시선 방향을 구분하지 않아, 더 앞쪽에 위치한 asset_type의 'making direct eye contact with the viewer' 기본값이 묻힘 — 반측면 3종에 '몸통은 각도를 틀지만 머리와 시선은 카메라를 향한다' 구절 추가. 정면 2종/Full Shot 2종 중 정면은 애초에 몸통·얼굴 충돌이 없어 시선 구절 추가 안 함, Full Shot은 이미 정상 동작해 Scale/Background 구절 추가 안 함(단, 반측면_전체_구도만 시선 구절 추가). 사용자 승인(옵션 A).",
         "by": "claude"
+      },
+      {
+        "version": 7,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계(2026-12-11) 도입에 따른 메타데이터 추가. positive(이 파일)는 변경되지 않았으며, 신규 축과 겹치는 phrase만 선택적으로 제거하기 위한 angle_phrases/distance_phrases/gaze_phrases(최상위 필드, theme.backdrop_phrases와 동일 패턴) 추가. 추가로 '몸통 회전'과 '시선'이 한 콤마 구절에 섞여 있던 부분을 둘로 분리(의미 불변, 'while'을 콤마로 교체) — 시선만 변경될 때 몸통 회전 정보가 보존되도록 함.",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "angle_phrases": [
+    "three-quarter view orientation",
+    "minimal perspective distortion",
+    "visible depth from the angled viewpoint",
+    "body turned at an angle"
+  ],
+  "distance_phrases": [
+    "camera positioned very close to the subject",
+    "strong magnification of the subject's primary visual details",
+    "subject occupies nearly the entire frame",
+    "minimal surrounding space",
+    "the subject appears large and dominant in the frame regardless of the surrounding environment's scale"
+  ],
+  "gaze_phrases": [
+    "head and gaze remain directed toward the camera"
+  ]
 }

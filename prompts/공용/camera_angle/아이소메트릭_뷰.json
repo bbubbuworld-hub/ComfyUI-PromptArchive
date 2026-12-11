@@ -1,0 +1,49 @@
+{
+  "name": "아이소메트릭 뷰 (Isometric View)",
+  "model": "공용",
+  "category": "camera_angle",
+  "positive": "fixed isometric viewpoint, parallel projection, equal scale along all three axes, no perspective convergence",
+  "negative": "",
+  "tags": [
+    "camera_angle"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: camera_angle (카메라 각도 전용, 거리/프레이밍/시선 정보 없음). 기존 camera(각도+거리 결합형)와 독립적으로 동작하며, 둘 다 선택 시 기존 camera의 겹치는 phrase만 자동 제거됨(nodes.py).",
+  "source": "직접 작성",
+  "created": "2026-12-11",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "reference",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "4eb6cf64-e7f2-4f0c-85dd-3e805386ef7b",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계 도입으로 최초 생성 (기존 camera에서 각도 정보만 분리)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

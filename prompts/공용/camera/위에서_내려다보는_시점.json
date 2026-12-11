@@ -30,7 +30,7 @@
   },
   "management": {
     "id": "624cb8f6-9f5a-4b97-bcac-7f5199a46881",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -51,9 +51,25 @@
         "date": "2026-08-10",
         "change": "positive 강화 — 'moderate' 완화어 제거, 순수 카메라 기하(위치/방향/투시/가시면/원근압축) 용어로 재작성. Nile/Egypt/landscape 등 소재어는 넣지 않아 모든 Theme/Sub Theme에 공용으로 재사용 가능",
         "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-11",
+        "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계(2026-12-11) 도입에 따른 메타데이터 추가. positive(이 파일)는 변경되지 않았으며, 신규 축과 겹치는 phrase만 선택적으로 제거하기 위한 angle_phrases/distance_phrases/gaze_phrases(최상위 필드, theme.backdrop_phrases와 동일 패턴) 추가.",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "angle_phrases": [
+    "camera positioned high above the subject in open air",
+    "looking steeply downward",
+    "strong overhead perspective",
+    "top surfaces of the subject clearly visible",
+    "ground plane prominent in the frame",
+    "pronounced downward foreshortening"
+  ],
+  "distance_phrases": [],
+  "gaze_phrases": []
 }

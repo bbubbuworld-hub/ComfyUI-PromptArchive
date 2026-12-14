@@ -1,0 +1,173 @@
+# Prompt Archive 노드 사용 가이드 (초보자용)
+
+> **문서 관리 원칙**: 이 파일은 `ComfyUI-PromptArchive` 저장소의 공식 배포용 사본입니다.
+> `claude_project/docs/`에도 같은 이름의 참고용 사본이 있으며, 두 위치는 자동으로 동기화되지
+> 않습니다 — 내용을 수정할 때는 두 위치를 모두 확인하세요.
+
+## 1. PromptArchive 소개
+
+**PromptArchive**는 미리 저장해둔 프롬프트를 드롭다운에서 골라 자동으로 조합해주는 ComfyUI 커스텀 노드다.
+
+- 긴 영어 프롬프트를 직접 타이핑하지 않아도 된다 — 목록에서 클릭만 하면 된다.
+- 노드는 **2개**뿐이다.
+  - **bbubbu Prompt Archive - Artwork Generator**: `subject`(만들고 싶은 대상, 자유 입력 텍스트)를
+    중심으로 테마·에셋 유형·재질·화풍·조명·카메라·품질 등을 골라 조합하는 메인 노드.
+  - **bbubbu Prompt Archive - Lighting Builder**: 라이팅 프롬프트 조각만 전문으로 조합하는 독립 보조 노드.
+- 과거에 있던 **Prompt Archive - 캐릭터/배경/게임 아이템** 노드는 전부 삭제됐다. `main` 입력도 더 이상
+  없다 — 지금은 `subject`에 원하는 대상을 직접 문장으로 적는 방식이다.
+- 더 자세한 노드 구조·병합 규칙·폴더 구조는 [README.md](../README.md)를 참고.
+
+## 2. 준비물
+
+- ComfyUI 실행 (`run_nvidia_gpu.bat`)
+- 브라우저에서 `http://127.0.0.1:8188` 접속
+
+## 3. 5분 체험
+
+1. **bbubbu Prompt Archive - Artwork Generator** 노드를 추가한다 (5번 "노드 추가" 참고)
+2. 노드에서 아래 순서로 입력을 채운다 (각 항목의 의미는 6번 "입력 설명" 참고):
+   - [ ] **subject** (필수, 멀티라인 텍스트) → 만들고 싶은 대상을 영문으로 직접 적는다
+     (예: `a female warrior character`)
+   - [ ] **theme** → `이집트 테마 (Egyptian Theme) [공용]` 선택
+   - [ ] **asset_type** → `캐릭터 (Character) [공용]` 선택
+   - [ ] **style** → `소셜카지노 게임 아트워크 - 캐주얼 2.5D ... [공용]` 선택
+   - [ ] **quality** → `공용 품질 부스터 ... [공용]` 선택
+3. 출력을 연결한다 (7번 "출력 연결" 참고)
+4. **Queue Prompt** 버튼 클릭
+
+`subject`만 빠뜨리지 않으면 첫 시도부터 결과가 나온다.
+
+## 4. 노드 종류
+
+| 만들고 싶은 것 | 사용할 노드 |
+|---|---|
+| 캐릭터/배경/슬롯 심볼/피처 오브젝트 전부 | **bbubbu Prompt Archive - Artwork Generator** (`asset_type`으로 구분) |
+| 라이팅 프롬프트 조각만 별도로 | **bbubbu Prompt Archive - Lighting Builder** |
+
+캐릭터/배경/아이템이 더 이상 별도 노드가 아니라, Artwork Generator 하나에서 `asset_type` 선택으로
+구분한다는 점이 과거와 가장 크게 달라진 부분이다.
+
+## 5. 노드 추가
+
+캔버스 빈 곳을 **더블클릭** → 검색창에 `Prompt Archive` 입력 → 원하는 이름 클릭.
+
+## 6. 입력 설명
+
+Artwork Generator는 `subject` 하나만 필수이고 나머지는 전부 optional 콤보박스다. 안 쓸 항목은
+기본값 `선택 안 함`으로 두면 된다.
+
+| 항목 | 의미 | 추천 사용법 |
+|---|---|---|
+| **subject** | 만들고 싶은 대상(자유 입력) | **반드시 입력.** 안 쓰면 그 외 항목만으로는 대상이 정해지지 않는다 |
+| **theme** | 세계관/테마 (이집트, 바이킹, 드래곤 등) | 특정 세계관을 원할 때 선택 |
+| **sub_theme** | theme에 종속된 2단계 세부 테마 | theme을 먼저 고르면 그에 맞는 목록만 자동으로 갱신됨 |
+| **asset_type** | 캐릭터/배경/슬롯 심볼/피처 오브젝트 구분 | 거의 항상 선택 권장 |
+| **role** | 심볼 등급(로우/미드/하이/스캐터/와일드/잭팟) | 슬롯 심볼을 만들 때 선택 |
+| **material** | 재질(금속/보석/나무 등) modifier | 특정 재질감을 강조하고 싶을 때 선택 |
+| **composition** | 화면 배치 modifier | 구도를 특정하고 싶을 때 선택 |
+| **style** | 아트 스타일/화풍 | 그림체를 통일하고 싶으면 선택 (권장) |
+| **lighting** | Artwork Generator 자체의 단일 조명 옵션 | 분위기를 간단히 더하고 싶을 때 선택(Lighting Builder와는 별개 — 10번 참고) |
+| **camera** | 레거시 카메라(각도+거리 결합형) | 신규 camera_angle/shot_distance/gaze_direction을 안 쓸 때만 사용 |
+| **camera_angle** / **shot_distance** / **gaze_direction** | 카메라 각도/촬영 거리/시선 방향을 따로따로 지정 | 구도를 세밀하게 통제하고 싶으면 이 3개를 권장(레거시 camera와 같이 써도 겹치는 부분은 자동으로 정리됨) |
+| **quality** | 품질 부스터 | 거의 항상 선택 권장 — 결과 품질이 좋아짐 |
+| **negative** | 네거티브 프롬프트 | 모델이 지원하면 선택 (9번 "모델별 주의사항" 참고) |
+
+각 항목은 `이름 [최상위 폴더명]` 형식으로 표시된다. 2026-12-10부로 거의 모든 카테고리가 `공용`으로
+통합되어 있어 지금은 대부분 `[공용]`으로 끝난다. 원하지 않는 항목은 `선택 안 함`으로 둔다.
+
+### 캐주얼 2.5D Style 참고
+
+- `style` 입력의 "소셜카지노 게임 아트워크 - 캐주얼 2.5D"는 현재 **v10**이 적용되어 있다.
+- Artwork Generator에서 이 Style을 선택하면 v10 positive가 **자동으로** 결합된다 — 별도로
+  긴 프롬프트를 타이핑할 필요가 없다.
+- v10은 기존에 등록된 테마뿐 아니라 앞으로 추가될 새로운 테마에도 범용 적용되도록 설계됐지만,
+  모든 테마·피사체에서 100% 동일한 결과를 보장하지는 않는다.
+- 다른 Style들은 이번 변경 대상이 아니며 기존 그대로다.
+- 더 자세한 내용은 [README.md](../README.md)의 "Style 참고사항" 절을 참고.
+
+**초보자가 가장 많이 하는 실수**
+
+- [ ] **subject를 비워둠** → `subject`는 필수 입력이다. theme/style만으로는 대상이 정해지지 않는다
+- [ ] **theme만 선택하고 style/quality를 안 넣음** → 결과가 밋밋하고 약해진다. **최소 subject + style + quality**를 함께 쓰는 걸 권장
+- [ ] **negative를 지원하지 않는 모델에 negative를 공들여 고름** → 반영이 안 된다 (9번 참고)
+- [ ] **새 프롬프트를 만들고 검사 없이 바로 씀** → JSON 문법 오류가 하나라도 있으면 그 카테고리 드롭다운 전체가 사라질 수 있다. `validate_prompts.py`로 먼저 확인
+
+## 7. 출력 연결
+
+Artwork Generator 오른쪽에 아래 9개 출력 핀이 순서대로 있다.
+
+| 출력 | 연결할 곳 |
+|---|---|
+| `positive` | CLIP Text Encode (Positive Prompt)의 text 입력, 또는 API 계열 모델 노드의 prompt 입력 |
+| `negative` | CLIP Text Encode (Negative Prompt)의 text 입력 (모델별 지원 여부는 9번 참고) |
+| `tags` | 참고용 텍스트 — 굳이 안 써도 됨 |
+| `steps` / `cfg` / `sampler_name` / `scheduler` | KSampler의 동일한 이름의 위젯 (아래 참고) |
+| `width` / `height` | 생성 노드의 해상도 입력(지원하는 경우) |
+
+`steps`/`cfg`/`sampler_name`/`scheduler`는 **고정 기본값**(`steps=30`, `cfg=3.5`, `sampler_name=euler`,
+`scheduler=simple`)을 그대로 출력한다 — 선택한 개별 JSON 파일의 `settings` 값은 읽지 않는다. 필요하면
+KSampler 쪽 위젯을 우클릭 → Convert widget to input으로 바꿔 연결한다. API 계열 모델(Nano-Banana/
+GPT-Image/Seedream 등)은 KSampler 자체를 안 쓰므로 이 4개는 연결하지 않아도 된다.
+
+## 8. 실전 예제
+
+**추천 조합 (subject / theme / style / quality)**
+
+| 테마 | subject | theme | style | quality |
+|---|---|---|---|---|
+| 이집트 | `a female warrior character` | `이집트 테마 [공용]` | `소셜카지노 게임 아트워크 - 캐주얼 2.5D ... [공용]` | `공용 품질 부스터 ... [공용]` |
+| 바이킹 | `a female Viking warrior character` | `바이킹 테마 [공용]` | 위와 동일 | 위와 동일 |
+| 드래곤 | `a dragon monster character` | `드래곤 테마 [공용]` | 위와 동일 | 위와 동일 |
+
+**전체 워크플로우 만들기 — 이집트 여성 전사 캐릭터**
+
+1. **bbubbu Prompt Archive - Artwork Generator** 노드를 추가한다
+2. `subject` → `a female warrior character` 입력
+3. `theme`/`asset_type`/`style`/`quality` → 위 "이집트" 조합대로 선택
+4. 나머지(camera_angle/shot_distance/gaze_direction/negative 등)는 원하면 추가로 고르고, 아니면
+   `선택 안 함`으로 둔다
+5. 7번 "출력 연결"대로 연결 후 Queue Prompt 실행
+
+## 9. 모델별 주의사항
+
+| 모델 | negative 지원 |
+|---|---|
+| Qwen-Image | ✅ 사용됨 |
+| Flux2-Klein | ✅ 사용됨 (단, 사용 중인 워크플로우가 distilled 버전이면 실제로는 반영 안 될 수 있음 — 확인 필요*) |
+| Nano-Banana | ❌ 미사용 |
+| Seedream | ❌ 미사용 |
+| Z-Image | ❌ 미사용 |
+| GPT-Image 계열 | ❌ 미사용 |
+
+\* Flux2-Klein은 공식 base 워크플로우엔 negative 노드가 있지만, 실제 저장된 distilled 워크플로우에는 없어서
+아직 확정되지 않은 부분이다.
+
+## 10. Lighting Builder 사용법
+
+**bbubbu Prompt Archive - Lighting Builder**는 Artwork Generator와 완전히 **별도의 노드**다.
+
+- 입력: `light_type`, `primary_color`, `secondary_light`, `secondary_color`, `direction`, `intensity`,
+  `reflection`, `bloom`(전부 optional 콤보박스), `custom_lighting`(자유 입력 텍스트)
+- 출력: `positive`, `tags` 2개뿐(steps/cfg 등 생성 설정 출력 없음)
+- **Artwork Generator의 `positive`에 자동으로 합쳐지지 않는다.** 둘 다 쓰고 싶으면 그래프에서
+  `Text Concatenate`류 노드로 두 `positive`를 직접 이어붙인 뒤, 그 결과를 CLIP Text Encode에
+  연결해야 한다.
+- Artwork Generator 자체에도 `lighting`이라는 별도 입력이 있는데, 이건 Lighting Builder와는 다른
+  단일 조명 modifier다 — 둘을 같이 쓸 수도 있다.
+
+## 11. 문제 해결
+
+- **드롭다운에 원하는 항목이 안 보임** → 새로 만든 프롬프트 JSON이 있다면 `scripts/validate_prompts.py`를 돌려서
+  문법 오류가 없는지 확인 (오류가 하나라도 있으면 그 카테고리 전체가 안 보일 수 있음)
+- **결과물이 이상함** → `subject`를 제대로 입력했는지, 원하는 모델의 체크포인트가 실제로 로드되어 있는지 확인
+- **노드 자체가 안 보임** → ComfyUI를 재시작해야 새 노드가 반영된다 (드롭다운 "목록"은 재시작 없이 갱신되지만,
+  노드 코드 자체를 고쳤을 때는 재시작 필요)
+
+## 12. 다음 단계
+
+5분 체험을 마쳤다면 아래를 차례로 시도해보자.
+
+- [ ] **새 프롬프트 만들기** — `prompts/공용/slot_templates/`의 템플릿을 복사해서 시작 (`docs/SLOT_METADATA_SCHEMA.md`, [PROMPT_MANAGEMENT_SCHEMA.md](PROMPT_MANAGEMENT_SCHEMA.md) 참고)
+- [ ] **PromptArchive에 등록하기** — 알맞은 카테고리 폴더에 저장하면 ComfyUI 재시작 없이 드롭다운에 바로 나타남
+- [ ] **`validate_prompts.py` 실행하기** — 새 파일 저장 직후 습관적으로 돌려서 오류 확인
+- [ ] **`build_registry.py` 사용하기** — 프롬프트 간 의존관계(누가 뭘 참조하는지)를 확인하고 싶을 때

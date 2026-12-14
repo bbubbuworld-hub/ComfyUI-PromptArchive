@@ -361,10 +361,14 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
         {"key": "camera_angle", "subpath": "camera_angle", "label": "카메라 각도"},
         {"key": "shot_distance", "subpath": "shot_distance", "label": "촬영 거리"},
         {"key": "gaze_direction", "subpath": "gaze_direction", "label": "시선 방향"},
+        # 2026-12-14: Body Type(체형) 신규 축. 위젯 등록 순서는 INPUT_TYPES()에서 기존
+        # camera_angle/shot_distance/gaze_direction과 같은 방식으로 맨 끝에 배치한다
+        # (이 리스트 안의 위치는 위젯 순서에 영향을 주지 않고 _resolve()의 선형 탐색에만 쓰임).
+        {"key": "body_type", "subpath": "body_type", "label": "체형"},
     ]
 
     MERGE_ORDER = [
-        "theme", "sub_theme", "asset_type", "role", "material",
+        "theme", "sub_theme", "asset_type", "role", "body_type", "material",
         "composition", "style", "lighting", "camera",
         "camera_angle", "shot_distance", "gaze_direction",
         "quality",
@@ -389,6 +393,10 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
         camera_angle_option = optional.pop("camera_angle", None)
         shot_distance_option = optional.pop("shot_distance", None)
         gaze_direction_option = optional.pop("gaze_direction", None)
+        # 2026-12-14: body_type도 동일한 이유로 미리 꺼내뒀다가 camera_angle/shot_distance/
+        # gaze_direction 다음, image 소켓 전에 다시 넣는다 — 기존 workflow의 widgets_values
+        # 길이보다 항상 뒤에 위치시켜 인덱스가 밀리지 않게 하기 위함.
+        body_type_option = optional.pop("body_type", None)
         # aspect_ratio/resolution_preset은 canvas_width/height 값을 채워주는 JS 보조
         # 위젯일 뿐이며 load()에서 계산에 쓰이지 않는다 (실시간 자동 계산은
         # web/dynamic_canvas_size.js가 담당 — Python INPUT_TYPES는 위젯 등록 시점에만
@@ -449,6 +457,8 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
             optional["shot_distance"] = shot_distance_option
         if gaze_direction_option is not None:
             optional["gaze_direction"] = gaze_direction_option
+        if body_type_option is not None:
+            optional["body_type"] = body_type_option
 
         optional["image"] = ("IMAGE", {})
 

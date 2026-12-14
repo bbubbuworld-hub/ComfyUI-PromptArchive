@@ -1,0 +1,50 @@
+{
+  "name": "날씬한 체형 (Slender)",
+  "model": "공용",
+  "category": "body_type",
+  "positive": "slender cartoon body type, long lean limbs, delicate narrow frame, graceful lightweight posture",
+  "negative": "",
+  "tags": [
+    "body_type",
+    "slender"
+  ],
+  "settings": {
+    "cfg": 3.5,
+    "steps": 25,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "notes": "유형: body_type (캐릭터 체형 조형 요소만, Style의 카툰 비율/화풍과 독립적으로 병합됨). 기존 캐주얼 2.5D 등 Style의 얼굴·재질·렌더링 화풍을 바꾸지 않도록 체형 실루엣 묘사로만 한정함. 사실적 인체 묘사(realistic anatomy 등) 문구는 쓰지 않음.",
+  "source": "직접 작성",
+  "created": "2026-12-14",
+  "slot": {
+    "domain": "social-casino",
+    "theme_family": "not-applicable",
+    "asset_role": "character",
+    "symbol_tier": "not-applicable",
+    "special_type": "not-applicable",
+    "prompt_scope": "atomic"
+  },
+  "management": {
+    "id": "5b6343ca-256c-4a91-a526-29b469302329",
+    "version": 1,
+    "status": "draft",
+    "workspace": {
+      "id": "social-casino-slots",
+      "name": "소셜카지노 슬롯게임 아카이브"
+    },
+    "project": null,
+    "collection": null,
+    "dependencies": [],
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-12-14",
+        "change": "최초 작성 (Body Type 카테고리 신설)",
+        "by": "claude"
+      }
+    ],
+    "test_results": [],
+    "assets": []
+  }
+}

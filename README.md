@@ -1,145 +1,170 @@
 # ComfyUI-PromptArchive
 
-`../../prompts/` 폴더에 저장된 프롬프트(.json)를 워크플로우에서 바로 불러와, 카테고리별로 조립해서
-`positive`/`negative`를 자동으로 합쳐주는 커스텀 노드입니다.
+`prompts/` 폴더(이 커스텀 노드 폴더 바로 아래)에 저장된 프롬프트 `.json`을 워크플로우에서 바로
+불러와, 카테고리별로 조립해서 `positive`/`negative`를 자동으로 합쳐주는 커스텀 노드입니다.
 
-## 빠른 사용법 (5분 요약)
+이 노드 폴더 하나만 옮겨도(git clone/zip 등) 코드와 데이터가 항상 같이 움직입니다 — 다른 PC나
+다른 사용자에게 공유할 때 `prompts/`를 따로 챙길 필요가 없습니다.
 
-1. ComfyUI 캔버스에 **Prompt Archive Loader** 노드를 하나 추가합니다.
-2. `prompt_file`(필수)에서 캐릭터/스타일 등 메인이 되는 프롬프트를 고릅니다.
-   - 예: `Qwen-Image/character/슬롯_마녀_독사과.json`
-3. 필요하면 아래 7개 optional 콤보박스에서 원하는 걸 골라 조합합니다. 안 쓸 항목은
-   기본값인 `(사용 안함 / none)`으로 두면 됩니다.
-   - `character_file`, `theme_file`, `style_file`, `quality_file`, `lighting_file`, `camera_file`, `negative_file`
+## 제공하는 노드 2개
+
+| 노드 | 역할 |
+|---|---|
+| **bbubbu Prompt Archive - Artwork Generator** | subject(자유 입력)를 중심으로 테마/에셋 유형/재질/화풍/조명/카메라/품질 등 modifier를 골라 조합하는 메인 노드 |
+| **bbubbu Prompt Archive - Lighting Builder** | 라이팅 프롬프트 조각(주광/색/보조광/방향/강도/반사광/블룸)만 전문으로 조합하는 독립 보조 노드 |
+
+과거에 있었던 `PromptArchiveCharacter`/`PromptArchiveBackground`/`PromptArchiveItem`, 그리고
+더 예전의 "Prompt Archive Loader" 노드는 전부 삭제되었습니다. 지금은 이 2개 노드가 전부입니다.
+
+## 노드 1: Artwork Generator (빠른 사용법)
+
+1. ComfyUI 캔버스에 **bbubbu Prompt Archive - Artwork Generator** 노드를 추가합니다.
+2. `subject`(필수, 멀티라인 텍스트)에 만들고 싶은 대상을 영문으로 직접 적습니다.
+   - 예: `a female warrior character`
+3. 나머지는 전부 optional 콤보박스이며, 안 쓸 항목은 기본값 `선택 안 함`으로 두면 됩니다.
+   - `theme`, `sub_theme`, `asset_type`, `role`, `material`, `composition`, `style`, `lighting`,
+     `camera`, `quality`, `negative`, `camera_angle`, `shot_distance`, `gaze_direction`
 4. 노드가 출력하는 `positive`/`negative`는 **이미 다 합쳐진 완성 문자열**입니다. 그대로
-   `CLIPTextEncode`의 `text` 입력에 연결하면 됩니다. 별도로 `Text Concatenate` 노드를 쓸 필요가 없습니다.
-5. `steps`/`cfg`/`sampler_name`/`scheduler`는 `KSampler`의 해당 위젯을 각각 우클릭 →
-   **Convert widget to input**으로 바꾼 뒤 연결하세요. (Nano-Banana/GPT-Image-2/Seedream처럼
-   API로 호출하는 모델은 KSampler 자체를 안 쓰므로 이 4개 출력은 연결하지 않아도 됩니다.)
+   `CLIPTextEncode`의 `text` 입력이나 API 계열 모델 노드의 prompt 입력에 연결하면 됩니다.
+5. `steps`/`cfg`/`sampler_name`/`scheduler`는 이 노드의 **고정 기본값**
+   (`steps=30`, `cfg=3.5`, `sampler_name=euler`, `scheduler=simple`)을 그대로 출력합니다 —
+   선택한 개별 파일의 `settings` 값은 읽지 않습니다. 필요하면 `KSampler`의 해당 위젯을
+   우클릭 → **Convert widget to input**으로 바꿔 연결하세요. API로 호출하는 모델
+   (Nano-Banana/GPT-Image-2/Seedream 등)은 KSampler 자체를 안 쓰므로 이 4개 출력은
+   연결하지 않아도 됩니다.
+6. `width`/`height`(INT, 8·9번째 출력)는 실제 생성 노드의 해상도 입력에 연결하는 순수
+   픽셀 값입니다 — 아래 "해상도 제어" 항목 참고.
 
-이게 전부입니다. 아래는 각 항목의 정확한 동작 방식과 카테고리 정의입니다.
+### 입력 상세
 
-## 노드: Prompt Archive Loader
+- 카테고리: `bbubbu/Prompt Archive`
+- 필수: `subject` (STRING, 멀티라인)
+- optional(값을 고르는 자리마다 해당 카테고리 폴더의 파일 목록이 표시됩니다):
 
-- 카테고리: `prompt_archive`
-- 입력:
-  - `prompt_file` (필수, 콤보박스) — `prompts/` 폴더를 재귀 스캔한 전체 `모델/카테고리/파일명.json` 목록. 메인 프롬프트(보통 character나 style)를 고르는 자리입니다.
-  - `character_file` (선택) — `character/` 폴더의 파일만 표시
-  - `theme_file` (선택) — `theme/` 폴더의 파일만 표시
-  - `style_file` (선택) — `style/` 폴더의 파일만 표시
-  - `quality_file` (선택) — `quality/` 폴더의 파일만 표시
-  - `lighting_file` (선택) — `lighting/` 폴더의 파일만 표시
-  - `camera_file` (선택) — `camera/` 폴더의 파일만 표시
-  - `negative_file` (선택) — `negative/` 폴더의 파일만 표시
-  - 7개 optional 입력은 전부 기본값이 `(사용 안함 / none)`이며, 안 고르면 병합에서 빠집니다.
-- 출력:
-  - `positive` (STRING) — 아래 "병합 규칙" 순서로 합쳐진 문자열
-  - `negative` (STRING) — 아래 "병합 규칙" 순서로 합쳐진 문자열
-  - `tags` (STRING) — 선택된 모든 파일의 `tags`를 중복 제거해서 합친 문자열
-  - `steps` (INT) — **오직 `prompt_file`(메인)의** `settings.steps` (없으면 기본값 20)
-  - `cfg` (FLOAT) — **오직 `prompt_file`(메인)의** `settings.cfg` (없으면 기본값 7.0)
-  - `sampler_name` — **오직 `prompt_file`(메인)의** `settings.sampler_name` (없거나 유효하지 않으면 기본값 `euler`)
-  - `scheduler` — **오직 `prompt_file`(메인)의** `settings.scheduler` (없거나 유효하지 않으면 기본값 `simple`)
-
-## 카테고리 역할 정의
-
-새 프롬프트 `.json`을 작성할 때는 아래 역할 구분을 지켜야 병합했을 때 문장이 자연스럽습니다.
-
-| 카테고리 | 포함해야 할 내용 | 포함하면 안 되는 내용 |
+| 입력 | 참조 폴더 | 설명 |
 |---|---|---|
-| `character` | 생물/인물/캐릭터의 외형·성격·의상·포즈 | 세계관, 화풍, 조명, 구도 |
-| `theme` | 세계관·시대·문화·장식 요소 (예: 이집트, 바이킹, 추수감사절) | 캐릭터 고유 정보 |
-| `style` | 렌더링 방식, 화풍, 재질 표현 | 캐릭터/테마/조명 정보 |
-| `quality` | 해상도, 디테일, 선명도, 완성도 향상 요소 | 그 외 모든 것 |
-| `lighting` | 광원 방향, 색, 분위기, 역광, 림라이트 | 그 외 모든 것 |
-| `camera` | 정면/쿼터뷰/탑뷰/클로즈업/원근 등 시점과 구도 | 그 외 모든 것 |
-| `negative` | 네거티브 프롬프트만 | positive에 들어갈 내용 |
+| `theme` | `prompts/공용/theme/` | 세계관·시대·문화 테마 |
+| `sub_theme` | `prompts/공용/sub_theme/` | theme에 종속된 2단계 드롭다운. `theme`을 고르면 그 `theme_family`에 속하는 sub_theme만 자동으로 목록이 갱신됩니다(`/promptarchive/sub_themes` API + `web/dynamic_subtheme.js`) |
+| `asset_type` | `prompts/공용/asset_type/` | 캐릭터/슬롯 심볼 등 에셋 유형 |
+| `role` | `prompts/공용/role/` | 심볼 등급(로우/미드/하이/스캐터/와일드/잭팟) 등 |
+| `material` | `prompts/공용/material/` | 금속/보석/나무 등 재질 |
+| `composition` | `prompts/공용/composition/` | 화면 배치 |
+| `style` | `prompts/공용/style/` | 화풍(렌더링 방식·재질 표현) |
+| `lighting` | `prompts/공용/lighting/` | Artwork Generator 자체의 단일 조명 옵션(아래 Lighting Builder와는 별개) |
+| `camera` | `prompts/공용/camera/` | 레거시 카메라(각도+거리 결합형, 13종). 기본값(`선택 안 함`)일 때는 UI에서 자동으로 숨겨집니다 — 아래 "Camera 시스템" 참고 |
+| `quality` | `prompts/공용/quality/` | 해상도·디테일·완성도 향상 |
+| `negative` | `prompts/공용/negative/` | 네거티브 프롬프트 |
+| `camera_angle` | `prompts/공용/camera_angle/` | 카메라 각도만(9종) |
+| `shot_distance` | `prompts/공용/shot_distance/` | 촬영 거리/프레이밍만(3종: 클로즈업/미디엄샷/전체 구도) |
+| `gaze_direction` | `prompts/공용/gaze_direction/` | 시선 방향만(5종) |
 
-`misc`, `background` 폴더도 아카이브에 존재하지만 전용 optional 입력은 없습니다 — 필요하면
-`prompt_file`(메인) 자리에서 직접 고르세요.
+그 외 해상도 관련 위젯: `aspect_ratio`, `resolution_preset`, `canvas_width`, `canvas_height`,
+`resolution_mode`(`Manual`/`Auto from Image`), `auto_resolution`(`Original`/`2K`/`4K`), `image`
+(IMAGE 소켓, Auto from Image 모드에서만 사용).
 
-## 병합 규칙
+### 출력
 
-- **positive** = `prompt_file → character_file → theme_file → style_file → quality_file → lighting_file → camera_file` 순서로 이어붙임 (콤마+공백 구분, 빈 값은 건너뜀)
-- **negative** = `prompt_file의 negative → negative_file의 negative` 순서로 이어붙임
-- **tags** = 선택된 모든 파일(메인 + 7개 optional)의 `tags`를 등장 순서대로 중복 제거해서 합침
-- **settings**(steps/cfg/sampler_name/scheduler) = `prompt_file`(메인)의 것만 사용. 나머지 파일의 settings는 전부 무시됨
+`positive`, `negative`, `tags`, `steps`, `cfg`, `sampler_name`, `scheduler`, `width`, `height`
+(총 9개, 이 순서로 고정).
 
-## 워크플로우 연결 예시
-
-**디퓨전 계열 (Qwen-Image, Flux, Flux2-Klein, Z-Image) — KSampler 사용**
+### 병합 규칙 (positive)
 
 ```
-Prompt Archive Loader
-  prompt_file: 슬롯_마녀_독사과.json (character)
-  quality_file: 공용_품질_부스터.json
-  negative_file: 공용_네거티브.json
-  lighting_file: 따뜻한_골든아워_역광.json
-       │
-       ├─ positive ──▶ CLIPTextEncode (positive) ──▶ KSampler.positive
-       ├─ negative ──▶ CLIPTextEncode (negative) ──▶ KSampler.negative
-       └─ steps/cfg/sampler_name/scheduler ──▶ KSampler (위젯을 입력으로 변환 후 연결)
+subject → theme → sub_theme → asset_type → role → material → composition
+       → style → lighting → camera → camera_angle → shot_distance → gaze_direction → quality
 ```
 
-**API 계열 (Nano-Banana, GPT-Image-2, Seedream) — KSampler 미사용**
+콤마+공백으로 이어붙이며, 선택 안 한(빈) 항목은 건너뜁니다.
 
-이 모델들은 ComfyUI 안에서 노이즈를 깎는 방식이 아니라 외부 API로 텍스트를 보내 이미지를 받는 방식이라
-KSampler 자체가 워크플로우에 없습니다. `positive`/`negative`만 해당 API 노드의 프롬프트 입력에 연결하고,
-`steps`/`cfg`/`sampler_name`/`scheduler` 출력은 연결하지 않아도 됩니다 (연결할 대상이 없습니다).
+### Camera 시스템 (레거시 camera + 신규 3종)
 
-## 동작 방식
+- **레거시 `camera`**(13종, 각도+거리가 한 파일에 결합된 형태)는 삭제되지 않고 그대로 남아있습니다.
+  다만 UI에서는 값이 `선택 안 함`이면 자동으로 숨겨지고(`web/legacy_camera_hide.js`), 과거에
+  저장한 워크플로우에서 실제로 `camera` 값을 쓰고 있었다면 그 값 그대로 보이고 정상 동작합니다.
+- **신규 `camera_angle`/`shot_distance`/`gaze_direction`**(공식 카메라 제어 체계, 총 17종)을
+  함께 선택하면, 레거시 `camera`의 내용 중 **겹치는 부분(각도/거리/시선)만** 자동으로 제거되고
+  나머지는 그대로 유지됩니다 — 둘을 섞어 써도 중복되지 않습니다.
+- `camera_angle=완전 후면`처럼 얼굴 자체가 보이지 않는 각도에서 `gaze_direction=카메라 응시`를
+  동시에 선택하면, 물리적으로 모순이라 시선 지시가 자동으로 제외되고 콘솔에 안내 메시지가
+  출력됩니다.
+- `gaze_direction`을 선택하면 `asset_type`의 기본 문구(`making direct eye contact with the
+  viewer`)가 자동으로 제거되어 서로 다른 시선 지시가 동시에 들어가지 않습니다.
+- 신규 체계를 전혀 쓰지 않는 완전 레거시 워크플로우는 이 로직들의 영향을 받지 않고 예전과
+  100% 동일하게 동작합니다.
 
-체크포인트/로라 로더와 동일하게, 노드가 로드될 때마다 `prompts/` 폴더를 스캔해서 콤보박스 목록을 만듭니다.
-`_template/` 폴더는 `prompt_file` 목록에서 제외됩니다. **새 `.json`을 추가한 뒤에는 브라우저를
-새로고침**해야 콤보박스 목록에 반영됩니다 (ComfyUI 콤보박스 노드들의 공통 동작). 이미 캔버스에 올려둔
-노드는 새로고침해도 예전 목록을 그대로 들고 있을 수 있으니, 필요하면 노드를 삭제 후 새로 추가하세요.
+### 해상도 제어 (`resolution_mode`)
 
-카테고리 필터링은 파일 경로의 바로 위 폴더명(`모델/카테고리/파일명.json`의 `카테고리` 부분)을
-기준으로 합니다.
+- `Manual`(기본값): `aspect_ratio`/`resolution_preset`을 고르면 `canvas_width`/`canvas_height`가
+  자동 계산됩니다(`web/dynamic_canvas_size.js`). 둘 다 `Custom`이면 직접 입력한 값을 그대로 씁니다.
+- `Auto from Image`: `image` 소켓에 연결된 이미지의 실제 크기를 읽어 `canvas_width`/`canvas_height`를
+  덮어씁니다. `auto_resolution=Original`이면 원본 크기 그대로, `2K`/`4K`면 긴 변을 2048/4096
+  기준으로 비율 유지 스케일링합니다. `image`가 연결되지 않았으면 에러 없이 Manual 값을 그대로 씁니다.
+- `width`/`height` 출력은 positive/tags에는 반영되지 않는 순수 픽셀 값이며, 다운스트림 생성
+  노드의 폭/높이 입력에 직접 연결하는 용도입니다. Nano Banana(aspect_ratio 문자열만 받음),
+  GPT-Image 계열(size 프리셋 문자열 방식)처럼 raw width/height 입력이 없는 모델에는 직접
+  연결할 수 없습니다 — 이건 각 다운스트림 노드의 구조적 제약입니다.
 
-## 프롬프트 파일 스키마
+## 노드 2: Lighting Builder
+
+- 카테고리: `bbubbu/Prompt Archive`
+- 캐릭터/아이템/심볼 등에 적용할 **라이팅 프롬프트 조각만** 조합하는 독립 보조 노드입니다.
+  테마/구도/카메라/화풍/품질/캐릭터 정체성은 포함하지 않습니다.
+- 입력(전부 optional, `prompts/공용/` 아래 해당 폴더 참조):
+  `light_type`(`lighting_type/`), `primary_color`/`secondary_color`(둘 다 `lighting_color/`
+  폴더를 공유 참조), `secondary_light`(`lighting_secondary/`), `direction`(`lighting_direction/`),
+  `intensity`(`lighting_intensity/`), `reflection`(`lighting_reflection/`), `bloom`(`lighting_bloom/`),
+  그리고 자유 입력 `custom_lighting`(STRING).
+- 병합 순서: `light_type → primary_color → secondary_light → secondary_color → direction
+  → intensity → reflection → bloom → custom_lighting`
+- 출력은 `positive`, `tags` **2개뿐**입니다(steps/cfg/sampler/scheduler 없음 — 이 노드는
+  생성 설정을 결정하지 않습니다).
+- **이 노드의 출력은 Artwork Generator 안에 자동으로 합쳐지지 않습니다.** 두 노드를 함께
+  쓰려면 그래프에서 직접 텍스트 결합(예: `Text Concatenate`류 노드)으로 두 `positive`를
+  이어붙여야 합니다.
+
+## 폴더/카테고리 구조
+
+프롬프트는 전부 `prompts/공용/<카테고리>/*.json`에 있습니다(2026-12-10부터 모든 카테고리가
+모델 공용으로 통합됨). `character`/`background`/`misc` 폴더도 과거 데이터로 남아있지만,
+현재 어떤 노드도 참조하지 않는 레거시(고아) 상태입니다 — 삭제되지 않았을 뿐 신규 작성 대상이
+아닙니다. `_archived/`, `_template/` 폴더는 노드가 스캔할 때 자동으로 제외됩니다.
+
+드롭다운에 표시되는 이름은 `JSON의 name 필드 [최상위 폴더명]` 형식입니다(같은 이름이 여러
+폴더에 있으면 `(2)`처럼 번호가 붙습니다).
+
+## 프롬프트 파일 스키마 (핵심 필드만)
 
 ```json
 {
-  "name": "표시 이름",
-  "model": "SDXL",
-  "category": "character",
+  "name": "표시 이름 (한글/영문 병기)",
+  "model": "공용",
+  "category": "style",
   "positive": "...",
   "negative": "...",
   "tags": ["...", "..."],
   "settings": {
-    "steps": 20,
-    "cfg": 7.0,
+    "cfg": 3.5,
+    "steps": 25,
     "sampler_name": "euler",
     "scheduler": "simple"
   },
   "notes": "...",
   "source": "...",
-  "created": "2026-07-09"
+  "created": "2026-12-10",
+  "slot": { "...": "슬롯게임 메타데이터, docs/SLOT_METADATA_SCHEMA.md 참고" },
+  "management": { "...": "id/version/history 등, docs/PROMPT_MANAGEMENT_SCHEMA.md 참고" }
 }
 ```
 
-`settings`는 선택 항목이며, 생략된 값이나 ComfyUI에 존재하지 않는 `sampler_name` / `scheduler` 값은
-기본값(`20` / `7.0` / `euler` / `simple`)으로 대체됩니다. 단, `settings`는 `prompt_file`(메인)로
-선택했을 때만 실제로 쓰입니다 — 다른 6개 optional 입력으로 고른 파일의 `settings`는 무시됩니다.
+`positive`/`negative`/`tags`만 노드 출력(병합)에 실제로 쓰입니다. `settings`는 Artwork
+Generator에서는 아예 읽히지 않고(고정 기본값 사용), `notes`/`source`/`created`/`slot`/
+`management`는 사람이 읽기 위한 메타데이터입니다.
 
-`positive` / `negative` / `tags` / `settings` 이외의 필드(`notes`, `source`, `created` 등)는 노드
-출력에는 쓰이지 않고, 사람이 읽기 위한 메모입니다.
+## 동작 방식
 
-## 백업 파일 (nodes_before_*.py)
+노드가 로드될 때마다 `prompts/` 폴더를 재귀 스캔해서 콤보박스 목록을 만듭니다. 새 `.json`을
+추가한 뒤에는 브라우저를 새로고침해야 콤보박스 목록에 반영됩니다. 이미 캔버스에 올려둔 노드는
+새로고침해도 예전 목록을 그대로 들고 있을 수 있으니, 필요하면 노드를 삭제 후 새로 추가하세요.
 
-`bbubbuPromptArchiveArtworkGenerator`에 기능을 추가할 때마다, 반영 직전 `nodes.py` 상태를
-타임스탬프 이름으로 스냅샷해둔 롤백 지점입니다. 각 파일은 해당 기능이 "아직 없던" 마지막 상태를
-담고 있습니다. 2026-08-06~07 세션에서 Sub Theme → Canvas Size → Aspect Ratio/Resolution Preset →
-Resolution Preset 확장까지 순서대로 추가되었고, 전부 검증 완료되어 현재 `nodes.py`에 반영된
-상태입니다. 다음 안정화 기간(실사용 검증) 전까지는 삭제하지 않고 보관합니다.
-
-| 파일 | 이 시점 이후 추가된 기능 |
-|---|---|
-| `nodes_before_subtheme_20260806_154209.py` | Theme → Sub Theme 2단계 종속 드롭다운, `/promptarchive/sub_themes` API |
-| `nodes_before_canvas_size_20260807_104657.py` | `canvas_width`/`canvas_height` INT 입력 + `width`/`height` 출력 포트(8, 9번째) |
-| `nodes_before_aspect_preset_20260807_115651.py` | `aspect_ratio`/`resolution_preset` 콤보 + `web/dynamic_canvas_size.js` (자동 계산 보조 UI) |
-| `nodes_before_resolution_preset_ext_20260807_150031.py` | `resolution_preset`에 `3072`/`4096` 추가 |
-
-`bbubbu_prompt_archive_backup.py`는 이 타임스탬프 백업들과 달리 "다음 기능 작업용 상시 작업본"이며,
-평상시에는 `nodes.py`와 내용이 동일합니다.
+카테고리 필터링은 파일 경로의 바로 위 폴더명(`공용/카테고리/파일명.json`의 `카테고리` 부분)을
+기준으로 합니다.

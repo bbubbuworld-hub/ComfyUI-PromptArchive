@@ -2,7 +2,7 @@
   "name": "소셜카지노 게임 아트워크 - 캐주얼 2.5D · 픽사·디즈니풍 무외곽선 스타일 (Social Casino Game Artwork - Casual 2.5D · Pixar/Disney-inspired Outline-free Style)",
   "model": "공용",
   "category": "style",
-  "positive": "Dimensional painterly 3D character design, Pixar/Disney-inspired style, richly rendered metallic and gemstone material texture, sculpted volumetric form, no hard outlines, large expressive eyes, warm friendly cartoon-like expression, rounded approachable proportions",
+  "positive": "Dimensional painterly 3D character design, Pixar/Disney-inspired style, rounded exaggerated proportions true to the subject's own body type, whether human, animal, monster, or object, clear readable silhouette with the subject's hair, fur, scales, feathers, costume, and equipment, whichever apply, designed around large, clean, stylized primary shapes, simplified secondary forms and surface patterning, while preserving distinctive ornaments, decorative craftsmanship, and richly sculpted focal details, sculpted volumetric form, richly rendered metallic and gemstone material texture, clean tidy surface finish, readable blocks of light, shadow, and color favored over photorealistic micro-texture, every surface material on the subject is simplified according to which of the following visual behaviors it shares, not by its specific name, so the same approach extends to materials not listed here, continuous solid surfaces such as skin, hide, leather, and stone are kept smooth with large stylized highlights and a small number of bold panel or fold lines rather than pores, cracks, or micro-scratches, strand-based or clustered materials such as fur, feathers, hair, or fibrous plant matter are grouped into a small number of large, clumped, sculptural tufts rather than many individual fine strands, repeating-unit or patterned materials such as scales, armor plating, or woven patterns keep their overall pattern and silhouette while rendering each unit as a clean, simplified shape rather than photorealistic micro-detail, rigid crafted materials such as metal and wood are rendered with clean bold highlights and clearly defined edges, any wear or age expressed through a small number of deliberate graphic marks rather than dense scratches, pitting, or fine grain, translucent or refractive materials such as glass, crystal, or ice keep clean faceted shapes and simplified light refraction rather than photorealistic subsurface detail, soft draped materials such as fabric and silk are rendered with large, clear folds and drapery instead of fine woven fiber texture, fluid or dynamic materials such as water, flame, smoke, or magical light are simplified into clean graphic shapes and color blocks rather than photorealistic physical simulation detail, when the theme or setting describes any material as rugged, weathered, aged, rustic, or otherwise worn, express that through bold design character such as sturdy silhouettes and deliberate wear marks, never through photographic microtexture such as dense scratches, pores, or fiber-level grain, this simplification applies to surface microtexture only, it preserves full design complexity including ornamentation, costume structure, weapon and jewelry craftsmanship, and gemstone or glasswork detailing, preserving rich sculptural detail and high production value rather than a flat or plastic-smooth look, no hard outlines, large expressive eyes or visual focal features when the subject has a face, cartoon-proportioned expression that matches the theme's own tone and atmosphere rather than a uniformly cheerful look, polished North American social-casino casual art finish, vivid saturated colors, this style governs sculpting, proportions, and material rendering only, it does not change the subject's species, identity, costume design, or the theme's defined color palette, when the subject or theme defines multiple distinct forms, identities, or transformations, each one keeps its own distinct design rather than blending into a single compromise form",
   "negative": "",
   "tags": [
     "캐주얼_2.5D",
@@ -34,7 +34,7 @@
   },
   "management": {
     "id": "7ca27da2-545e-40e9-b3db-e291fc37a8a1",
-    "version": 4,
+    "version": 10,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -66,6 +66,30 @@
         "version": 4,
         "date": "2026-12-10",
         "change": "사용자가 제공한 레퍼런스 이미지 15장(이집트 테마 신/여왕/미라/프랑켄슈타인 캐릭터) 분석 결과 'pastel-leaning color harmony'/'storybook polish' 등 기존 서술이 실제 레퍼런스(채도 높은 금속·보석 재질, 조각적 입체감)와 맞지 않아 재작성. '소셜카지노 게임 아트워크 - 슬롯 캐릭터'와 재질/입체감/조명 축은 동일하게 공유하되, '큰 눈·친근한 카툰풍 표정·둥근 비례'만 차별화 축으로 명시(사용자 확인). 레퍼런스의 실루엣 림라이트/글로우는 사용자가 배경과 함께 별도로 추가하는 요소로 확인되어 positive에 미반영",
+        "by": "claude"
+      },
+      {
+        "version": 5,
+        "date": "2026-12-11",
+        "change": "테마 간 화풍 일관성 문제(바이킹 등 '풍화/마모' 어휘가 강한 테마에서 캐주얼 2.5D가 반실사에 가깝게 나옴) 분석 결과, 재질 디테일을 요구하는 기존 문구는 유지하되 '테마가 아무리 디테일해도 스타일화된 렌더링을 유지한다'는 방어 문구를 추가 — 둥글고 과장된 비례/큰 형태 중심 실루엣/정돈된 표면/사실적 미세질감 대신 읽기 쉬운 명암·색면/가죽·모피·금속 마모의 스타일화/플라스틱처럼 매끈해지는 것 방지를 명시. 미세 디테일(모공/모피 섬유/스크래치)은 완전 제거가 아니라 '스타일화된 질감 단서로 표현'하는 방식으로 서술(사용자 피드백 반영, 절대적 배제 표현 지양). 금속·보석 입체감 문구는 무변경. 페인터리 3D 등 다른 화풍은 이번 수정에서 제외(사용자 지시 — 캐주얼 2.5D 결과 확인 후 별도 결정).",
+        "by": "claude"
+      },
+      {
+        "version": 6,
+        "date": "2026-12-11",
+        "change": "실제 생성 테스트 결과, 이집트 테마는 목표 화풍(둥근 조형/부드러운 피부/큰 형태 중심 머리카락·의상/금속·보석 고완성도/정돈된 표면)에 가까웠으나 바이킹·서부는 얼굴은 캐주얼하되 피부·모피·가죽·금속·의상 질감이 반실사에 가깝게 나옴을 확인. 원인 분석 결과, v5의 재질 관련 문구가 '마모(wear)'와 '미세 디테일 억제'만 다루고 가죽·모피·나무 등 소재 자체를 어떻게 렌더링할지에 대한 적극적 지시가 없어서, 해당 소재를 캐릭터 의상으로 직접 지정하는 테마(바이킹의 fur/leather, 서부의 leather)에서 공백이 드러난 것으로 판단. 이집트는 테마가 금속·보석류만 언급하고(Style이 이미 강하게 다루는 영역) 캐릭터 의상 소재를 직접 지정하지 않아 문제가 드러나지 않았던 것. v5의 두 문구(fine surface details.../stylized simplified wear on leather, fur, and metal...)를 통합해, 피부·머리카락·모피·가죽·천·나무·금속 전체를 명시하고 테마가 쓰는 'rugged/weathered' 같은 어휘와 무관하게 동일한 카툰 스타일화 렌더링을 유지하도록 재작성. 형태 단순화 축(비례/실루엣)과 금속·보석 입체감/프리미엄 완성도 관련 문구는 무변경. Theme/SubTheme, Lighting Builder, Quality Booster, 다른 Style, nodes.py는 이번 수정에서 제외.",
+        "by": "claude"
+      },
+      {
+        "version": 7,
+        "date": "2026-12-11",
+        "change": "v6 실제 생성 테스트 결과, 바이킹·서부는 얼굴은 캐주얼하지만 머리카락·의상·가죽·장비의 '조형 구조'가 여전히 반실사적임을 확인(재질 표면 스타일화만으로는 해결 안 됨). 원인은 v6까지 '전체 실루엣이 큰 단순화된 형태로 이루어진다'는 문구 하나만 있고, 머리카락/의상/장비 등 개별 구성 요소가 몇 개의 덩어리로 단순화되는지에 대한 지시가 없었던 것. 'clear readable silhouette built from large simplified forms'를 사용자 지정 문구로 교체 — 머리카락·의상·장비가 크고 깔끔한 1차 형태와 단순화된 2차 형태·주름으로 구성되도록 하되, 금속 장식·보석·귀걸이 등 장신구의 정교한 디테일과 조각적 디테일은 보존하도록 명시(이집트 캐릭터처럼 큰 조형은 명확하되 장신구 디테일은 살아있는 목표 반영). 재질 스타일화 문구(every surface material...), 몸 비례, 금속·보석 입체감 관련 문구는 전부 무변경. 다른 Style, Theme/SubTheme, Quality Booster, Lighting Builder, Camera 시스템, nodes.py는 이번 수정에서 제외.",
+        "by": "claude"
+      },
+      {
+        "version": 10,
+        "date": "2026-12-14",
+        "change": "범용 캐주얼 2.5D 설계 과정에서 테스트 후보 v8(피사체 정체성 일반화 + 털/깃털 뭉침 지시)·v9(가죽/금속/천/목재 개별 재질 지시)를 거쳐, 재질을 이름이 아니라 시각적 거동(연속 매끈형/가닥·군집형/반복단위·패턴형/단단한 가공재형/투명·굴절형/부드러운 직물형/유동·비정형)으로 분류하는 v10으로 재작성. v8/v9는 이 JSON에 정식 적용된 적 없는 테스트 후보 단계였으며, v7에서 v10으로 직접 교체된 것임. 실제 생성 테스트(바이킹/서부/해적/그리스 신화/이집트/드래곤/리우 카니발)에서 목표 캐주얼 2.5D 화풍이 전반적으로 안정적으로 확인되어 정식 적용. 조형(비례/실루엣)·금속·보석 입체감·완성도 관련 문구는 v7의 기조를 유지하되, 재질 렌더링 규칙을 원형 기반으로 일반화해 명시되지 않은 신규 재질(유리/물 등)에도 확장 적용되도록 했고, 피사체가 복합 정체성(예: 변형되는 캐릭터)을 가질 경우 각 형태의 디자인을 보존하라는 가드레일을 추가함. 참고: 이 파일의 v7은 git에 커밋된 적이 없어(마지막 커밋은 version 4, 커밋 d403adb) git diff만으로는 복구할 수 없으므로, 교체 전 v7 전체 positive 원문을 여기에 그대로 보존함 — \"Dimensional painterly 3D character design, Pixar/Disney-inspired style, rounded exaggerated character proportions, clear readable silhouette with hair, costume, and equipment designed around large, clean, stylized primary shapes, simplified secondary forms and folds, while preserving distinctive ornaments, decorative craftsmanship, and richly sculpted focal details, sculpted volumetric form, richly rendered metallic and gemstone material texture, clean tidy surface finish, readable blocks of light, shadow, and color favored over photorealistic micro-texture, every surface material on the character, including skin, hair, fur, leather, fabric, wood, and metal, rendered in the same simplified cartoon-stylized manner regardless of how rugged, weathered, or texturally detailed the costume or setting concept calls for, fine-grain detail such as pores, individual strands, or scratches simplified into smooth stylized texture cues rather than literal photorealistic rendering, preserving rich sculptural detail and high production value rather than a flat or plastic-smooth look, no hard outlines, large expressive eyes, warm friendly cartoon-like expression, polished North American social-casino casual art finish, vivid saturated colors\". Theme/SubTheme, Camera 시스템, Lighting Builder, Quality Booster, 다른 Style, nodes.py는 이번 변경에서 제외.",
         "by": "claude"
       }
     ],

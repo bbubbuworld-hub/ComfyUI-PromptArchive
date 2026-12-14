@@ -1,8 +1,7 @@
 # 프롬프트 관리 메타데이터 (management) — PromptArchive v2 Final Schema
 
-> **문서 관리 원칙**: 이 파일은 `ComfyUI-PromptArchive` 저장소의 공식 배포용 사본입니다.
-> `claude_project/docs/`에도 같은 이름의 참고용 사본이 있으며, 두 위치는 자동으로 동기화되지
-> 않습니다 — 내용을 수정할 때는 두 위치를 모두 확인하세요.
+> 이 파일은 `ComfyUI-PromptArchive` 저장소에 포함된 **공식 배포 문서**입니다. 이 저장소를
+> clone하거나 ZIP으로 내려받으면 이 문서도 함께 포함됩니다.
 
 `slot`이 소셜카지노 슬롯게임 **도메인** 전용 분류라면, `management`는 도메인과 무관하게
 **아카이브 전체(슬롯이든 아니든)**에 적용되는 시스템 레벨 관리 메타데이터다.

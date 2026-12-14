@@ -6,6 +6,65 @@
 이 노드 폴더 하나만 옮겨도(git clone/zip 등) 코드와 데이터가 항상 같이 움직입니다 — 다른 PC나
 다른 사용자에게 공유할 때 `prompts/`를 따로 챙길 필요가 없습니다.
 
+## 설치 방법
+
+### 방법 1: Git Clone
+
+```
+cd ComfyUI/custom_nodes
+git clone https://github.com/bbubbuworld-hub/ComfyUI-PromptArchive.git
+```
+
+### 방법 2: GitHub ZIP 다운로드
+
+1. GitHub 저장소 페이지에서 **Code → Download ZIP**을 클릭합니다.
+2. 압축을 풀면 보통 `ComfyUI-PromptArchive-main`처럼 이름 뒤에 브랜치명이 붙은 폴더가 생깁니다.
+   `ComfyUI-PromptArchive`로 이름을 바꿔도 되고 그대로 둬도 동작에는 지장이 없습니다.
+3. 이 폴더 **전체**를 `ComfyUI/custom_nodes/` 바로 아래에 넣습니다. 최종 경로가
+   `ComfyUI/custom_nodes/ComfyUI-PromptArchive/nodes.py`처럼 `nodes.py`가 `custom_nodes` 바로
+   아래 한 단계 폴더 안에 있어야 합니다 — 압축 해제 과정에서 폴더가 한 겹 더 중첩되지 않도록
+   주의하세요.
+
+### ComfyUI 재시작
+
+설치 후에는 **ComfyUI를 완전히 종료했다가 다시 실행**해야 새 노드가 등록됩니다. 브라우저만
+새로고침해서는 반영되지 않습니다.
+
+### 노드 찾기
+
+ComfyUI 캔버스 빈 곳을 **더블클릭** → 검색창에 `Prompt Archive` 입력 → **bbubbu Prompt Archive -
+Artwork Generator** 또는 **bbubbu Prompt Archive - Lighting Builder**를 클릭해 추가합니다.
+
+### 기본 사용 예시
+
+1. **bbubbu Prompt Archive - Artwork Generator** 노드를 추가합니다.
+2. `subject`에 `a female warrior character`처럼 만들고 싶은 대상을 영문으로 입력합니다(필수).
+3. `theme`/`style`/`quality` 등 나머지 입력은 원하는 값으로 선택합니다(안 골라도 동작합니다).
+4. 노드가 출력하는 `positive`를 사용 중인 이미지 생성 노드의 prompt 입력에 연결합니다 —
+   체크포인트 기반 모델이면 `CLIPTextEncode`의 `text` 입력에, API 기반 모델(GPT Image, Seedream
+   등)이면 그 노드 자체의 prompt 입력에 직접 연결합니다. 더 자세한 연결 방법은 아래
+   "노드 1: Artwork Generator"와 "출력 연결" 절을 참고하세요.
+
+### 이미지 생성 모델에 대한 중요 안내
+
+**PromptArchive는 프롬프트 텍스트를 조합해주는 노드일 뿐, 이미지 생성 모델 자체는 포함하지
+않습니다.** GPT Image, Seedream, Nano-Banana 같은 API 기반 생성 노드를 쓰려면:
+
+- 해당 생성 노드가 ComfyUI에 별도로 설치되어 있어야 합니다.
+- 해당 서비스의 계정·접근 권한이 필요하며, 크레딧 또는 별도 과금이 발생할 수 있습니다.
+- 모델마다 prompt를 받는 입력 방식이 다르므로(텍스트 필드, 이미지 소켓 등) 사용 중인 생성
+  노드에 맞게 연결해야 합니다.
+
+체크포인트 기반 로컬 모델(Qwen-Image, Flux2-Klein 등)을 쓸 경우에도 해당 체크포인트는
+PromptArchive와 별도로 준비·로드되어 있어야 합니다.
+
+### 설치 후 노드가 보이지 않을 때
+
+- ComfyUI를 **완전히 재시작**했는지 확인하세요(새로고침만으로는 반영되지 않습니다).
+- 폴더 경로가 `ComfyUI/custom_nodes/ComfyUI-PromptArchive/nodes.py`처럼 한 단계로 되어 있는지
+  확인하세요(ZIP 압축 해제 시 폴더가 한 겹 더 중첩되는 실수가 흔합니다).
+- ComfyUI를 실행한 콘솔/터미널 로그에 이 노드를 로딩하는 중 에러가 출력되지 않았는지 확인하세요.
+
 ## 제공하는 노드 2개
 
 | 노드 | 역할 |

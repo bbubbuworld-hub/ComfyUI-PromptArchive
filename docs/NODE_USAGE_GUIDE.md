@@ -1,8 +1,7 @@
 # Prompt Archive 노드 사용 가이드 (초보자용)
 
-> **문서 관리 원칙**: 이 파일은 `ComfyUI-PromptArchive` 저장소의 공식 배포용 사본입니다.
-> `claude_project/docs/`에도 같은 이름의 참고용 사본이 있으며, 두 위치는 자동으로 동기화되지
-> 않습니다 — 내용을 수정할 때는 두 위치를 모두 확인하세요.
+> 이 파일은 `ComfyUI-PromptArchive` 저장소에 포함된 **공식 배포 문서**입니다. 이 저장소를
+> clone하거나 ZIP으로 내려받으면 이 문서도 함께 포함됩니다.
 
 ## 1. PromptArchive 소개
 
@@ -21,6 +20,12 @@
 
 - ComfyUI 실행 (`run_nvidia_gpu.bat`)
 - 브라우저에서 `http://127.0.0.1:8188` 접속
+- **이미지를 실제로 생성할 모델**: PromptArchive는 프롬프트 텍스트를 조합해주는 노드일 뿐,
+  이미지 생성 모델 자체는 포함하지 않는다. 체크포인트 기반 로컬 모델(Qwen-Image, Flux2-Klein 등)
+  이든 GPT Image·Seedream·Nano-Banana 같은 API 기반 생성 노드든, PromptArchive와는 별도로
+  준비되어 있어야 한다. API 기반 노드는 ComfyUI에 별도 설치가 필요하고, 해당 서비스의 계정·
+  접근 권한이 있어야 하며 크레딧이나 별도 과금이 발생할 수 있다. 모델마다 prompt를 받는 입력
+  방식이 다르므로 사용 중인 생성 노드에 맞게 연결해야 한다(7번 "출력 연결" 참고).
 
 ## 3. 5분 체험
 

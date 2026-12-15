@@ -6,6 +6,13 @@
 이 노드 폴더 하나만 옮겨도(git clone/zip 등) 코드와 데이터가 항상 같이 움직입니다 — 다른 PC나
 다른 사용자에게 공유할 때 `prompts/`를 따로 챙길 필요가 없습니다.
 
+## License / 라이선스
+
+이 저장소는 [`LICENSE`](LICENSE)에 명시된 **Custom License**를 따릅니다(오픈소스 라이선스가
+아닙니다). 개인·상업적 아트 제작 목적의 설치·사용은 무료로 허용되지만, 소스 코드와 기본 제공
+프롬프트의 수정·재배포는 제한됩니다. 직접 작성한 프롬프트(subject 등)와 생성된 이미지의 이용은
+이 라이선스의 제한을 받지 않습니다 — 자세한 내용은 `LICENSE` 파일을 참고하세요.
+
 ## Sample Artwork / 샘플 결과 이미지
 
 Example outputs demonstrating character artwork and background environments across different

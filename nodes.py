@@ -169,6 +169,17 @@ def _display_name_map(category):
     return mapping
 
 
+# body_type의 "글래머러스 체형 (Glamorous Figure)"를 "볼륨감 있는 체형 (Curvy Figure)"로
+# 표시 이름만 변경(2026-12-15)하면서, 그 이전에 저장된 워크플로우의 body_type 위젯에는
+# 여전히 구 표시 문자열이 저장되어 있다. _display_name_map()은 현재 name 필드 기준으로만
+# 매핑을 만들기 때문에 구 문자열은 더 이상 그 안에 없다 — _resolve()에서 이 별칭 테이블로
+# 한 번 더 찾아 같은 파일(glamorous_figure.json)로 연결해 기존 선택값이 계속 정상 동작하게
+# 한다. positive/negative 등 실제 프롬프트 내용은 전혀 바뀌지 않았으므로 결과도 동일하다.
+_LEGACY_DISPLAY_ALIASES = {
+    "글래머러스 체형 (Glamorous Figure) [공용]": "공용/body_type/glamorous_figure.json",
+}
+
+
 def _join(*parts):
     return ", ".join(part for part in parts if part)
 
@@ -237,7 +248,7 @@ class PromptArchiveBase:
         for definition in self.INPUT_DEFINITIONS:
             if definition["key"] == key:
                 mapping = _display_name_map(definition["subpath"])
-                rel_path = mapping.get(value)
+                rel_path = mapping.get(value) or _LEGACY_DISPLAY_ALIASES.get(value)
                 return _read_json(rel_path) or {}
         return {}
 

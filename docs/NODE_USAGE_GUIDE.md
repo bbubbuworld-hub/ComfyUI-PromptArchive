@@ -68,7 +68,7 @@ Artwork Generator는 `subject` 하나만 필수이고 나머지는 전부 option
 | **sub_theme** | theme에 종속된 2단계 세부 테마 | theme을 먼저 고르면 그에 맞는 목록만 자동으로 갱신됨 |
 | **asset_type** | 캐릭터/배경/슬롯 심볼/피처 오브젝트 구분 | 거의 항상 선택 권장 |
 | **role** | 심볼 등급(로우/미드/하이/스캐터/와일드/잭팟) | 슬롯 심볼을 만들 때 선택 |
-| **body_type** | 캐릭터 체형(날씬함/아담함/보통/다부짐/근육질/풍만함/글래머러스) | style과 별개로 체형만 바꾸고 싶을 때 선택(아래 "Body Type 참고" 참고) |
+| **body_type** | 캐릭터 체형(날씬함/아담함/보통/다부짐/근육질/풍만함/볼륨감) | style과 별개로 체형만 바꾸고 싶을 때 선택(아래 "Body Type 참고" 참고) |
 | **material** | 재질(금속/보석/나무 등) modifier | 특정 재질감을 강조하고 싶을 때 선택 |
 | **composition** | 화면 배치 modifier | 구도를 특정하고 싶을 때 선택 |
 | **style** | 아트 스타일/화풍 | 그림체를 통일하고 싶으면 선택 (권장) |
@@ -88,8 +88,8 @@ Artwork Generator는 `subject` 하나만 필수이고 나머지는 전부 option
 - `body_type`은 `style`과 **독립적인** modifier다. 기본값 `선택 안 함`이면 기존 생성 동작과
   완전히 동일하게 동작한다.
 - 옵션: Slender(날씬한 체형) / Petite(아담한 체형) / Average(보통 체형) / Stocky(다부진 체형) /
-  Muscular(근육질 체형) / Fuller Figure(풍만한 체형) / Glamorous Figure(글래머러스 체형).
-- **Glamorous Figure는 성인 여성 캐릭터 전용**이다. `subject`의 나이·성별을 코드가 자동으로
+  Muscular(근육질 체형) / Fuller Figure(풍만한 체형) / Curvy Figure(볼륨감 있는 체형).
+- **Curvy Figure는 성인 여성 캐릭터 전용**이다. `subject`의 나이·성별을 코드가 자동으로
   판별하지 않으므로, 미성년/아동형 캐릭터를 묘사하는 `subject`에는 이 옵션을 선택하지 않는다.
   노출 수위는 쇄골·어깨선 정도로 제한돼 있고 직접적인 성적 표현은 쓰지 않았다.
 - `subject`에 이미 체형이나 의상을 구체적으로 적어뒀다면 그 지시가 `body_type`보다 우선한다 —

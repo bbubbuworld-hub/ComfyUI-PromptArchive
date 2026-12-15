@@ -136,7 +136,7 @@ PromptArchive와 별도로 준비·로드되어 있어야 합니다.
 | `sub_theme` | `prompts/공용/sub_theme/` | theme에 종속된 2단계 드롭다운. `theme`을 고르면 그 `theme_family`에 속하는 sub_theme만 자동으로 목록이 갱신됩니다(`/promptarchive/sub_themes` API + `web/dynamic_subtheme.js`) |
 | `asset_type` | `prompts/공용/asset_type/` | 캐릭터/슬롯 심볼 등 에셋 유형 |
 | `role` | `prompts/공용/role/` | 심볼 등급(로우/미드/하이/스캐터/와일드/잭팟) 등 |
-| `body_type` | `prompts/공용/body_type/` | 캐릭터 체형(날씬함/아담함/보통/다부짐/근육질/풍만함/글래머러스). Style과 독립적으로 선택하는 modifier입니다 — 아래 "Body Type (체형)" 참고 |
+| `body_type` | `prompts/공용/body_type/` | 캐릭터 체형(날씬함/아담함/보통/다부짐/근육질/풍만함/볼륨감). Style과 독립적으로 선택하는 modifier입니다 — 아래 "Body Type (체형)" 참고 |
 | `material` | `prompts/공용/material/` | 금속/보석/나무 등 재질 |
 | `composition` | `prompts/공용/composition/` | 화면 배치 |
 | `style` | `prompts/공용/style/` | 화풍(렌더링 방식·재질 표현) |
@@ -177,11 +177,11 @@ subject → theme → sub_theme → asset_type → role → body_type → materi
   따로 지정할 수 있습니다. 기본값은 `선택 안 함`이며, 미선택 시 기존 생성 동작과 완전히 동일합니다.
 - 제공 옵션(전부 `prompts/공용/body_type/`): Slender(날씬한 체형), Petite(아담한 체형),
   Average(보통 체형), Stocky(다부진 체형), Muscular(근육질 체형), Fuller Figure(풍만한 체형),
-  Glamorous Figure(글래머러스 체형).
+  Curvy Figure(볼륨감 있는 체형).
 - 각 옵션은 체형의 조형적 실루엣만 묘사하도록 작성되어 있고, "realistic anatomy"/"photorealistic
   proportions" 같은 반실사 유도 문구는 쓰지 않았습니다 — Style이 지정한 카툰 비율·재질 단순화·
   무외곽선 렌더링은 그대로 유지됩니다.
-- **Glamorous Figure는 성인 여성 캐릭터 전용 옵션**입니다. 이 노드는 `subject`의 나이·성별을
+- **Curvy Figure는 성인 여성 캐릭터 전용 옵션**입니다. 이 노드는 `subject`의 나이·성별을
   코드로 판별하지 않으므로, 미성년/아동형 캐릭터를 묘사하는 `subject`에는 이 옵션을 선택하지
   마세요. 노출은 쇄골·어깨선 수준으로만 제한되어 있고 직접적인 성적 표현 문구는 포함하지
   않았습니다.

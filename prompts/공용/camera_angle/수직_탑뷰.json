@@ -2,7 +2,7 @@
   "name": "수직 탑뷰 (Top-down View)",
   "model": "공용",
   "category": "camera_angle",
-  "positive": "camera positioned directly above, vertical top-down viewpoint, minimal perspective convergence",
+  "positive": "strict 90-degree orthographic overhead camera, camera directly above the subject's center, looking vertically straight down, zero camera tilt, true plan-view projection of a three-dimensional stylized object, front-facing and side-facing surfaces hidden from this camera position, the subject's actual overhead shape and silhouette take priority over its front-facing appearance, no oblique viewing angle, no isometric perspective, no three-quarter camera angle, no eye-level viewpoint",
   "negative": "",
   "tags": [
     "camera_angle"
@@ -26,7 +26,7 @@
   },
   "management": {
     "id": "62d86249-9ec3-42fd-a22a-5c820cfcc970",
-    "version": 1,
+    "version": 3,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -41,9 +41,22 @@
         "date": "2026-12-11",
         "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계 도입으로 최초 생성 (기존 camera에서 각도 정보만 분리)",
         "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-15",
+        "change": "GPT Image에서 비스듬한 탑뷰/아이소매트릭 구도로 해석되는 문제 개선을 위해 positive를 더 구체적인 구도 지시로 강화. asset_type 기본 'making direct eye contact with the viewer'와의 물리적 모순을 방지하기 위해 blocks_camera_gaze 필드 추가(완전 후면과 동일한 nodes.py 충돌 처리 로직 재사용)",
+        "by": "claude"
+      },
+      {
+        "version": 3,
+        "date": "2026-12-15",
+        "change": "실제 GPT Image 테스트 결과(1차: 비스듬한 탑뷰, Subject에 보강 문구를 직접 추가한 2차: 정확한 수직 탑뷰)를 바탕으로, Subject 수정 없이도 동일 효과가 나도록 2차에서 효과가 있었던 카메라 지시를 특정 피사체 언급 없이 공용 문구로 일반화해 positive 재작성. blocks_camera_gaze는 유지",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "blocks_camera_gaze": true
 }

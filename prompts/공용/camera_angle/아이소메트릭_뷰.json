@@ -2,7 +2,7 @@
   "name": "아이소메트릭 뷰 (Isometric View)",
   "model": "공용",
   "category": "camera_angle",
-  "positive": "fixed isometric viewpoint, parallel projection, equal scale along all three axes, no perspective convergence",
+  "positive": "strict true isometric orthographic projection, fixed isometric camera rotated 45 degrees horizontally around the subject and elevated approximately 35.264 degrees above the ground plane, three principal axes equally foreshortened, parallel edges remain parallel with no vanishing points or perspective convergence, the subject viewed diagonally from above with its top surface and two adjoining vertical side surfaces visible simultaneously, clear three-dimensional silhouette and volume, centered game-asset isometric presentation, not a vertical overhead view, not a straight-on front view, not an eye-level view, preserve stylized three-dimensional materials and surface shading",
   "negative": "",
   "tags": [
     "camera_angle"
@@ -26,7 +26,7 @@
   },
   "management": {
     "id": "4eb6cf64-e7f2-4f0c-85dd-3e805386ef7b",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -41,9 +41,16 @@
         "date": "2026-12-11",
         "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계 도입으로 최초 생성 (기존 camera에서 각도 정보만 분리)",
         "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-15",
+        "change": "GPT Image에서 정면 구도나 일반적인 3/4 원근 구도로 해석되는 문제 개선을 위해 정통 아이소메트릭(45도 회전+약 35.264도 앙각, 평행 투영) 구도 지시로 positive 재작성. asset_type 기본 'making direct eye contact with the viewer'와의 충돌 방지를 위해 blocks_camera_gaze 필드 추가(완전 후면/수직 탑뷰와 동일한 nodes.py 로직 재사용)",
+        "by": "claude"
       }
     ],
     "test_results": [],
     "assets": []
-  }
+  },
+  "blocks_camera_gaze": true
 }

@@ -20,6 +20,15 @@ themes. Images are illustrative results; the custom nodes assemble prompts and d
 image-generation model. / 여러 테마의 캐릭터 및 배경 생성 예시입니다. 본 노드는 프롬프트를
 조합하며 이미지 생성 모델을 포함하지 않습니다.
 
+Additional examples below also demonstrate style comparison and camera-angle control. / 아래에는
+화풍 비교와 카메라 구도 제어 예시도 함께 포함되어 있습니다.
+
+### Style Comparison / 화풍 비교
+
+| Genie Lamp — Casual 2.5D | Genie Lamp — Semi-Realistic | Genie Lamp — Realistic |
+|:---:|:---:|:---:|
+| <img src="examples/genie_lamp_casual_25d.webp" alt="Genie lamp in casual 2.5D style" width="280"> | <img src="examples/genie_lamp_semi_realistic.webp" alt="Genie lamp in semi-realistic style" width="280"> | <img src="examples/genie_lamp_realistic.webp" alt="Genie lamp in realistic style" width="280"> |
+
 ### Characters / 캐릭터
 
 | Greek Zeus | Egyptian Queen | Pirate Captain |
@@ -30,11 +39,31 @@ image-generation model. / 여러 테마의 캐릭터 및 배경 생성 예시입
 |:---:|:---:|:---:|
 | <img src="examples/roman_commander.webp" alt="Roman commander character" width="280"> | <img src="examples/vegas_host.webp" alt="Classic Vegas host character" width="280"> | <img src="examples/western_cowgirl.webp" alt="Western cowgirl character" width="280"> |
 
+| Dragon Queen | Safari Woman | Miner Character |
+|:---:|:---:|:---:|
+| <img src="examples/dragon_queen.webp" alt="Dragon queen character" width="280"> | <img src="examples/safari_woman.webp" alt="Safari woman character" width="280"> | <img src="examples/miner_character.webp" alt="Mascot miner character" width="280"> |
+
+### Camera Angles / 카메라 구도
+
+| Treasure Chest — Vertical Top View | Treasure Chest — Isometric View |
+|:---:|:---:|
+| <img src="examples/treasure_chest_top_view.webp" alt="Treasure chest, vertical top-down camera angle" width="320"> | <img src="examples/treasure_chest_isometric.webp" alt="Treasure chest, isometric camera angle" width="320"> |
+
+| Pirate Captain — Low Angle | Pirate Captain — Rear / Three-Quarter Rear View |
+|:---:|:---:|
+| <img src="examples/pirate_captain_low_angle.webp" alt="Pirate captain, low camera angle" width="280"> | <img src="examples/pirate_captain_rear_view.webp" alt="Pirate captain, rear three-quarter camera angle" width="280"> |
+
 ### Backgrounds / 배경
 
 | Egyptian Temple | Viking Frozen Coast |
 |:---:|:---:|
 | <img src="examples/egyptian_temple.webp" alt="Ancient Egypt temple background" width="420"> | <img src="examples/viking_frozen_coast.webp" alt="Viking frozen coastal landscape background" width="420"> |
+
+### Environments & Props / 배경·소품
+
+| Blacksmith Workshop — Isometric | Alchemist Workbench |
+|:---:|:---:|
+| <img src="examples/blacksmith_workshop_isometric.webp" alt="Blacksmith workshop, isometric view" width="320"> | <img src="examples/alchemist_workbench_isometric.webp" alt="Alchemist workbench, isometric-style view" width="320"> |
 
 *Example images are AI-generated. Results vary by connected image model, prompts, and settings. /
 예시 이미지는 AI 생성 결과이며 모델 및 설정에 따라 결과가 달라질 수 있습니다.*

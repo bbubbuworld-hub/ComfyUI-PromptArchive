@@ -6,6 +6,32 @@
 이 노드 폴더 하나만 옮겨도(git clone/zip 등) 코드와 데이터가 항상 같이 움직입니다 — 다른 PC나
 다른 사용자에게 공유할 때 `prompts/`를 따로 챙길 필요가 없습니다.
 
+## Sample Artwork / 샘플 결과 이미지
+
+Example outputs demonstrating character artwork and background environments across different
+themes. Images are illustrative results; the custom nodes assemble prompts and do not include an
+image-generation model. / 여러 테마의 캐릭터 및 배경 생성 예시입니다. 본 노드는 프롬프트를
+조합하며 이미지 생성 모델을 포함하지 않습니다.
+
+### Characters / 캐릭터
+
+| Greek Zeus | Egyptian Queen | Pirate Captain |
+|:---:|:---:|:---:|
+| <img src="examples/greek_zeus.webp" alt="Greek mythology Zeus character" width="280"> | <img src="examples/egyptian_queen.webp" alt="Ancient Egypt queen character" width="280"> | <img src="examples/pirate_captain.webp" alt="Pirate captain character" width="280"> |
+
+| Roman Commander | Classic Vegas Host | Western Cowgirl |
+|:---:|:---:|:---:|
+| <img src="examples/roman_commander.webp" alt="Roman commander character" width="280"> | <img src="examples/vegas_host.webp" alt="Classic Vegas host character" width="280"> | <img src="examples/western_cowgirl.webp" alt="Western cowgirl character" width="280"> |
+
+### Backgrounds / 배경
+
+| Egyptian Temple | Viking Frozen Coast |
+|:---:|:---:|
+| <img src="examples/egyptian_temple.webp" alt="Ancient Egypt temple background" width="420"> | <img src="examples/viking_frozen_coast.webp" alt="Viking frozen coastal landscape background" width="420"> |
+
+*Example images are AI-generated. Results vary by connected image model, prompts, and settings. /
+예시 이미지는 AI 생성 결과이며 모델 및 설정에 따라 결과가 달라질 수 있습니다.*
+
 ## 설치 방법
 
 ### 방법 1: Git Clone

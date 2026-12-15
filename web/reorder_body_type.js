@@ -4,8 +4,38 @@ const TARGET_NODE = "bbubbuPromptArchiveArtworkGenerator";
 const ANCHOR_WIDGET_NAME = "asset_type";
 const MOVED_WIDGET_NAME = "body_type";
 
+// body_type의 "글래머러스 체형 (Glamorous Figure)" 표시 이름을 "볼륨감 있는 체형
+// (Curvy Figure)"로 바꾼 뒤(2026-12-15), 구 표시 문자열이 저장된 workflow를 불러오면
+// 위젯 값은 네이티브 위치 기반 복원 그대로 구 문자열을 담고 있지만 현재 콤보 옵션
+// 목록에는 그 문자열이 없다(목록은 매번 현재 name 필드로 다시 만들어지기 때문). 그
+// 결과 드롭다운에는 목록에 없는 값이 그대로 남아 보인다. nodes.py의
+// _LEGACY_DISPLAY_ALIASES(실행 시 내부적으로 같은 파일을 찾아줌)와 별개로, 화면에도
+// 현재 옵션으로 보이도록 이 표만큼만 값 자체를 새 표시 문자열로 바꿔준다.
+const BODY_TYPE_VALUE_ALIASES = new Map([
+    ["글래머러스 체형 (Glamorous Figure) [공용]", "볼륨감 있는 체형 (Curvy Figure) [공용]"],
+]);
+
 function findWidgetIndex(node, name) {
     return node.widgets ? node.widgets.findIndex((w) => w.name === name) : -1;
+}
+
+// body_type 위젯의 .value만 보고, 구 표시 문자열이면 현재 표시 문자열로 바꾼다. 다른
+// 값(이미 새 이름, "선택 안 함", 나머지 6종, 혹은 위젯 자체가 없는 구버전 노드)은
+// 전혀 건드리지 않는다 — 네이티브 위치 기반 복원이 끝난 뒤에만 불러야 한다(아래
+// configure 래퍼 참고). widgets_values 배열 자체나 그 순서는 건드리지 않는다.
+function migrateLegacyBodyTypeValue(node) {
+    if (!node.widgets) {
+        return;
+    }
+    const idx = findWidgetIndex(node, MOVED_WIDGET_NAME);
+    if (idx === -1) {
+        return;
+    }
+    const widget = node.widgets[idx];
+    if (!BODY_TYPE_VALUE_ALIASES.has(widget.value)) {
+        return;
+    }
+    widget.value = BODY_TYPE_VALUE_ALIASES.get(widget.value);
 }
 
 // Python INPUT_TYPES()가 선언한 원본(직렬화 기준) 순서를 노드 생성 시점에 한 번만 캡처해
@@ -133,6 +163,7 @@ app.registerExtension({
             captureCanonicalOrder(this);
             restoreCanonicalLiveOrder(this);
             const result = configure ? configure.apply(this, arguments) : undefined;
+            migrateLegacyBodyTypeValue(this);
             reorderForDisplay(this);
             return result;
         };

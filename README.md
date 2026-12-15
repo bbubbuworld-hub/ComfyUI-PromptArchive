@@ -105,9 +105,6 @@ PromptArchive와 별도로 준비·로드되어 있어야 합니다.
 | **bbubbu Prompt Archive - Artwork Generator** | subject(자유 입력)를 중심으로 테마/에셋 유형/재질/화풍/조명/카메라/품질 등 modifier를 골라 조합하는 메인 노드 |
 | **bbubbu Prompt Archive - Lighting Builder** | 라이팅 프롬프트 조각(주광/색/보조광/방향/강도/반사광/블룸)만 전문으로 조합하는 독립 보조 노드 |
 
-과거에 있었던 `PromptArchiveCharacter`/`PromptArchiveBackground`/`PromptArchiveItem`, 그리고
-더 예전의 "Prompt Archive Loader" 노드는 전부 삭제되었습니다. 지금은 이 2개 노드가 전부입니다.
-
 ## 노드 1: Artwork Generator (빠른 사용법)
 
 1. ComfyUI 캔버스에 **bbubbu Prompt Archive - Artwork Generator** 노드를 추가합니다.

@@ -12,13 +12,13 @@
   - **bbubbu Prompt Archive - Artwork Generator**: `subject`(만들고 싶은 대상, 자유 입력 텍스트)를
     중심으로 테마·에셋 유형·재질·화풍·조명·카메라·품질 등을 골라 조합하는 메인 노드.
   - **bbubbu Prompt Archive - Lighting Builder**: 라이팅 프롬프트 조각만 전문으로 조합하는 독립 보조 노드.
-- 과거에 있던 **Prompt Archive - 캐릭터/배경/게임 아이템** 노드는 전부 삭제됐다. `main` 입력도 더 이상
-  없다 — 지금은 `subject`에 원하는 대상을 직접 문장으로 적는 방식이다.
+- `subject`에 원하는 대상을 직접 문장으로 적는 방식이다.
 - 더 자세한 노드 구조·병합 규칙·폴더 구조는 [README.md](../README.md)를 참고.
 
 ## 2. 준비물
 
-- ComfyUI 실행 (`run_nvidia_gpu.bat`)
+- ComfyUI 실행(포터블 배포판이면 `run_nvidia_gpu.bat`/`run_cpu.bat` 등 해당 실행 스크립트, 수동
+  설치라면 `python main.py` — 설치 방식에 맞는 방법으로 실행)
 - 브라우저에서 `http://127.0.0.1:8188` 접속
 - **이미지를 실제로 생성할 모델**: PromptArchive는 프롬프트 텍스트를 조합해주는 노드일 뿐,
   이미지 생성 모델 자체는 포함하지 않는다. 체크포인트 기반 로컬 모델(Qwen-Image, Flux2-Klein 등)
@@ -49,8 +49,7 @@
 | 캐릭터/배경/슬롯 심볼/피처 오브젝트 전부 | **bbubbu Prompt Archive - Artwork Generator** (`asset_type`으로 구분) |
 | 라이팅 프롬프트 조각만 별도로 | **bbubbu Prompt Archive - Lighting Builder** |
 
-캐릭터/배경/아이템이 더 이상 별도 노드가 아니라, Artwork Generator 하나에서 `asset_type` 선택으로
-구분한다는 점이 과거와 가장 크게 달라진 부분이다.
+캐릭터/배경/아이템은 별도 노드가 아니라, Artwork Generator 하나에서 `asset_type` 선택으로 구분한다.
 
 ## 5. 노드 추가
 
@@ -114,7 +113,7 @@ Artwork Generator는 `subject` 하나만 필수이고 나머지는 전부 option
 - [ ] **subject를 비워둠** → `subject`는 필수 입력이다. theme/style만으로는 대상이 정해지지 않는다
 - [ ] **theme만 선택하고 style/quality를 안 넣음** → 결과가 밋밋하고 약해진다. **최소 subject + style + quality**를 함께 쓰는 걸 권장
 - [ ] **negative를 지원하지 않는 모델에 negative를 공들여 고름** → 반영이 안 된다 (9번 참고)
-- [ ] **새 프롬프트를 만들고 검사 없이 바로 씀** → JSON 문법 오류가 하나라도 있으면 그 카테고리 드롭다운 전체가 사라질 수 있다. `validate_prompts.py`로 먼저 확인
+- [ ] **새 프롬프트를 만들고 검사 없이 바로 씀** → JSON 문법 오류가 하나라도 있으면 그 카테고리 드롭다운 전체가 사라질 수 있다. 저장 후 JSON 문법이 올바른지(쉼표/따옴표/괄호 등) 다시 한번 확인
 
 ## 7. 출력 연결
 
@@ -154,6 +153,10 @@ GPT-Image/Seedream 등)은 KSampler 자체를 안 쓰므로 이 4개는 연결�
 
 ## 9. 모델별 주의사항
 
+아래 표는 문서 작성 시점의 참고 정보입니다. Negative Prompt 지원 여부는 이미지 생성 모델의
+버전과 ComfyUI 노드 구현에 따라 달라질 수 있으므로, 실제 사용하는 모델과 워크플로우에서
+확인하세요.
+
 | 모델 | negative 지원 |
 |---|---|
 | Qwen-Image | ✅ 사용됨 |
@@ -181,17 +184,19 @@ GPT-Image/Seedream 등)은 KSampler 자체를 안 쓰므로 이 4개는 연결�
 
 ## 11. 문제 해결
 
-- **드롭다운에 원하는 항목이 안 보임** → 새로 만든 프롬프트 JSON이 있다면 `scripts/validate_prompts.py`를 돌려서
-  문법 오류가 없는지 확인 (오류가 하나라도 있으면 그 카테고리 전체가 안 보일 수 있음)
+- **드롭다운에 원하는 항목이 안 보임** → 새로 만든 프롬프트 JSON의 문법 오류(쉼표/따옴표/괄호 등)가
+  없는지 확인 (오류가 하나라도 있으면 그 카테고리 전체가 안 보일 수 있음), 그리고 브라우저를
+  새로고침했는지 확인
 - **결과물이 이상함** → `subject`를 제대로 입력했는지, 원하는 모델의 체크포인트가 실제로 로드되어 있는지 확인
-- **노드 자체가 안 보임** → ComfyUI를 재시작해야 새 노드가 반영된다 (드롭다운 "목록"은 재시작 없이 갱신되지만,
-  노드 코드 자체를 고쳤을 때는 재시작 필요)
+- **노드 자체가 안 보임** → ComfyUI를 재시작해야 새 노드가 반영된다 (드롭다운 "목록"은 재시작 없이,
+  브라우저 새로고침만으로 갱신되지만, 노드 코드 자체를 고쳤을 때는 재시작 필요)
 
 ## 12. 다음 단계
 
 5분 체험을 마쳤다면 아래를 차례로 시도해보자.
 
-- [ ] **새 프롬프트 만들기** — `prompts/공용/slot_templates/`의 템플릿을 복사해서 시작 (`docs/SLOT_METADATA_SCHEMA.md`, [PROMPT_MANAGEMENT_SCHEMA.md](PROMPT_MANAGEMENT_SCHEMA.md) 참고)
-- [ ] **PromptArchive에 등록하기** — 알맞은 카테고리 폴더에 저장하면 ComfyUI 재시작 없이 드롭다운에 바로 나타남
-- [ ] **`validate_prompts.py` 실행하기** — 새 파일 저장 직후 습관적으로 돌려서 오류 확인
-- [ ] **`build_registry.py` 사용하기** — 프롬프트 간 의존관계(누가 뭘 참조하는지)를 확인하고 싶을 때
+- [ ] **새 프롬프트 만들기** — `prompts/공용/slot_templates/`의 템플릿을 복사해서 시작 ([PROMPT_MANAGEMENT_SCHEMA.md](PROMPT_MANAGEMENT_SCHEMA.md) 참고)
+- [ ] **PromptArchive에 등록하기** — 알맞은 카테고리 폴더에 저장하고 브라우저를 새로고침하면
+      ComfyUI 재시작 없이 드롭다운에 바로 나타남
+- [ ] **저장 직후 JSON 문법 재확인하기** — 쉼표/따옴표/괄호 등 문법 오류가 하나라도 있으면 그
+      카테고리 드롭다운 전체가 사라질 수 있으니 습관적으로 다시 확인

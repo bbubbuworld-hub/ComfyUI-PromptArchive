@@ -295,15 +295,14 @@ subject → theme → sub_theme → asset_type → role → body_type → materi
   "notes": "...",
   "source": "...",
   "created": "2026-12-10",
-  "slot": { "...": "슬롯게임 메타데이터, docs/SLOT_METADATA_SCHEMA.md 참고" },
+  "slot": { "...": "슬롯게임 메타데이터" },
   "management": { "...": "id/version/history 등, docs/PROMPT_MANAGEMENT_SCHEMA.md 참고" }
 }
 ```
 
 `positive`/`negative`/`tags`만 노드 출력(병합)에 실제로 쓰입니다. `settings`는 Artwork
 Generator에서는 아예 읽히지 않고(고정 기본값 사용), `notes`/`source`/`created`/`slot`/
-`management`는 사람이 읽기 위한 메타데이터입니다. `slot` 필드 상세 스키마는
-`docs/SLOT_METADATA_SCHEMA.md`(이 저장소 밖에 있는 참고 문서), `management` 필드 상세 스키마는
+`management`는 사람이 읽기 위한 메타데이터입니다. `management` 필드 상세 스키마는
 [docs/PROMPT_MANAGEMENT_SCHEMA.md](docs/PROMPT_MANAGEMENT_SCHEMA.md)를 참고하세요. 초보자용
 단계별 사용법은 [docs/NODE_USAGE_GUIDE.md](docs/NODE_USAGE_GUIDE.md)에 따로 정리되어 있습니다.
 

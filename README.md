@@ -105,6 +105,23 @@ PromptArchive와 별도로 준비·로드되어 있어야 합니다.
 | **bbubbu Prompt Archive - Artwork Generator** | subject(자유 입력)를 중심으로 테마/에셋 유형/재질/화풍/조명/카메라/품질 등 modifier를 골라 조합하는 메인 노드 |
 | **bbubbu Prompt Archive - Lighting Builder** | 라이팅 프롬프트 조각(주광/색/보조광/방향/강도/반사광/블룸)만 전문으로 조합하는 독립 보조 노드 |
 
+## Image Model Compatibility / 이미지 모델 호환성
+
+PromptArchive is currently designed and optimized primarily for OpenAI GPT Image models.
+
+While other image-generation models may also be used, prompt interpretation, style consistency,
+and output quality may vary.
+
+Future development will focus on expanding compatibility and optimizing PromptArchive for a
+broader range of image-generation models.
+
+PromptArchive는 현재 OpenAI GPT Image 모델을 우선 기준으로 설계하고 최적화한 커스텀 노드입니다.
+
+다른 이미지 생성 모델에서도 사용할 수 있지만, 모델에 따라 프롬프트 해석, 스타일 일관성 및 이미지
+생성 품질에 차이가 있을 수 있습니다.
+
+향후 다양한 이미지 생성 모델에 대한 호환성과 최적화를 확대하여 범용성을 높여갈 계획입니다.
+
 ## 노드 1: Artwork Generator (빠른 사용법)
 
 1. ComfyUI 캔버스에 **bbubbu Prompt Archive - Artwork Generator** 노드를 추가합니다.

@@ -117,7 +117,7 @@ Artwork Generator는 `subject` 하나만 필수이고 나머지는 전부 option
 
 ## 7. 출력 연결
 
-Artwork Generator 오른쪽에 아래 9개 출력 핀이 순서대로 있다.
+Artwork Generator 오른쪽에 아래 10개 출력 핀이 순서대로 있다.
 
 | 출력 | 연결할 곳 |
 |---|---|
@@ -126,11 +126,27 @@ Artwork Generator 오른쪽에 아래 9개 출력 핀이 순서대로 있다.
 | `tags` | 참고용 텍스트 — 굳이 안 써도 됨 |
 | `steps` / `cfg` / `sampler_name` / `scheduler` | KSampler의 동일한 이름의 위젯 (아래 참고) |
 | `width` / `height` | 생성 노드의 해상도 입력(지원하는 경우) |
+| `reference_image` | `image` 입력으로 연결한 이미지를 가공 없이 그대로 돌려주는 출력 (아래 "참조 이미지로 연결하기" 참고) |
 
 `steps`/`cfg`/`sampler_name`/`scheduler`는 **고정 기본값**(`steps=30`, `cfg=3.5`, `sampler_name=euler`,
 `scheduler=simple`)을 그대로 출력한다 — 선택한 개별 JSON 파일의 `settings` 값은 읽지 않는다. 필요하면
 KSampler 쪽 위젯을 우클릭 → Convert widget to input으로 바꿔 연결한다. API 계열 모델(Nano-Banana/
 GPT-Image/Seedream 등)은 KSampler 자체를 안 쓰므로 이 4개는 연결하지 않아도 된다.
+
+### 참조 이미지로 연결하기 (GPT Image 등 이미지 편집 지원 모델)
+
+Artwork Generator의 `image` 입력은 해상도 자동 계산(`resolution_mode = Auto from Image`)뿐 아니라,
+연결한 이미지를 `reference_image` 출력으로 그대로 전달하는 용도로도 쓸 수 있다. 원본 이미지를
+참조/편집하고 싶으면 다음과 같이 연결한다.
+
+```
+Load Image → Artwork Generator.image
+Artwork Generator.reference_image → OpenAI GPT Image 2.6.images / image_1
+Artwork Generator.positive → OpenAI GPT Image 2.6.prompt
+```
+
+`image`를 연결하지 않으면 `reference_image`는 빈 값(연결 안 함과 동일)으로 출력되며, 이 경우 GPT
+Image는 참조 이미지 없이 순수 텍스트 생성으로 동작한다.
 
 ## 8. 실전 예제
 

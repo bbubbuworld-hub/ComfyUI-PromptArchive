@@ -342,8 +342,25 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
 
     # PromptArchiveBase의 7개 출력(positive~scheduler)은 그대로 유지하고 width/height를
     # 8, 9번째 출력으로 맨 뒤에 추가한다. base 클래스 자체는 건드리지 않는다.
-    RETURN_TYPES = PromptArchiveBase.RETURN_TYPES + ("INT", "INT")
-    RETURN_NAMES = PromptArchiveBase.RETURN_NAMES + ("width", "height")
+    # reference_image(10번째)도 같은 방식으로 맨 뒤에 추가한다 — image 입력으로 들어온
+    # IMAGE 텐서를 가공 없이 그대로 돌려주는 패스스루 출력. 기존 9개 출력의 순서/타입은
+    # 변경하지 않으므로 이 출력을 쓰지 않는 기존 워크플로는 영향받지 않는다.
+    RETURN_TYPES = PromptArchiveBase.RETURN_TYPES + ("INT", "INT", "IMAGE")
+    RETURN_NAMES = PromptArchiveBase.RETURN_NAMES + ("width", "height", "reference_image")
+    OUTPUT_TOOLTIPS = (
+        "병합된 positive 프롬프트.",
+        "병합된 negative 프롬프트.",
+        "병합에 쓰인 태그 목록.",
+        "권장 steps.",
+        "권장 cfg.",
+        "권장 sampler_name.",
+        "권장 scheduler.",
+        "캔버스 가로 픽셀 값(Manual 또는 Auto from Image 기준).",
+        "캔버스 세로 픽셀 값(Manual 또는 Auto from Image 기준).",
+        "image 입력으로 들어온 IMAGE 텐서를 가공 없이 그대로 전달하는 패스스루 출력. "
+        "image가 연결되지 않았으면 None이 전달되며, downstream 노드가 이를 미연결과 "
+        "동일하게 처리하는지는 해당 노드 쪽 구현에 따른다.",
+    )
 
     # 항상 이 값을 사용한다. 모델별 생성 설정이 필요해지면 별도 카테고리(model_profile/
     # generation_profile)로 분리할 것.
@@ -471,7 +488,15 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
         if body_type_option is not None:
             optional["body_type"] = body_type_option
 
-        optional["image"] = ("IMAGE", {})
+        optional["image"] = ("IMAGE", {
+            "tooltip": (
+                "두 가지 용도로 쓰인다: (1) resolution_mode가 'Auto from Image'일 때 이 "
+                "이미지의 width/height로 canvas_width/canvas_height를 계산한다. "
+                "(2) 연결된 이미지는 reference_image 출력으로 가공 없이 그대로 전달되므로, "
+                "GPT Image 등 이미지 편집을 지원하는 downstream 노드의 참조 이미지 입력에 "
+                "연결할 수 있다. 이 노드 자신은 이미지 내용을 해석하지 않는다."
+            ),
+        })
 
         return input_types
 
@@ -635,7 +660,10 @@ class BbubbuPromptArchiveArtworkGenerator(PromptArchiveBase):
                     "그대로 사용합니다."
                 )
 
-        return (positive, negative, tags, steps, cfg, sampler_name, scheduler, canvas_width, canvas_height)
+        return (
+            positive, negative, tags, steps, cfg, sampler_name, scheduler,
+            canvas_width, canvas_height, image,
+        )
 
 
 class BbubbuPromptArchiveLightingBuilder(PromptArchiveBase):

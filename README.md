@@ -196,12 +196,12 @@ PromptArchive는 현재 OpenAI GPT Image 모델을 우선 기준으로 설계하
 
 그 외 해상도 관련 위젯: `aspect_ratio`, `resolution_preset`, `canvas_width`, `canvas_height`,
 `resolution_mode`(`Manual`/`Auto from Image`), `auto_resolution`(`Original`/`2K`/`4K`), `image`
-(IMAGE 소켓, Auto from Image 모드에서만 사용).
+(IMAGE 소켓, Auto from Image 모드의 해상도 계산 및 `reference_image` 출력 패스스루에 사용).
 
 ### 출력
 
-`positive`, `negative`, `tags`, `steps`, `cfg`, `sampler_name`, `scheduler`, `width`, `height`
-(총 9개, 이 순서로 고정).
+`positive`, `negative`, `tags`, `steps`, `cfg`, `sampler_name`, `scheduler`, `width`, `height`,
+`reference_image`(총 10개, 이 순서로 고정).
 
 ### 병합 규칙 (positive)
 
@@ -276,6 +276,9 @@ subject → theme → sub_theme → asset_type → role → body_type → materi
   노드의 폭/높이 입력에 직접 연결하는 용도입니다. Nano Banana(aspect_ratio 문자열만 받음),
   GPT-Image 계열(size 프리셋 문자열 방식)처럼 raw width/height 입력이 없는 모델에는 직접
   연결할 수 없습니다 — 이건 각 다운스트림 노드의 구조적 제약입니다.
+- `reference_image` 출력은 `image` 입력으로 연결된 이미지를 가공 없이 그대로 전달합니다.
+  GPT Image 등 참조 이미지 기반 편집을 지원하는 모델 노드의 이미지 입력에 연결하면 됩니다.
+  `image`를 연결하지 않았으면 `reference_image`는 빈 값으로 출력됩니다.
 
 ## 노드 2: Lighting Builder
 

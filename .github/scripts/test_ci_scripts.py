@@ -304,6 +304,30 @@ class ValidatePromptsTest(unittest.TestCase):
                 errors, _ = validate_prompts.check_data(value, rel)
                 self.assertTrue(errors)
 
+    def test_sub_theme_non_string_theme_family_reports_without_crash(self):
+        # theme_family가 []/{}(해시 불가)이면 theme_index.get(family)에서 TypeError로 중단되던 반례.
+        for label, family in (("list", []), ("dict", {}), ("int", 1)):
+            with self.subTest(label), tempfile.TemporaryDirectory() as tmp:
+                bad = make_prompt("공용/sub_theme/bad.json", "bad")
+                bad["slot"]["theme_family"] = family
+                bad["slot"]["suppress_parent_backdrop_phrases"] = ["x"]
+                other = make_prompt("공용/style/other.json", "other")
+                other["tags"] = [42]
+                write_json(tmp, "공용/sub_theme/bad.json", bad)
+                write_json(tmp, "공용/style/other.json", other)
+                write_json(tmp, "공용/style/ok.json", make_prompt("공용/style/ok.json", "ok"))
+
+                errors, _ = validate_prompts.check_data(bad, "공용/sub_theme/bad.json", {"fam": ["x"]})
+                self.assertTrue(any("slot.theme_family" in e for e in errors), errors)
+
+                code, out = quiet(validate_prompts.run, tmp)
+                self.assertEqual(code, 1, out)
+                # 두 파일 오류가 끝까지 모두 출력되어야 한다
+                self.assertIn("[FAIL] 공용/sub_theme/bad.json", out)
+                self.assertIn("slot.theme_family", out)
+                self.assertIn("[FAIL] 공용/style/other.json", out)
+                self.assertNotIn("[FAIL] 공용/style/ok.json", out)
+
     def test_errors_reported_per_file(self):
         with tempfile.TemporaryDirectory() as tmp:
             bad_a = make_prompt("공용/theme/a.json", "a")

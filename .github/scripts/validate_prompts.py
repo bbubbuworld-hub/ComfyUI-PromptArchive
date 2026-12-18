@@ -277,8 +277,10 @@ def check_data(data, rel_path, theme_index=None):
 
     if parent_folder == "sub_theme" and isinstance(slot, dict):
         requested = slot.get("suppress_parent_backdrop_phrases") or []
-        if requested and _is_string_list(requested):
-            family = slot.get("theme_family")
+        family = slot.get("theme_family")
+        # theme_family가 문자열이 아니면 _check_slot이 이미 자료형 오류를 기록했다.
+        # []/{}는 해시 불가라 dict 조회 시 TypeError가 나므로 문자열일 때만 대조한다.
+        if requested and _is_string_list(requested) and isinstance(family, str):
             allowed = (theme_index or {}).get(family, [])
             unmatched = [p for p in requested if p not in allowed]
             if unmatched:

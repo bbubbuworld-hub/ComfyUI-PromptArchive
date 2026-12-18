@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# 저장소 콘텐츠 읽기만 필요 — 쓰기/다른 권한은 부여하지 않는다.
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+        with:
+          # 보호 대상 경로 변경 감지(check_protected_paths.py)가 PR의 base/head 커밋을
+          # 비교하려면 전체 히스토리가 필요하다.
+          fetch-depth: 0
+
+      - name: Python 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Python 문법 검사 (nodes.py)
+        run: python -m py_compile nodes.py
+
+      - name: Prompt JSON 전체 검증
+        run: python .github/scripts/validate_prompts.py
+
+      - name: Registry 참조 무결성 검사
+        run: python .github/scripts/build_registry.py
+
+      - name: Artwork Generator 출력 구조 + IMAGE 패스스루 + 좌우 시선 회귀
+        run: python .github/scripts/test_nodes.py
+
+      - name: README 이미지 참조 검증
+        run: python .github/scripts/check_readme_images.py
+
+      - name: 보호 대상 경로(Style v10 등) 변경 감지
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python .github/scripts/check_protected_paths.py

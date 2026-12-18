@@ -9,9 +9,10 @@
 ## 자동 검증 결과 (GitHub Actions)
 
 - [ ] Python 문법 검사
-- [ ] Prompt JSON 전체 검증
+- [ ] CI 검사 스크립트 자체 회귀 테스트
+- [ ] Prompt JSON 전체 파싱 + 프롬프트 스키마 검증
 - [ ] Registry 참조 무결성 검사
-- [ ] Artwork Generator 출력 구조 / IMAGE 패스스루 / 좌우 시선 회귀
+- [ ] Artwork Generator/Lighting Builder 출력 구조 / IMAGE 패스스루 / 시선 회귀
 - [ ] README 이미지 참조 검증
 - [ ] 보호 대상 경로(Style v10 등) 변경 감지
 

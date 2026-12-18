@@ -2,7 +2,7 @@
   "name": "왼쪽 응시 (Look Left)",
   "model": "공용",
   "category": "gaze_direction",
-  "positive": "head and gaze turned toward the viewer's left, away from the camera",
+  "positive": "eyes and pupils turned toward the left side of the image from the viewer's perspective, gaze shifted away from the camera toward screen-left, head orientation and body pose unchanged by this eye movement",
   "negative": "",
   "tags": [
     "gaze_direction"
@@ -13,7 +13,7 @@
     "sampler_name": "euler",
     "scheduler": "simple"
   },
-  "notes": "유형: gaze_direction (얼굴/눈동자 시선 방향 전용). 왼쪽/오른쪽은 캐릭터 자신의 해부학적 좌우가 아니라 화면(시청자) 기준이며, 모호함을 피하기 위해 positive 문구에 직접 'viewer's left/right'로 명시함. 선택 시 asset_type의 기본 'making direct eye contact with the viewer' 문구는 nodes.py에서 자동 제거됨(중복/충돌 방지). 완전 후면 각도처럼 얼굴 자체가 보이지 않는 조합에서 '카메라 응시'를 선택하면 nodes.py가 이 시선 지시를 자동 제외하고 콘솔에 경고를 출력함.",
+  "notes": "유형: gaze_direction (얼굴/눈동자 시선 방향 전용). 왼쪽/오른쪽은 캐릭터 자신의 해부학적 좌우가 아니라 화면(시청자) 기준이며, 모호함을 피하기 위해 positive 문구에 직접 'viewer's left/right'/'screen-left'로 명시함. 선택 시 asset_type의 기본 'making direct eye contact with the viewer' 문구는 nodes.py에서 자동 제거됨(중복/충돌 방지). 완전 후면 각도처럼 얼굴 자체가 보이지 않는 조합에서 '카메라 응시'를 선택하면 nodes.py가 이 시선 지시를 자동 제외하고 콘솔에 경고를 출력함. 2026-12-18: 실사용자 보고(오른쪽 응시 선택해도 눈동자가 화면 오른쪽을 향하지 않음)에 따라 positive를 'head and gaze turned' 중심에서 'eyes and pupils' 중심으로 재작성 — 기존 문구가 머리 전체를 돌리라는 지시로 해석되어 눈동자 방향 자체가 약하게 반영되던 문제를 보완하고, 카메라 구도/몸통 방향은 바꾸지 않는다는 점을 명시적으로 추가함(오른쪽_응시.json과 동일한 변경, 좌우만 대칭).",
   "source": "직접 작성",
   "created": "2026-12-11",
   "slot": {
@@ -26,7 +26,7 @@
   },
   "management": {
     "id": "2ea34648-0caa-4479-81c8-a2212abf51bf",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "workspace": {
       "id": "social-casino-slots",
@@ -40,6 +40,12 @@
         "version": 1,
         "date": "2026-12-11",
         "change": "Camera Angle/Shot Distance/Gaze Direction 신규 체계 도입으로 최초 생성",
+        "by": "claude"
+      },
+      {
+        "version": 2,
+        "date": "2026-12-18",
+        "change": "실사용자 보고(오른쪽 응시 선택해도 눈동자가 화면 오른쪽을 향하지 않음)에 따라 positive를 'eyes and pupils' 중심으로 재작성, 머리/몸통 방향을 바꾸지 않는다는 문구 추가(오른쪽_응시.json과 동일한 변경)",
         "by": "claude"
       }
     ],
